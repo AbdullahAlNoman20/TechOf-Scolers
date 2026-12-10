@@ -1,0 +1,624 @@
+[
+ {
+  "id": "c-0",
+  "title": "How do I prepare for the final in 10 days?",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Mim Mia",
+  "uid": "u-st27",
+  "at": "2026-10-17T00:00:00",
+  "pinned": true,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Admin Salma",
+    "staff": true,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-10-25T00:00:00"
+   },
+   {
+    "by": "Instructor Rima",
+    "staff": true,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-09T00:00:00"
+   },
+   {
+    "by": "Sadika Mia",
+    "staff": false,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-10-31T00:00:00"
+   },
+   {
+    "by": "Mehedi Das",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-10T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-1",
+  "title": "Best way to revise journal entries?",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Arif Akter",
+  "uid": "u-st4",
+  "at": "2026-10-07T00:00:00",
+  "pinned": true,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Mim Mia",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-10-26T00:00:00"
+   },
+   {
+    "by": "Jannat Chowdhury",
+    "staff": false,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-10-29T00:00:00"
+   },
+   {
+    "by": "Nabila Islam",
+    "staff": false,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-11-13T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-2",
+  "title": "Can someone explain elasticity simply?",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Tasnia Rahman",
+  "uid": "u-st1",
+  "at": "2026-10-30T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Sakib Sarker",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-10-29T00:00:00"
+   },
+   {
+    "by": "Nayeem Akter",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-10-25T00:00:00"
+   },
+   {
+    "by": "Sumaiya Chowdhury",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-10-30T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-3",
+  "title": "Tips for solving previous year questions",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Rafi Hossain",
+  "uid": "u-student",
+  "at": "2026-10-16T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Tasnia Rahman",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-04T00:00:00"
+   },
+   {
+    "by": "Orin Ahmed",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-10-29T00:00:00"
+   },
+   {
+    "by": "Tanvir Ahmed",
+    "staff": true,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-14T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-4",
+  "title": "Study group for Data Structures?",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Sumaiya Chowdhury",
+  "uid": "u-st3",
+  "at": "2026-10-20T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": [
+   {
+    "by": "Rakib Hossain",
+    "staff": false,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-11-14T00:00:00"
+   },
+   {
+    "by": "Nusrat Jahan",
+    "staff": true,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-08T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-5",
+  "title": "Which topics are most important this term?",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Imran Khan",
+  "uid": "u-st2",
+  "at": "2026-10-21T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Shuvo Khan",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-06T00:00:00"
+   },
+   {
+    "by": "Nusrat Jahan",
+    "staff": true,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-12T00:00:00"
+   },
+   {
+    "by": "Imran Khan",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-04T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-6",
+  "title": "How to manage time between classes and tutorials?",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Rafi Hossain",
+  "uid": "u-student",
+  "at": "2026-11-07T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-7",
+  "title": "Is the live class recording available?",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Rafi Hossain",
+  "uid": "u-student",
+  "at": "2026-10-16T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Anika Ahmed",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-08T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-8",
+  "title": "Shared notes for Microeconomics chapter 2",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Mim Mia",
+  "uid": "u-st27",
+  "at": "2026-11-06T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Mahbub Alam",
+    "staff": true,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-14T00:00:00"
+   },
+   {
+    "by": "Tamanna Rahman",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-10-27T00:00:00"
+   },
+   {
+    "by": "Shuvo Khan",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-14T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-9",
+  "title": "Help with SWOT analysis assignment",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Shuvo Khan",
+  "uid": "u-st12",
+  "at": "2026-10-20T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Mim Mia",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-08T00:00:00"
+   },
+   {
+    "by": "Imran Khan",
+    "staff": false,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-11-06T00:00:00"
+   },
+   {
+    "by": "Sadia Islam",
+    "staff": true,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-10-26T00:00:00"
+   },
+   {
+    "by": "Dr. Rahim Uddin",
+    "staff": true,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-05T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-10",
+  "title": "How do I prepare for the final in 10 days? (2)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Sumaiya Chowdhury",
+  "uid": "u-st23",
+  "at": "2026-11-10T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": [
+   {
+    "by": "Sakib Sarker",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-03T00:00:00"
+   },
+   {
+    "by": "Tasnia Rahman",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-10-31T00:00:00"
+   },
+   {
+    "by": "Super Admin",
+    "staff": true,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-10-27T00:00:00"
+   },
+   {
+    "by": "Arif Akter",
+    "staff": false,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-10-27T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-11",
+  "title": "Best way to revise journal entries? (2)",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Mim Mia",
+  "uid": "u-st7",
+  "at": "2026-11-03T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Rafi Hossain",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-07T00:00:00"
+   },
+   {
+    "by": "Mehedi Das",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-09T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-12",
+  "title": "Can someone explain elasticity simply? (2)",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Orin Ahmed",
+  "uid": "u-st39",
+  "at": "2026-10-21T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Tanvir Ahmed",
+    "staff": true,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-11-13T00:00:00"
+   },
+   {
+    "by": "Shuvo Khan",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-06T00:00:00"
+   },
+   {
+    "by": "Support Sadia",
+    "staff": true,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-02T00:00:00"
+   },
+   {
+    "by": "Sadia Islam",
+    "staff": true,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-01T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-13",
+  "title": "Tips for solving previous year questions (2)",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Sadika Mia",
+  "uid": "u-st37",
+  "at": "2026-10-27T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": []
+ },
+ {
+  "id": "c-14",
+  "title": "Study group for Data Structures? (2)",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Mim Mia",
+  "uid": "u-st7",
+  "at": "2026-10-15T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Nabila Islam",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-14T00:00:00"
+   },
+   {
+    "by": "Nusrat Jahan",
+    "staff": true,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-11-06T00:00:00"
+   },
+   {
+    "by": "Sumaiya Chowdhury",
+    "staff": false,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-10-31T00:00:00"
+   },
+   {
+    "by": "Rafi Hossain",
+    "staff": false,
+    "text": "Watch the recap of that class first, then attempt the quiz.",
+    "at": "2026-11-13T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-15",
+  "title": "Which topics are most important this term? (2)",
+  "body": "Sharing what worked for me and asking for more ideas.",
+  "by": "Tasnia Rahman",
+  "uid": "u-st1",
+  "at": "2026-10-27T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": [
+   {
+    "by": "Farhana Akter",
+    "staff": true,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-10-29T00:00:00"
+   },
+   {
+    "by": "Tanvir Ahmed",
+    "staff": true,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-10T00:00:00"
+   },
+   {
+    "by": "Anika Ahmed",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-13T00:00:00"
+   },
+   {
+    "by": "Nayeem Akter",
+    "staff": false,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-10-30T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-16",
+  "title": "How to manage time between classes and tutorials? (2)",
+  "body": "Please share your approach so we can all learn.",
+  "by": "Tasnia Rahman",
+  "uid": "u-st21",
+  "at": "2026-11-12T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-17",
+  "title": "Is the live class recording available? (2)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Anika Ahmed",
+  "uid": "u-st29",
+  "at": "2026-10-26T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-18",
+  "title": "Shared notes for Microeconomics chapter 2 (2)",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Sumaiya Chowdhury",
+  "uid": "u-st3",
+  "at": "2026-10-11T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-19",
+  "title": "Help with SWOT analysis assignment (2)",
+  "body": "Please share your approach so we can all learn.",
+  "by": "Mim Mia",
+  "uid": "u-st7",
+  "at": "2026-10-23T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": [
+   {
+    "by": "Nusrat Jahan",
+    "staff": true,
+    "text": "Try solving three past questions daily and review mistakes.",
+    "at": "2026-10-30T00:00:00"
+   },
+   {
+    "by": "Shuvo Khan",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-14T00:00:00"
+   },
+   {
+    "by": "Habib Sarker",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-02T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-20",
+  "title": "How do I prepare for the final in 10 days? (3)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Sumaiya Chowdhury",
+  "uid": "u-st23",
+  "at": "2026-10-07T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-21",
+  "title": "Best way to revise journal entries? (3)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Orin Ahmed",
+  "uid": "u-st39",
+  "at": "2026-10-29T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Rakib Hossain",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-10-31T00:00:00"
+   },
+   {
+    "by": "Jannat Chowdhury",
+    "staff": false,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-10-31T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-22",
+  "title": "Can someone explain elasticity simply? (3)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Jannat Chowdhury",
+  "uid": "u-st33",
+  "at": "2026-10-12T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": []
+ },
+ {
+  "id": "c-23",
+  "title": "Tips for solving previous year questions (3)",
+  "body": "I have been stuck on this for a while. Any suggestion would help.",
+  "by": "Mehedi Das",
+  "uid": "u-st18",
+  "at": "2026-10-15T00:00:00",
+  "pinned": false,
+  "resolved": true,
+  "replies": []
+ },
+ {
+  "id": "c-24",
+  "title": "Study group for Data Structures? (3)",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Rakib Hossain",
+  "uid": "u-st30",
+  "at": "2026-10-29T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Nabila Islam",
+    "staff": false,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-08T00:00:00"
+   },
+   {
+    "by": "Instructor Mou",
+    "staff": true,
+    "text": "Check the Materials tab of that class for a short note.",
+    "at": "2026-11-09T00:00:00"
+   }
+  ]
+ },
+ {
+  "id": "c-25",
+  "title": "Which topics are most important this term? (3)",
+  "body": "Looking for a short explanation with an example.",
+  "by": "Rafi Hossain",
+  "uid": "u-st20",
+  "at": "2026-10-14T00:00:00",
+  "pinned": false,
+  "resolved": false,
+  "replies": [
+   {
+    "by": "Tamanna Rahman",
+    "staff": false,
+    "text": "Good question. I will cover this in the next support session.",
+    "at": "2026-11-08T00:00:00"
+   },
+   {
+    "by": "Fahim Das",
+    "staff": false,
+    "text": "This helped me too, thanks for sharing.",
+    "at": "2026-11-08T00:00:00"
+   }
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "n-0",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-14T00:00:00"
+ },
+ {
+  "id": "n-1",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-13T19:00:00"
+ },
+ {
+  "id": "n-2",
+  "msg": "Course sent for review",
+  "type": "info",
+  "at": "2026-11-13T14:00:00"
+ },
+ {
+  "id": "n-3",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-13T09:00:00"
+ },
+ {
+  "id": "n-4",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-13T04:00:00"
+ },
+ {
+  "id": "n-5",
+  "msg": "Course sent for review",
+  "type": "info",
+  "at": "2026-11-12T23:00:00"
+ },
+ {
+  "id": "n-6",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-12T18:00:00"
+ },
+ {
+  "id": "n-7",
+  "msg": "Course sent for review",
+  "type": "info",
+  "at": "2026-11-12T13:00:00"
+ },
+ {
+  "id": "n-8",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-12T08:00:00"
+ },
+ {
+  "id": "n-9",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-12T03:00:00"
+ },
+ {
+  "id": "n-10",
+  "msg": "Course sent for review",
+  "type": "info",
+  "at": "2026-11-11T22:00:00"
+ },
+ {
+  "id": "n-11",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-11T17:00:00"
+ },
+ {
+  "id": "n-12",
+  "msg": "Payment verified automatically",
+  "type": "info",
+  "at": "2026-11-11T12:00:00"
+ },
+ {
+  "id": "n-13",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-11T07:00:00"
+ },
+ {
+  "id": "n-14",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-11T02:00:00"
+ },
+ {
+  "id": "n-15",
+  "msg": "Payment verified automatically",
+  "type": "info",
+  "at": "2026-11-10T21:00:00"
+ },
+ {
+  "id": "n-16",
+  "msg": "Course sent for review",
+  "type": "info",
+  "at": "2026-11-10T16:00:00"
+ },
+ {
+  "id": "n-17",
+  "msg": "Class reminder sent to all batches",
+  "type": "info",
+  "at": "2026-11-10T11:00:00"
+ },
+ {
+  "id": "n-18",
+  "msg": "Payment verified automatically",
+  "type": "info",
+  "at": "2026-11-10T06:00:00"
+ },
+ {
+  "id": "n-19",
+  "msg": "Weekly report generated",
+  "type": "info",
+  "at": "2026-11-10T01:00:00"
+ }
+]

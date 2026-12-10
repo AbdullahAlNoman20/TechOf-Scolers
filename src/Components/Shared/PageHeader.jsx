@@ -1,0 +1,2 @@
+import {Printer} from 'lucide-react'
+export default function PageHeader({title,sub,children}){return <div className="mb-4 flex flex-wrap items-end justify-between gap-3"><div><h1 className="text-2xl font-bold">{title}</h1>{sub&&<p className="text-sm text-navy/70">{sub}</p>}</div><div className="flex gap-2 print:hidden">{children}<button className="btn btn-gold" onClick={()=>window.print()}><Printer size={16}/>Print</button></div></div>}

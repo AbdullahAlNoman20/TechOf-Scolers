@@ -1,0 +1,263 @@
+[
+ {
+  "id": 1,
+  "title": "Accounting live doubt class",
+  "teacher": "Dr. Rahim Uddin",
+  "at": "2026-11-10T00:00:00",
+  "time": "7:00 PM",
+  "replay": true,
+  "joined": [
+   "u-st0",
+   "u-st2",
+   "u-student",
+   "u-st35",
+   "u-st21",
+   "u-st18"
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Economics live doubt class",
+  "teacher": "Nusrat Jahan",
+  "at": "2026-11-11T00:00:00",
+  "time": "7:00 PM",
+  "replay": true,
+  "joined": [
+   "u-st33",
+   "u-st13",
+   "u-st25",
+   "u-st36",
+   "u-st18",
+   "u-st7",
+   "u-st12",
+   "u-st22",
+   "u-st29",
+   "u-st9",
+   "u-st3",
+   "u-student",
+   "u-st24",
+   "u-st6",
+   "u-st21",
+   "u-st31"
+  ]
+ },
+ {
+  "id": 3,
+  "title": "CSE live doubt class",
+  "teacher": "Tanvir Ahmed",
+  "at": "2026-11-12T00:00:00",
+  "time": "8:00 PM",
+  "replay": true,
+  "joined": [
+   "u-st3",
+   "u-st8",
+   "u-st16",
+   "u-st24",
+   "u-st15",
+   "u-student",
+   "u-st2",
+   "u-st21"
+  ]
+ },
+ {
+  "id": 4,
+  "title": "English live doubt class",
+  "teacher": "Sadia Islam",
+  "at": "2026-11-13T00:00:00",
+  "time": "9:00 PM",
+  "replay": true,
+  "joined": [
+   "u-st37",
+   "u-st32",
+   "u-st30",
+   "u-st14",
+   "u-st9",
+   "u-student",
+   "u-st1",
+   "u-st2",
+   "u-st0",
+   "u-st24",
+   "u-st4",
+   "u-st6",
+   "u-st29",
+   "u-st31",
+   "u-st23",
+   "u-st38",
+   "u-st34",
+   "u-st18",
+   "u-st16"
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Management live doubt class",
+  "teacher": "Mahbub Alam",
+  "at": "2026-11-14T00:00:00",
+  "time": "9:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st8",
+   "u-st25",
+   "u-st11",
+   "u-st32",
+   "u-st31",
+   "u-st38",
+   "u-st10",
+   "u-st35",
+   "u-st18",
+   "u-st3",
+   "u-st39"
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Marketing live doubt class",
+  "teacher": "Farhana Akter",
+  "at": "2026-11-15T00:00:00",
+  "time": "9:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st29",
+   "u-st33",
+   "u-student",
+   "u-st23",
+   "u-st26",
+   "u-st28"
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Finance live doubt class",
+  "teacher": "Dr. Rahim Uddin",
+  "at": "2026-11-16T00:00:00",
+  "time": "7:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st10",
+   "u-st13",
+   "u-st5",
+   "u-st15",
+   "u-st38",
+   "u-st1",
+   "u-st6",
+   "u-st20",
+   "u-st36",
+   "u-st2",
+   "u-st7",
+   "u-st19",
+   "u-st16",
+   "u-st32",
+   "u-st12",
+   "u-st26",
+   "u-st31",
+   "u-st29",
+   "u-st8"
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Physics live doubt class",
+  "teacher": "Nusrat Jahan",
+  "at": "2026-11-17T00:00:00",
+  "time": "9:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st4",
+   "u-st31",
+   "u-student",
+   "u-st9",
+   "u-st15",
+   "u-st14",
+   "u-st11",
+   "u-st36",
+   "u-st19",
+   "u-st33",
+   "u-st27"
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Mathematics live doubt class",
+  "teacher": "Tanvir Ahmed",
+  "at": "2026-11-18T00:00:00",
+  "time": "8:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st37",
+   "u-st14",
+   "u-st23",
+   "u-st33",
+   "u-st29",
+   "u-st35",
+   "u-st32",
+   "u-student",
+   "u-st0",
+   "u-st26",
+   "u-st34",
+   "u-st22",
+   "u-st6",
+   "u-st17",
+   "u-st8"
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Sociology live doubt class",
+  "teacher": "Sadia Islam",
+  "at": "2026-11-19T00:00:00",
+  "time": "7:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st38",
+   "u-st36",
+   "u-st3",
+   "u-st35",
+   "u-st9",
+   "u-st8",
+   "u-st1",
+   "u-st0",
+   "u-st6",
+   "u-st5",
+   "u-st18",
+   "u-st28",
+   "u-st4",
+   "u-st10",
+   "u-st37",
+   "u-st21",
+   "u-student"
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Political Science live doubt class",
+  "teacher": "Mahbub Alam",
+  "at": "2026-11-20T00:00:00",
+  "time": "7:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st7",
+   "u-st1",
+   "u-st3",
+   "u-st38",
+   "u-st37",
+   "u-st22"
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Bangla live doubt class",
+  "teacher": "Farhana Akter",
+  "at": "2026-11-21T00:00:00",
+  "time": "7:00 PM",
+  "replay": false,
+  "joined": [
+   "u-st23",
+   "u-st5",
+   "u-st14",
+   "u-st12",
+   "u-st36",
+   "u-st6",
+   "u-st1"
+  ]
+ }
+]

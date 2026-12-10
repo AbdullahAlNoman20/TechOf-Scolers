@@ -1,0 +1,326 @@
+{
+ "u-super": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-admin": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-teacher": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-support": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-student": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-t0": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-t1": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-t2": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-t3": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-t4": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-s0": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-s1": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-s2": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-a1": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st0": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st1": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st2": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st3": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st4": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st5": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st6": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st7": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st8": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st9": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st10": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st11": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st12": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st13": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st14": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st15": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st16": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st17": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st18": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st19": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st20": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st21": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st22": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st23": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st24": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st25": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st26": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st27": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st28": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st29": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st30": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st31": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st32": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st33": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st34": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st35": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ },
+ "u-st36": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st37": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st38": {
+  "email": true,
+  "sms": true,
+  "push": true,
+  "lang": "Bangla"
+ },
+ "u-st39": {
+  "email": true,
+  "sms": false,
+  "push": true,
+  "lang": "English"
+ }
+}

@@ -1,0 +1,20 @@
+import {Navigate} from 'react-router-dom'
+import {NAV,can} from '../../Components/constants/navigation'
+import {useAuth} from '../../Components/hooks/useAuth'
+import Dashboard from './dashboard/Dashboard'
+import Courses from './courses/Courses'
+import Learn from './learning/Learn'
+import Live from './live/Live'
+import Doubts from './support/Doubts'
+import Exams from './exams/Exams'
+import Studio from './studio/Studio'
+import Admin from './admin/Admin'
+import AIHub from './ai/AIHub'
+import Circle from './circle/Circle'
+import Assignments from './assignments/Assignments'
+import Insights from './insights/Insights'
+import Settings from './settings/Settings'
+import Business from './business/Business'
+const PAGES={dashboard:Dashboard,courses:Courses,learn:Learn,live:Live,doubts:Doubts,exams:Exams,studio:Studio,admin:Admin,ai:AIHub,circle:Circle,assignments:Assignments,insights:Insights,settings:Settings,business:Business}
+const Guard=({n,children})=>{const {user}=useAuth();return can(user,n)?children:<div className="glass">You do not have access to this page. Ask the Super Admin.</div>}
+export const routesFor=()=>[{index:true,element:<Navigate to="dashboard" replace/>},...NAV.map(n=>{const C=PAGES[n.to];return{path:n.to,element:<Guard n={n}><C/></Guard>}})]

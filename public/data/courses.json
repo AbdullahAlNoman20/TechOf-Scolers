@@ -1,0 +1,926 @@
+[
+ {
+  "id": 1,
+  "title": "Accounting Honours Complete Course",
+  "dept": "Accounting",
+  "by": "Dr. Rahim Uddin",
+  "tid": "u-teacher",
+  "price": 1500,
+  "rating": 4.2,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Accounting Equation",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Double Entry",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Trial Balance",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Depreciation",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Accounting Equation: assets equal liabilities plus equity",
+   "Understand Double Entry: every transaction affects two accounts",
+   "Understand Trial Balance: a list of ledger balances to check debits equal credits",
+   "Understand Depreciation: spreading an asset cost over its useful life",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Accounting Equation",
+   "Double Entry",
+   "Trial Balance",
+   "Depreciation",
+   "Accounting",
+   "Exam Preparation"
+  ],
+  "students": 1266,
+  "hours": 2.7,
+  "level": "Honours",
+  "about": "A complete honours-level Accounting course with daily video classes, live doubt sessions, quizzes and assignments, taught by Dr. Rahim Uddin."
+ },
+ {
+  "id": 2,
+  "title": "Economics Honours Complete Course",
+  "dept": "Economics",
+  "by": "Nusrat Jahan",
+  "tid": "u-t0",
+  "price": 1500,
+  "rating": 4.5,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Demand Curve",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Elasticity",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Opportunity Cost",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Market Equilibrium",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Demand Curve: shows quantity demanded at each price",
+   "Understand Elasticity: responsiveness of quantity to a price change",
+   "Understand Opportunity Cost: the value of the next best alternative given up",
+   "Understand Market Equilibrium: where supply equals demand",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Demand Curve",
+   "Elasticity",
+   "Opportunity Cost",
+   "Market Equilibrium",
+   "Economics",
+   "Exam Preparation"
+  ],
+  "students": 1688,
+  "hours": 2.5,
+  "level": "Honours",
+  "about": "A complete honours-level Economics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Nusrat Jahan."
+ },
+ {
+  "id": 3,
+  "title": "CSE Honours Complete Course",
+  "dept": "CSE",
+  "by": "Tanvir Ahmed",
+  "tid": "u-t1",
+  "price": 2200,
+  "rating": 4.4,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Array",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Linked List",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Binary Tree",
+      "d": 31,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Big O Notation",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Array: a fixed-size block of items indexed from zero",
+   "Understand Linked List: nodes connected by pointers",
+   "Understand Binary Tree: a tree where each node has at most two children",
+   "Understand Big O Notation: describes how running time grows with input size",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Array",
+   "Linked List",
+   "Binary Tree",
+   "Big O Notation",
+   "CSE",
+   "Exam Preparation"
+  ],
+  "students": 2391,
+  "hours": 2.7,
+  "level": "Honours",
+  "about": "A complete honours-level CSE course with daily video classes, live doubt sessions, quizzes and assignments, taught by Tanvir Ahmed."
+ },
+ {
+  "id": 4,
+  "title": "English Honours Complete Course",
+  "dept": "English",
+  "by": "Sadia Islam",
+  "tid": "u-t2",
+  "price": 1500,
+  "rating": 4.6,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Metaphor",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Syntax",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Irony",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Sonnet",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Metaphor: a direct comparison without using like or as",
+   "Understand Syntax: the arrangement of words in a sentence",
+   "Understand Irony: expression where meaning is opposite to the words",
+   "Understand Sonnet: a fourteen-line poem",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Metaphor",
+   "Syntax",
+   "Irony",
+   "Sonnet",
+   "English",
+   "Exam Preparation"
+  ],
+  "students": 338,
+  "hours": 2.7,
+  "level": "Honours",
+  "about": "A complete honours-level English course with daily video classes, live doubt sessions, quizzes and assignments, taught by Sadia Islam."
+ },
+ {
+  "id": 5,
+  "title": "Management Honours Complete Course",
+  "dept": "Management",
+  "by": "Mahbub Alam",
+  "tid": "u-t3",
+  "price": 1800,
+  "rating": 4.7,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "SWOT Analysis",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Span of Control",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Delegation",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Maslow Hierarchy",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand SWOT Analysis: strengths, weaknesses, opportunities and threats",
+   "Understand Span of Control: number of subordinates a manager supervises",
+   "Understand Delegation: assigning authority and tasks to others",
+   "Understand Maslow Hierarchy: a five-level pyramid of human needs",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "SWOT Analysis",
+   "Span of Control",
+   "Delegation",
+   "Maslow Hierarchy",
+   "Management",
+   "Exam Preparation"
+  ],
+  "students": 2127,
+  "hours": 2.7,
+  "level": "Honours",
+  "about": "A complete honours-level Management course with daily video classes, live doubt sessions, quizzes and assignments, taught by Mahbub Alam."
+ },
+ {
+  "id": 6,
+  "title": "Marketing Honours Complete Course",
+  "dept": "Marketing",
+  "by": "Farhana Akter",
+  "tid": "u-t4",
+  "price": 3000,
+  "rating": 4.4,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Market Segmentation",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Brand Equity",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Marketing Mix",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Positioning",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Market Segmentation: dividing a market into groups with similar needs",
+   "Understand Brand Equity: the value a brand adds to a product",
+   "Understand Marketing Mix: product, price, place and promotion",
+   "Understand Positioning: the place a brand holds in the buyer mind",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Market Segmentation",
+   "Brand Equity",
+   "Marketing Mix",
+   "Positioning",
+   "Marketing",
+   "Exam Preparation"
+  ],
+  "students": 1240,
+  "hours": 2.5,
+  "level": "Honours",
+  "about": "A complete honours-level Marketing course with daily video classes, live doubt sessions, quizzes and assignments, taught by Farhana Akter."
+ },
+ {
+  "id": 7,
+  "title": "Finance Honours Complete Course",
+  "dept": "Finance",
+  "by": "Dr. Rahim Uddin",
+  "tid": "u-teacher",
+  "price": 2500,
+  "rating": 4.6,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Time Value of Money",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Capital Budgeting",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Diversification",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Liquidity",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Time Value of Money: a taka today is worth more than a taka tomorrow",
+   "Understand Capital Budgeting: evaluating long-term investment projects",
+   "Understand Diversification: spreading investment to reduce risk",
+   "Understand Liquidity: how quickly an asset turns into cash",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Time Value of Money",
+   "Capital Budgeting",
+   "Diversification",
+   "Liquidity",
+   "Finance",
+   "Exam Preparation"
+  ],
+  "students": 432,
+  "hours": 2.8,
+  "level": "Honours",
+  "about": "A complete honours-level Finance course with daily video classes, live doubt sessions, quizzes and assignments, taught by Dr. Rahim Uddin."
+ },
+ {
+  "id": 8,
+  "title": "Physics Honours Complete Course",
+  "dept": "Physics",
+  "by": "Nusrat Jahan",
+  "tid": "u-t0",
+  "price": 2500,
+  "rating": 4.3,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Newton Second Law",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Entropy",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Refraction",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Ohm Law",
+      "d": 31,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Newton Second Law: force equals mass times acceleration",
+   "Understand Entropy: a measure of disorder in a system",
+   "Understand Refraction: bending of light as it changes medium",
+   "Understand Ohm Law: voltage equals current times resistance",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Newton Second Law",
+   "Entropy",
+   "Refraction",
+   "Ohm Law",
+   "Physics",
+   "Exam Preparation"
+  ],
+  "students": 862,
+  "hours": 3.0,
+  "level": "Honours",
+  "about": "A complete honours-level Physics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Nusrat Jahan."
+ },
+ {
+  "id": 9,
+  "title": "Mathematics Honours Complete Course",
+  "dept": "Mathematics",
+  "by": "Tanvir Ahmed",
+  "tid": "u-t1",
+  "price": 2200,
+  "rating": 4.2,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Derivative",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Matrix",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Limit",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Probability",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Derivative: rate of change of a function",
+   "Understand Matrix: a rectangular array of numbers",
+   "Understand Limit: the value a function approaches",
+   "Understand Probability: a measure of how likely an event is",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Derivative",
+   "Matrix",
+   "Limit",
+   "Probability",
+   "Mathematics",
+   "Exam Preparation"
+  ],
+  "students": 683,
+  "hours": 2.6,
+  "level": "Honours",
+  "about": "A complete honours-level Mathematics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Tanvir Ahmed."
+ },
+ {
+  "id": 10,
+  "title": "Sociology Honours Complete Course",
+  "dept": "Sociology",
+  "by": "Sadia Islam",
+  "tid": "u-t2",
+  "price": 2500,
+  "rating": 4.8,
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Socialization",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Social Stratification",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Anomie",
+      "d": 32,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Culture",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Socialization: learning the norms of a society",
+   "Understand Social Stratification: ranking of people in layers of society",
+   "Understand Anomie: a state of normlessness",
+   "Understand Culture: shared beliefs, values and practices",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Socialization",
+   "Social Stratification",
+   "Anomie",
+   "Culture",
+   "Sociology",
+   "Exam Preparation"
+  ],
+  "students": 1742,
+  "hours": 2.8,
+  "level": "Honours",
+  "about": "A complete honours-level Sociology course with daily video classes, live doubt sessions, quizzes and assignments, taught by Sadia Islam."
+ },
+ {
+  "id": 11,
+  "title": "Political Science Honours Complete Course",
+  "dept": "Political Science",
+  "by": "Mahbub Alam",
+  "tid": "u-t3",
+  "price": 1500,
+  "rating": 4.5,
+  "status": "review",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Sovereignty",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Separation of Powers",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Federalism",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Social Contract",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Sovereignty: supreme authority within a territory",
+   "Understand Separation of Powers: dividing government into branches",
+   "Understand Federalism: power shared between central and regional governments",
+   "Understand Social Contract: agreement between people and government",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Sovereignty",
+   "Separation of Powers",
+   "Federalism",
+   "Social Contract",
+   "Political Science",
+   "Exam Preparation"
+  ],
+  "students": 2141,
+  "hours": 2.6,
+  "level": "Honours",
+  "about": "A complete honours-level Political Science course with daily video classes, live doubt sessions, quizzes and assignments, taught by Mahbub Alam."
+ },
+ {
+  "id": 12,
+  "title": "Bangla Honours Complete Course",
+  "dept": "Bangla",
+  "by": "Farhana Akter",
+  "tid": "u-t4",
+  "price": 3000,
+  "rating": 4.9,
+  "status": "review",
+  "modules": [
+   {
+    "t": "Foundations",
+    "lessons": [
+     {
+      "t": "Alankar",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Chhanda",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Applications",
+    "lessons": [
+     {
+      "t": "Sandhi",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Samas",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Revision",
+    "lessons": [
+     {
+      "t": "Previous Year Questions",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mock Exam Review",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Alankar: figures of speech in Bangla literature",
+   "Understand Chhanda: metre and rhythm in Bangla poetry",
+   "Understand Sandhi: joining of sounds between words",
+   "Understand Samas: compound word formation",
+   "Practise with daily quizzes and assignments",
+   "Prepare for honours exams with mock tests"
+  ],
+  "skills": [
+   "Alankar",
+   "Chhanda",
+   "Sandhi",
+   "Samas",
+   "Bangla",
+   "Exam Preparation"
+  ],
+  "students": 1229,
+  "hours": 2.7,
+  "level": "Honours",
+  "about": "A complete honours-level Bangla course with daily video classes, live doubt sessions, quizzes and assignments, taught by Farhana Akter."
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "id": "q-0-0",
+  "dept": "Accounting",
+  "q": "Which term matches: \"Assets equal liabilities plus equity\"?",
+  "o": [
+   "Trial Balance",
+   "Double Entry",
+   "Accounting Equation"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-0-1",
+  "dept": "Accounting",
+  "q": "Which term matches: \"Every transaction affects two accounts\"?",
+  "o": [
+   "Double Entry",
+   "Accounting Equation",
+   "Trial Balance"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-0-2",
+  "dept": "Accounting",
+  "q": "Which term matches: \"A list of ledger balances to check debits equal credits\"?",
+  "o": [
+   "Double Entry",
+   "Accounting Equation",
+   "Trial Balance"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-0-3",
+  "dept": "Accounting",
+  "q": "Which term matches: \"Spreading an asset cost over its useful life\"?",
+  "o": [
+   "Double Entry",
+   "Depreciation",
+   "Accounting Equation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-1-0",
+  "dept": "Economics",
+  "q": "Which term matches: \"Shows quantity demanded at each price\"?",
+  "o": [
+   "Opportunity Cost",
+   "Demand Curve",
+   "Elasticity"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-1-1",
+  "dept": "Economics",
+  "q": "Which term matches: \"Responsiveness of quantity to a price change\"?",
+  "o": [
+   "Opportunity Cost",
+   "Elasticity",
+   "Demand Curve"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-1-2",
+  "dept": "Economics",
+  "q": "Which term matches: \"The value of the next best alternative given up\"?",
+  "o": [
+   "Demand Curve",
+   "Elasticity",
+   "Opportunity Cost"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-1-3",
+  "dept": "Economics",
+  "q": "Which term matches: \"Where supply equals demand\"?",
+  "o": [
+   "Elasticity",
+   "Market Equilibrium",
+   "Demand Curve"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-2-0",
+  "dept": "CSE",
+  "q": "Which term matches: \"A fixed-size block of items indexed from zero\"?",
+  "o": [
+   "Binary Tree",
+   "Linked List",
+   "Array"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-2-1",
+  "dept": "CSE",
+  "q": "Which term matches: \"Nodes connected by pointers\"?",
+  "o": [
+   "Array",
+   "Binary Tree",
+   "Linked List"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-2-2",
+  "dept": "CSE",
+  "q": "Which term matches: \"A tree where each node has at most two children\"?",
+  "o": [
+   "Linked List",
+   "Array",
+   "Binary Tree"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-2-3",
+  "dept": "CSE",
+  "q": "Which term matches: \"Describes how running time grows with input size\"?",
+  "o": [
+   "Linked List",
+   "Big O Notation",
+   "Array"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-3-0",
+  "dept": "English",
+  "q": "Which term matches: \"A direct comparison without using like or as\"?",
+  "o": [
+   "Irony",
+   "Syntax",
+   "Metaphor"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-3-1",
+  "dept": "English",
+  "q": "Which term matches: \"The arrangement of words in a sentence\"?",
+  "o": [
+   "Metaphor",
+   "Syntax",
+   "Irony"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-3-2",
+  "dept": "English",
+  "q": "Which term matches: \"Expression where meaning is opposite to the words\"?",
+  "o": [
+   "Metaphor",
+   "Irony",
+   "Syntax"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-3-3",
+  "dept": "English",
+  "q": "Which term matches: \"A fourteen-line poem\"?",
+  "o": [
+   "Metaphor",
+   "Syntax",
+   "Sonnet"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-4-0",
+  "dept": "Management",
+  "q": "Which term matches: \"Strengths, weaknesses, opportunities and threats\"?",
+  "o": [
+   "Delegation",
+   "SWOT Analysis",
+   "Span of Control"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-4-1",
+  "dept": "Management",
+  "q": "Which term matches: \"Number of subordinates a manager supervises\"?",
+  "o": [
+   "SWOT Analysis",
+   "Delegation",
+   "Span of Control"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-4-2",
+  "dept": "Management",
+  "q": "Which term matches: \"Assigning authority and tasks to others\"?",
+  "o": [
+   "SWOT Analysis",
+   "Span of Control",
+   "Delegation"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-4-3",
+  "dept": "Management",
+  "q": "Which term matches: \"A five-level pyramid of human needs\"?",
+  "o": [
+   "SWOT Analysis",
+   "Maslow Hierarchy",
+   "Span of Control"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-5-0",
+  "dept": "Marketing",
+  "q": "Which term matches: \"Dividing a market into groups with similar needs\"?",
+  "o": [
+   "Market Segmentation",
+   "Brand Equity",
+   "Marketing Mix"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-5-1",
+  "dept": "Marketing",
+  "q": "Which term matches: \"The value a brand adds to a product\"?",
+  "o": [
+   "Market Segmentation",
+   "Brand Equity",
+   "Marketing Mix"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-5-2",
+  "dept": "Marketing",
+  "q": "Which term matches: \"Product, price, place and promotion\"?",
+  "o": [
+   "Brand Equity",
+   "Marketing Mix",
+   "Market Segmentation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-5-3",
+  "dept": "Marketing",
+  "q": "Which term matches: \"The place a brand holds in the buyer mind\"?",
+  "o": [
+   "Market Segmentation",
+   "Brand Equity",
+   "Positioning"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-6-0",
+  "dept": "Finance",
+  "q": "Which term matches: \"A taka today is worth more than a taka tomorrow\"?",
+  "o": [
+   "Time Value of Money",
+   "Capital Budgeting",
+   "Diversification"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-6-1",
+  "dept": "Finance",
+  "q": "Which term matches: \"Evaluating long-term investment projects\"?",
+  "o": [
+   "Capital Budgeting",
+   "Diversification",
+   "Time Value of Money"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-6-2",
+  "dept": "Finance",
+  "q": "Which term matches: \"Spreading investment to reduce risk\"?",
+  "o": [
+   "Diversification",
+   "Time Value of Money",
+   "Capital Budgeting"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-6-3",
+  "dept": "Finance",
+  "q": "Which term matches: \"How quickly an asset turns into cash\"?",
+  "o": [
+   "Liquidity",
+   "Capital Budgeting",
+   "Time Value of Money"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-7-0",
+  "dept": "Physics",
+  "q": "Which term matches: \"Force equals mass times acceleration\"?",
+  "o": [
+   "Entropy",
+   "Newton Second Law",
+   "Refraction"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-7-1",
+  "dept": "Physics",
+  "q": "Which term matches: \"A measure of disorder in a system\"?",
+  "o": [
+   "Entropy",
+   "Refraction",
+   "Newton Second Law"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-7-2",
+  "dept": "Physics",
+  "q": "Which term matches: \"Bending of light as it changes medium\"?",
+  "o": [
+   "Refraction",
+   "Newton Second Law",
+   "Entropy"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-7-3",
+  "dept": "Physics",
+  "q": "Which term matches: \"Voltage equals current times resistance\"?",
+  "o": [
+   "Entropy",
+   "Newton Second Law",
+   "Ohm Law"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-8-0",
+  "dept": "Mathematics",
+  "q": "Which term matches: \"Rate of change of a function\"?",
+  "o": [
+   "Derivative",
+   "Limit",
+   "Matrix"
+  ],
+  "a": 0
+ },
+ {
+  "id": "q-8-1",
+  "dept": "Mathematics",
+  "q": "Which term matches: \"A rectangular array of numbers\"?",
+  "o": [
+   "Derivative",
+   "Matrix",
+   "Limit"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-8-2",
+  "dept": "Mathematics",
+  "q": "Which term matches: \"The value a function approaches\"?",
+  "o": [
+   "Matrix",
+   "Limit",
+   "Derivative"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-8-3",
+  "dept": "Mathematics",
+  "q": "Which term matches: \"A measure of how likely an event is\"?",
+  "o": [
+   "Derivative",
+   "Probability",
+   "Matrix"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-9-0",
+  "dept": "Sociology",
+  "q": "Which term matches: \"Learning the norms of a society\"?",
+  "o": [
+   "Social Stratification",
+   "Socialization",
+   "Anomie"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-9-1",
+  "dept": "Sociology",
+  "q": "Which term matches: \"Ranking of people in layers of society\"?",
+  "o": [
+   "Socialization",
+   "Social Stratification",
+   "Anomie"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-9-2",
+  "dept": "Sociology",
+  "q": "Which term matches: \"A state of normlessness\"?",
+  "o": [
+   "Social Stratification",
+   "Anomie",
+   "Socialization"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-9-3",
+  "dept": "Sociology",
+  "q": "Which term matches: \"Shared beliefs, values and practices\"?",
+  "o": [
+   "Social Stratification",
+   "Culture",
+   "Socialization"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-10-0",
+  "dept": "Political Science",
+  "q": "Which term matches: \"Supreme authority within a territory\"?",
+  "o": [
+   "Federalism",
+   "Separation of Powers",
+   "Sovereignty"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-10-1",
+  "dept": "Political Science",
+  "q": "Which term matches: \"Dividing government into branches\"?",
+  "o": [
+   "Sovereignty",
+   "Separation of Powers",
+   "Federalism"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-10-2",
+  "dept": "Political Science",
+  "q": "Which term matches: \"Power shared between central and regional governments\"?",
+  "o": [
+   "Separation of Powers",
+   "Federalism",
+   "Sovereignty"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-10-3",
+  "dept": "Political Science",
+  "q": "Which term matches: \"Agreement between people and government\"?",
+  "o": [
+   "Sovereignty",
+   "Social Contract",
+   "Separation of Powers"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-11-0",
+  "dept": "Bangla",
+  "q": "Which term matches: \"Figures of speech in Bangla literature\"?",
+  "o": [
+   "Sandhi",
+   "Chhanda",
+   "Alankar"
+  ],
+  "a": 2
+ },
+ {
+  "id": "q-11-1",
+  "dept": "Bangla",
+  "q": "Which term matches: \"Metre and rhythm in Bangla poetry\"?",
+  "o": [
+   "Alankar",
+   "Chhanda",
+   "Sandhi"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-11-2",
+  "dept": "Bangla",
+  "q": "Which term matches: \"Joining of sounds between words\"?",
+  "o": [
+   "Alankar",
+   "Sandhi",
+   "Chhanda"
+  ],
+  "a": 1
+ },
+ {
+  "id": "q-11-3",
+  "dept": "Bangla",
+  "q": "Which term matches: \"Compound word formation\"?",
+  "o": [
+   "Samas",
+   "Alankar",
+   "Chhanda"
+  ],
+  "a": 0
+ }
+]

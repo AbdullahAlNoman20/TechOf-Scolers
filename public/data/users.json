@@ -1,0 +1,974 @@
+[
+ {
+  "id": "u-super",
+  "name": "Super Admin",
+  "email": "super@scholar.test",
+  "role": "super",
+  "status": "active",
+  "demo": true,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "প্রতিষ্ঠাতা ও সুপার অ্যাডমিন",
+   "en": "Founder and Super Admin"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-admin",
+  "name": "Admin Karim",
+  "email": "admin@scholar.test",
+  "role": "admin",
+  "status": "active",
+  "demo": true,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "অ্যাডমিন, অপারেশনস",
+   "en": "Admin, Operations"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-teacher",
+  "name": "Dr. Rahim Uddin",
+  "email": "teacher@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": true,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Finance",
+   "en": "Course Teacher, Finance"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-support",
+  "name": "Support Sadia",
+  "email": "support@scholar.test",
+  "role": "support",
+  "status": "active",
+  "demo": true,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "সাপোর্ট ইন্সট্রাক্টর",
+   "en": "Support Instructor"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-student",
+  "name": "Rafi Hossain",
+  "email": "student@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": true,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-t0",
+  "name": "Nusrat Jahan",
+  "email": "t0@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Physics",
+   "en": "Course Teacher, Physics"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-t1",
+  "name": "Tanvir Ahmed",
+  "email": "t1@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Mathematics",
+   "en": "Course Teacher, Mathematics"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-t2",
+  "name": "Sadia Islam",
+  "email": "t2@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Sociology",
+   "en": "Course Teacher, Sociology"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-t3",
+  "name": "Mahbub Alam",
+  "email": "t3@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Political Science",
+   "en": "Course Teacher, Political Science"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-t4",
+  "name": "Farhana Akter",
+  "email": "t4@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "কোর্স শিক্ষক, Bangla",
+   "en": "Course Teacher, Bangla"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-s0",
+  "name": "Instructor Mou",
+  "email": "s0@scholar.test",
+  "role": "support",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "সাপোর্ট ইন্সট্রাক্টর",
+   "en": "Support Instructor"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-s1",
+  "name": "Instructor Jahid",
+  "email": "s1@scholar.test",
+  "role": "support",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "সাপোর্ট ইন্সট্রাক্টর",
+   "en": "Support Instructor"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-s2",
+  "name": "Instructor Rima",
+  "email": "s2@scholar.test",
+  "role": "support",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "সাপোর্ট ইন্সট্রাক্টর",
+   "en": "Support Instructor"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-a1",
+  "name": "Admin Salma",
+  "email": "a1@scholar.test",
+  "role": "admin",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "অ্যাডমিন, অপারেশনস",
+   "en": "Admin, Operations"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st0",
+  "name": "Rafi Hossain",
+  "email": "student0@scholar.test",
+  "role": "student",
+  "status": "suspended",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st1",
+  "name": "Tasnia Rahman",
+  "email": "student1@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st2",
+  "name": "Imran Khan",
+  "email": "student2@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st3",
+  "name": "Sumaiya Chowdhury",
+  "email": "student3@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st4",
+  "name": "Arif Akter",
+  "email": "student4@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st5",
+  "name": "Nabila Islam",
+  "email": "student5@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st6",
+  "name": "Sakib Sarker",
+  "email": "student6@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st7",
+  "name": "Mim Mia",
+  "email": "student7@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st8",
+  "name": "Fahim Das",
+  "email": "student8@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st9",
+  "name": "Anika Ahmed",
+  "email": "student9@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st10",
+  "name": "Rakib Hossain",
+  "email": "student10@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st11",
+  "name": "Tamanna Rahman",
+  "email": "student11@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st12",
+  "name": "Shuvo Khan",
+  "email": "student12@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st13",
+  "name": "Jannat Chowdhury",
+  "email": "student13@scholar.test",
+  "role": "student",
+  "status": "suspended",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st14",
+  "name": "Nayeem Akter",
+  "email": "student14@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st15",
+  "name": "Lamia Islam",
+  "email": "student15@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st16",
+  "name": "Habib Sarker",
+  "email": "student16@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st17",
+  "name": "Sadika Mia",
+  "email": "student17@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st18",
+  "name": "Mehedi Das",
+  "email": "student18@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st19",
+  "name": "Orin Ahmed",
+  "email": "student19@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st20",
+  "name": "Rafi Hossain",
+  "email": "student20@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st21",
+  "name": "Tasnia Rahman",
+  "email": "student21@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st22",
+  "name": "Imran Khan",
+  "email": "student22@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st23",
+  "name": "Sumaiya Chowdhury",
+  "email": "student23@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st24",
+  "name": "Arif Akter",
+  "email": "student24@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st25",
+  "name": "Nabila Islam",
+  "email": "student25@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st26",
+  "name": "Sakib Sarker",
+  "email": "student26@scholar.test",
+  "role": "student",
+  "status": "suspended",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st27",
+  "name": "Mim Mia",
+  "email": "student27@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st28",
+  "name": "Fahim Das",
+  "email": "student28@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st29",
+  "name": "Anika Ahmed",
+  "email": "student29@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st30",
+  "name": "Rakib Hossain",
+  "email": "student30@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st31",
+  "name": "Tamanna Rahman",
+  "email": "student31@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st32",
+  "name": "Shuvo Khan",
+  "email": "student32@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st33",
+  "name": "Jannat Chowdhury",
+  "email": "student33@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st34",
+  "name": "Nayeem Akter",
+  "email": "student34@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st35",
+  "name": "Lamia Islam",
+  "email": "student35@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#0B3A7A",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st36",
+  "name": "Habib Sarker",
+  "email": "student36@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st37",
+  "name": "Sadika Mia",
+  "email": "student37@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#1A8F94",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st38",
+  "name": "Mehedi Das",
+  "email": "student38@scholar.test",
+  "role": "student",
+  "status": "active",
+  "demo": false,
+  "color": "#F2B233",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ },
+ {
+  "id": "u-st39",
+  "name": "Orin Ahmed",
+  "email": "student39@scholar.test",
+  "role": "student",
+  "status": "suspended",
+  "demo": false,
+  "color": "#7BA7D9",
+  "perms": [],
+  "title": {
+   "bn": "শিক্ষার্থী",
+   "en": "Student"
+  },
+  "bio": {
+   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
+   "en": "Teaches honours students in simple language with years of classroom experience."
+  }
+ }
+]

@@ -1,0 +1,325 @@
+{
+ "hero": {
+  "title": {
+   "bn": "অনার্স পড়ুন সহজে, প্রস্তুতি নিন দ্রুত",
+   "en": "Learn honours subjects easily and prepare faster"
+  },
+  "sub": {
+   "bn": "প্রতিদিনের ভিডিও ক্লাস, লাইভ সেশন, প্রশ্ন-উত্তর ও এআই কোচ, সব এক জায়গায়।",
+   "en": "Daily video classes, live sessions, doubt support and an AI coach in one place."
+  }
+ },
+ "offer": {
+  "text": {
+   "bn": "নতুন শিক্ষার্থীদের জন্য ১০% ছাড়! কুপন:",
+   "en": "10% off for new learners! Coupon:"
+  }
+ },
+ "coupon": {
+  "code": "SCHOLAR10",
+  "percent": 10,
+  "text": {
+   "bn": "প্রথম কোর্সে ১০% ছাড়",
+   "en": "10% off your first course"
+  }
+ },
+ "features": [
+  {
+   "icon": "Sparkles",
+   "title": {
+    "bn": "স্কলার এআই কোচ",
+    "en": "Scholar AI coach"
+   },
+   "desc": {
+    "bn": "পরীক্ষার তারিখ দিলেই ফাস্ট-ট্র্যাক প্ল্যান, ২৪/৭ টিউটর ও রিক্যাপ কিট।",
+    "en": "Fast-Track plan from your exam date, a 24/7 tutor and recap kits."
+   }
+  },
+  {
+   "icon": "Video",
+   "title": {
+    "bn": "লাইভ ও রেকর্ডেড ক্লাস",
+    "en": "Live and recorded classes"
+   },
+   "desc": {
+    "bn": "প্রতিদিনের ক্লাস, স্বয়ংক্রিয় উপস্থিতি ও রিপ্লে।",
+    "en": "Daily classes with automatic attendance and replay."
+   }
+  },
+  {
+   "icon": "LifeBuoy",
+   "title": {
+    "bn": "ডাউট ডেস্ক",
+    "en": "Doubt Desk"
+   },
+   "desc": {
+    "bn": "প্রশ্ন করলেই ইন্সট্রাক্টরের কাছে চলে যায়, উত্তর পাবেন সরাসরি ক্লাসে।",
+    "en": "Ask a question and it reaches an instructor. The answer appears in your class."
+   }
+  },
+  {
+   "icon": "ShieldCheck",
+   "title": {
+    "bn": "সুরক্ষিত কনটেন্ট",
+    "en": "Protected content"
+   },
+   "desc": {
+    "bn": "ভিডিও ডাউনলোড বন্ধ, পরীক্ষায় নকল রোধে অটো-সাবমিট।",
+    "en": "Downloads disabled, and auto-submit on exams to stop cheating."
+   }
+  },
+  {
+   "icon": "Award",
+   "title": {
+    "bn": "ভেরিফায়েড সার্টিফিকেট",
+    "en": "Verified certificates"
+   },
+   "desc": {
+    "bn": "কোর্স শেষে প্রিন্টযোগ্য সার্টিফিকেট।",
+    "en": "Printable certificate when you finish a course."
+   }
+  },
+  {
+   "icon": "Smartphone",
+   "title": {
+    "bn": "মোবাইল ফ্রেন্ডলি",
+    "en": "Mobile friendly"
+   },
+   "desc": {
+    "bn": "ফোনে নিচের বারে সব সুবিধা।",
+    "en": "Everything one tap away from the phone bottom bar."
+   }
+  }
+ ],
+ "offers": [
+  {
+   "title": {
+    "bn": "আর্লি বার্ড অফার",
+    "en": "Early-bird offer"
+   },
+   "desc": {
+    "bn": "নতুন ব্যাচে আগে ভর্তি হলে বিশেষ ছাড়।",
+    "en": "Special price for early enrollment in new batches."
+   }
+  },
+  {
+   "title": {
+    "bn": "বান্ডেল কোর্স",
+    "en": "Course bundles"
+   },
+   "desc": {
+    "bn": "দুটি কোর্স একসাথে নিলে কম দামে।",
+    "en": "Take two courses together for less."
+   }
+  },
+  {
+   "title": {
+    "bn": "রেফার ও আয় করুন",
+    "en": "Refer and earn"
+   },
+   "desc": {
+    "bn": "বন্ধুকে রেফার করলে দুজনেই ছাড় পাবেন।",
+    "en": "Refer a friend and both of you get a discount."
+   }
+  }
+ ],
+ "stats": {
+  "pct": 91,
+  "text": {
+   "bn": "৯১% শিক্ষার্থী জানিয়েছেন তাদের পরীক্ষার প্রস্তুতি ও আত্মবিশ্বাস বেড়েছে।",
+   "en": "91% of learners said their exam preparation and confidence improved."
+  }
+ },
+ "testimonials": [
+  {
+   "name": "Rafi Hossain",
+   "dept": "Accounting",
+   "text": {
+    "bn": "ডাউট ডেস্কে প্রশ্ন করার দুই ঘণ্টার মধ্যে উত্তর পেয়েছি। পরীক্ষার আগে খুব কাজে লেগেছে।",
+    "en": "I got my doubt answered within two hours. It helped a lot before exams."
+   },
+   "rating": 4
+  },
+  {
+   "name": "Tasnia Rahman",
+   "dept": "Economics",
+   "text": {
+    "bn": "ফাস্ট-ট্র্যাক প্ল্যান মেনে ১০ দিনে পুরো সিলেবাস শেষ করেছি।",
+    "en": "I finished the full syllabus in 10 days with the Fast-Track plan."
+   },
+   "rating": 4
+  },
+  {
+   "name": "Imran Khan",
+   "dept": "CSE",
+   "text": {
+    "bn": "ক্লাস শেষ না করলে পরেরটা খোলে না, তাই নিয়মিত পড়া হয়।",
+    "en": "The next class stays locked until I finish, so I study regularly."
+   },
+   "rating": 5
+  },
+  {
+   "name": "Sumaiya Akter",
+   "dept": "English",
+   "text": {
+    "bn": "লাইভ ক্লাস ও রেকর্ডিং দুটোই পাই, মিস করলেও সমস্যা নেই।",
+    "en": "I get live classes and recordings, so missing one is no problem."
+   },
+   "rating": 5
+  },
+  {
+   "name": "Arif Islam",
+   "dept": "Management",
+   "text": {
+    "bn": "অ্যাসাইনমেন্টের কাউন্টডাউন দেখে সময়মতো জমা দিই।",
+    "en": "The assignment countdown helps me submit on time."
+   },
+   "rating": 4
+  },
+  {
+   "name": "Nabila Sarker",
+   "dept": "Marketing",
+   "text": {
+    "bn": "কোর্সের দাম সাশ্রয়ী আর কুপনে আরও কম।",
+    "en": "Affordable courses and coupons make it even cheaper."
+   },
+   "rating": 5
+  },
+  {
+   "name": "Sakib Das",
+   "dept": "Finance",
+   "text": {
+    "bn": "শিক্ষকরা খুব সহজ ভাষায় বোঝান।",
+    "en": "Teachers explain in very simple language."
+   },
+   "rating": 5
+  },
+  {
+   "name": "Mim Ahmed",
+   "dept": "Physics",
+   "text": {
+    "bn": "মোবাইলেই পুরো সিস্টেম চালাতে পারি।",
+    "en": "I can use the whole system on my phone."
+   },
+   "rating": 5
+  }
+ ],
+ "blog": [
+  {
+   "id": 0,
+   "tag": "Study",
+   "title": {
+    "bn": "পরীক্ষার ১০ দিন আগে কীভাবে পড়বেন",
+    "en": "How to study in the last 10 days"
+   },
+   "read": 6
+  },
+  {
+   "id": 1,
+   "tag": "Career",
+   "title": {
+    "bn": "অনার্সের পর চাকরির প্রস্তুতি",
+    "en": "Job preparation after honours"
+   },
+   "read": 8
+  },
+  {
+   "id": 2,
+   "tag": "Tips",
+   "title": {
+    "bn": "ভিডিও দেখে নোট নেওয়ার কৌশল",
+    "en": "Note-taking while watching videos"
+   },
+   "read": 5
+  },
+  {
+   "id": 3,
+   "tag": "AI",
+   "title": {
+    "bn": "পড়াশোনায় এআই ব্যবহারের সঠিক উপায়",
+    "en": "Using AI the right way for study"
+   },
+   "read": 7
+  },
+  {
+   "id": 4,
+   "tag": "Exam",
+   "title": {
+    "bn": "অনলাইন পরীক্ষায় সফল হওয়ার টিপস",
+    "en": "Tips for online exams"
+   },
+   "read": 4
+  },
+  {
+   "id": 5,
+   "tag": "Guide",
+   "title": {
+    "bn": "নতুন শিক্ষার্থীদের জন্য গাইড",
+    "en": "A guide for new learners"
+   },
+   "read": 5
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "bn": "এই প্ল্যাটফর্ম কাদের জন্য?",
+    "en": "Who is this platform for?"
+   },
+   "a": {
+    "bn": "বাংলাদেশের অনার্স স্তরের সব বিভাগের শিক্ষার্থীদের জন্য।",
+    "en": "For honours-level students of every department in Bangladesh."
+   }
+  },
+  {
+   "q": {
+    "bn": "পেমেন্ট কীভাবে করব?",
+    "en": "How do I pay?"
+   },
+   "a": {
+    "bn": "বিকাশ, নগদ, রকেট বা কার্ডে। পেমেন্টের সাথে সাথে কোর্স খুলে যায়।",
+    "en": "By bKash, Nagad, Rocket or card. The course unlocks instantly."
+   }
+  },
+  {
+   "q": {
+    "bn": "কেনার আগে কী দেখতে পারব?",
+    "en": "What can I see before buying?"
+   },
+   "a": {
+    "bn": "প্রতিটি কোর্সের প্রথম মডিউল ফ্রি প্রিভিউ।",
+    "en": "The first module of every course is a free preview."
+   }
+  },
+  {
+   "q": {
+    "bn": "প্রশ্ন করলে কে উত্তর দেয়?",
+    "en": "Who answers my questions?"
+   },
+   "a": {
+    "bn": "সাপোর্ট ইন্সট্রাক্টর ও কোর্স শিক্ষক। উত্তর আপনার অ্যাকাউন্টেই আসে।",
+    "en": "Support instructors and course teachers. The answer arrives in your account."
+   }
+  },
+  {
+   "q": {
+    "bn": "পরীক্ষায় নকল করা যায়?",
+    "en": "Can I cheat in exams?"
+   },
+   "a": {
+    "bn": "না। অন্য ট্যাবে গেলে বা বাইরে ক্লিক করলে পরীক্ষা অটো-সাবমিট হয়।",
+    "en": "No. Switching tabs or clicking outside auto-submits the exam."
+   }
+  },
+  {
+   "q": {
+    "bn": "সার্টিফিকেট পাব?",
+    "en": "Do I get a certificate?"
+   },
+   "a": {
+    "bn": "হ্যাঁ, কোর্স শেষে প্রিন্টযোগ্য সার্টিফিকেট।",
+    "en": "Yes, a printable certificate after you finish."
+   }
+  }
+ ]
+}

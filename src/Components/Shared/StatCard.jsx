@@ -1,0 +1,1 @@
+export default function StatCard({icon:I,label,value,note}){return <div className="glass tilt"><div className="flex items-center justify-between"><small className="text-navy/70">{label}</small><I size={20} className="text-teal"/></div><p className="mt-1 text-3xl font-bold">{value}</p>{note&&<small className="text-navy/60">{note}</small>}</div>}

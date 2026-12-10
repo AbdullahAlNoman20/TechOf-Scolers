@@ -1,0 +1,93 @@
+[
+ {
+  "uid": "u-super",
+  "salary": 24000,
+  "att": 90,
+  "leave": 2,
+  "paid": null
+ },
+ {
+  "uid": "u-admin",
+  "salary": 41000,
+  "att": 90,
+  "leave": 0,
+  "paid": null
+ },
+ {
+  "uid": "u-teacher",
+  "salary": 44000,
+  "att": 92,
+  "leave": 0,
+  "paid": null
+ },
+ {
+  "uid": "u-support",
+  "salary": 47000,
+  "att": 97,
+  "leave": 0,
+  "paid": null
+ },
+ {
+  "uid": "u-t0",
+  "salary": 51000,
+  "att": 95,
+  "leave": 2,
+  "paid": null
+ },
+ {
+  "uid": "u-t1",
+  "salary": 38000,
+  "att": 95,
+  "leave": 1,
+  "paid": null
+ },
+ {
+  "uid": "u-t2",
+  "salary": 36000,
+  "att": 95,
+  "leave": 2,
+  "paid": null
+ },
+ {
+  "uid": "u-t3",
+  "salary": 27000,
+  "att": 89,
+  "leave": 2,
+  "paid": null
+ },
+ {
+  "uid": "u-t4",
+  "salary": 52000,
+  "att": 90,
+  "leave": 2,
+  "paid": null
+ },
+ {
+  "uid": "u-s0",
+  "salary": 39000,
+  "att": 90,
+  "leave": 0,
+  "paid": null
+ },
+ {
+  "uid": "u-s1",
+  "salary": 49000,
+  "att": 92,
+  "leave": 1,
+  "paid": null
+ },
+ {
+  "uid": "u-s2",
+  "salary": 22000,
+  "att": 100,
+  "leave": 1,
+  "paid": null
+ },
+ {
+  "uid": "u-a1",
+  "salary": 55000,
+  "att": 98,
+  "leave": 0,
+  "paid": null
+ }
+]

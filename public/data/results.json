@@ -1,0 +1,242 @@
+[
+ {
+  "id": "r-0",
+  "uid": "u-student",
+  "dept": "Accounting",
+  "score": 1,
+  "of": 4,
+  "at": "2026-11-14T00:00:00"
+ },
+ {
+  "id": "r-1",
+  "uid": "u-student",
+  "dept": "Economics",
+  "score": 4,
+  "of": 4,
+  "at": "2026-11-11T00:00:00"
+ },
+ {
+  "id": "r-2",
+  "uid": "u-student",
+  "dept": "Accounting",
+  "score": 4,
+  "of": 4,
+  "at": "2026-11-08T00:00:00"
+ },
+ {
+  "id": "r-3",
+  "uid": "u-student",
+  "dept": "CSE",
+  "score": 2,
+  "of": 4,
+  "at": "2026-11-05T00:00:00"
+ },
+ {
+  "id": "r-4",
+  "uid": "u-st30",
+  "dept": "CSE",
+  "score": 3,
+  "of": 4,
+  "at": "2026-11-02T00:00:00"
+ },
+ {
+  "id": "r-5",
+  "uid": "u-st31",
+  "dept": "Economics",
+  "score": 2,
+  "of": 4,
+  "at": "2026-10-30T00:00:00"
+ },
+ {
+  "id": "r-6",
+  "uid": "u-st17",
+  "dept": "Accounting",
+  "score": 2,
+  "of": 4,
+  "at": "2026-10-27T00:00:00"
+ },
+ {
+  "id": "r-7",
+  "uid": "u-st30",
+  "dept": "Accounting",
+  "score": 1,
+  "of": 4,
+  "at": "2026-10-24T00:00:00"
+ },
+ {
+  "id": "r-8",
+  "uid": "u-st39",
+  "dept": "Accounting",
+  "score": 4,
+  "of": 4,
+  "at": "2026-10-21T00:00:00"
+ },
+ {
+  "id": "r-9",
+  "uid": "u-st34",
+  "dept": "Accounting",
+  "score": 3,
+  "of": 4,
+  "at": "2026-10-18T00:00:00"
+ },
+ {
+  "id": "r-10",
+  "uid": "u-st21",
+  "dept": "Accounting",
+  "score": 4,
+  "of": 4,
+  "at": "2026-10-15T00:00:00"
+ },
+ {
+  "id": "r-11",
+  "uid": "u-st24",
+  "dept": "CSE",
+  "score": 1,
+  "of": 4,
+  "at": "2026-10-12T00:00:00"
+ },
+ {
+  "id": "r-12",
+  "uid": "u-st26",
+  "dept": "CSE",
+  "score": 1,
+  "of": 4,
+  "at": "2026-10-09T00:00:00"
+ },
+ {
+  "id": "r-13",
+  "uid": "u-st22",
+  "dept": "Accounting",
+  "score": 3,
+  "of": 4,
+  "at": "2026-10-06T00:00:00"
+ },
+ {
+  "id": "r-14",
+  "uid": "u-st15",
+  "dept": "Economics",
+  "score": 2,
+  "of": 4,
+  "at": "2026-10-03T00:00:00"
+ },
+ {
+  "id": "r-15",
+  "uid": "u-st23",
+  "dept": "CSE",
+  "score": 2,
+  "of": 4,
+  "at": "2026-09-30T00:00:00"
+ },
+ {
+  "id": "r-16",
+  "uid": "u-st28",
+  "dept": "Accounting",
+  "score": 1,
+  "of": 4,
+  "at": "2026-09-27T00:00:00"
+ },
+ {
+  "id": "r-17",
+  "uid": "u-st21",
+  "dept": "CSE",
+  "score": 3,
+  "of": 4,
+  "at": "2026-09-24T00:00:00"
+ },
+ {
+  "id": "r-18",
+  "uid": "u-st32",
+  "dept": "Accounting",
+  "score": 4,
+  "of": 4,
+  "at": "2026-09-21T00:00:00"
+ },
+ {
+  "id": "r-19",
+  "uid": "u-st34",
+  "dept": "CSE",
+  "score": 3,
+  "of": 4,
+  "at": "2026-09-18T00:00:00"
+ },
+ {
+  "id": "r-20",
+  "uid": "u-st9",
+  "dept": "Economics",
+  "score": 4,
+  "of": 4,
+  "at": "2026-09-15T00:00:00"
+ },
+ {
+  "id": "r-21",
+  "uid": "u-st15",
+  "dept": "CSE",
+  "score": 2,
+  "of": 4,
+  "at": "2026-09-12T00:00:00"
+ },
+ {
+  "id": "r-22",
+  "uid": "u-st7",
+  "dept": "Economics",
+  "score": 4,
+  "of": 4,
+  "at": "2026-09-09T00:00:00"
+ },
+ {
+  "id": "r-23",
+  "uid": "u-st14",
+  "dept": "CSE",
+  "score": 2,
+  "of": 4,
+  "at": "2026-09-06T00:00:00"
+ },
+ {
+  "id": "r-24",
+  "uid": "u-st16",
+  "dept": "Economics",
+  "score": 2,
+  "of": 4,
+  "at": "2026-09-03T00:00:00"
+ },
+ {
+  "id": "r-25",
+  "uid": "u-st8",
+  "dept": "Accounting",
+  "score": 3,
+  "of": 4,
+  "at": "2026-08-31T00:00:00"
+ },
+ {
+  "id": "r-26",
+  "uid": "u-st37",
+  "dept": "CSE",
+  "score": 3,
+  "of": 4,
+  "at": "2026-08-28T00:00:00"
+ },
+ {
+  "id": "r-27",
+  "uid": "u-st9",
+  "dept": "Accounting",
+  "score": 3,
+  "of": 4,
+  "at": "2026-08-25T00:00:00"
+ },
+ {
+  "id": "r-28",
+  "uid": "u-st11",
+  "dept": "Economics",
+  "score": 1,
+  "of": 4,
+  "at": "2026-08-22T00:00:00"
+ },
+ {
+  "id": "r-29",
+  "uid": "u-st9",
+  "dept": "CSE",
+  "score": 1,
+  "of": 4,
+  "at": "2026-08-19T00:00:00"
+ }
+]

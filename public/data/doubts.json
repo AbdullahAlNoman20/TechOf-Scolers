@@ -1,0 +1,452 @@
+[
+ {
+  "id": "d-0",
+  "uid": "u-st10",
+  "name": "Rakib Hossain",
+  "text": "Previous year question solution needed",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "open",
+  "at": "2026-11-06T00:00:00"
+ },
+ {
+  "id": "d-1",
+  "uid": "u-st28",
+  "name": "Fahim Das",
+  "text": "Live class link is not opening",
+  "cat": "Academic",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-09-18T00:00:00"
+ },
+ {
+  "id": "d-2",
+  "uid": "u-st33",
+  "name": "Jannat Chowdhury",
+  "text": "Cannot login on my phone",
+  "cat": "Technical",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-09-27T00:00:00"
+ },
+ {
+  "id": "d-3",
+  "uid": "u-st17",
+  "name": "Sadika Mia",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "answered",
+  "at": "2026-10-28T00:00:00"
+ },
+ {
+  "id": "d-4",
+  "uid": "u-st16",
+  "name": "Habib Sarker",
+  "text": "Explain linked list insertion",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-10-29T00:00:00"
+ },
+ {
+  "id": "d-5",
+  "uid": "u-st11",
+  "name": "Tamanna Rahman",
+  "text": "Please explain elasticity with an example",
+  "cat": "General",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-10-30T00:00:00"
+ },
+ {
+  "id": "d-6",
+  "uid": "u-st14",
+  "name": "Nayeem Akter",
+  "text": "How do I solve trial balance problems?",
+  "cat": "General",
+  "to": "Instructor Jahid",
+  "status": "open",
+  "at": "2026-11-05T00:00:00"
+ },
+ {
+  "id": "d-7",
+  "uid": "u-st36",
+  "name": "Habib Sarker",
+  "text": "Please explain elasticity with an example",
+  "cat": "General",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-10-25T00:00:00"
+ },
+ {
+  "id": "d-8",
+  "uid": "u-st24",
+  "name": "Arif Akter",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-10-30T00:00:00"
+ },
+ {
+  "id": "d-9",
+  "uid": "u-st32",
+  "name": "Shuvo Khan",
+  "text": "How to print my certificate?",
+  "cat": "General",
+  "to": "Instructor Mou",
+  "status": "open",
+  "at": "2026-10-04T00:00:00"
+ },
+ {
+  "id": "d-10",
+  "uid": "u-st28",
+  "name": "Fahim Das",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Jahid",
+  "status": "open",
+  "at": "2026-11-08T00:00:00"
+ },
+ {
+  "id": "d-11",
+  "uid": "u-st29",
+  "name": "Anika Ahmed",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-09-22T00:00:00"
+ },
+ {
+  "id": "d-12",
+  "uid": "u-st22",
+  "name": "Imran Khan",
+  "text": "Previous year question solution needed",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "open",
+  "at": "2026-09-19T00:00:00"
+ },
+ {
+  "id": "d-13",
+  "uid": "u-st13",
+  "name": "Jannat Chowdhury",
+  "text": "Please explain elasticity with an example",
+  "cat": "General",
+  "to": "Instructor Mou",
+  "status": "open",
+  "at": "2026-11-11T00:00:00"
+ },
+ {
+  "id": "d-14",
+  "uid": "u-st37",
+  "name": "Sadika Mia",
+  "text": "Cannot login on my phone",
+  "cat": "Technical",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-11-02T00:00:00"
+ },
+ {
+  "id": "d-15",
+  "uid": "u-st22",
+  "name": "Imran Khan",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "answered",
+  "at": "2026-09-20T00:00:00"
+ },
+ {
+  "id": "d-16",
+  "uid": "u-st27",
+  "name": "Mim Mia",
+  "text": "How do I solve trial balance problems?",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-10-29T00:00:00"
+ },
+ {
+  "id": "d-17",
+  "uid": "u-st5",
+  "name": "Nabila Islam",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-10-07T00:00:00"
+ },
+ {
+  "id": "d-18",
+  "uid": "u-st21",
+  "name": "Tasnia Rahman",
+  "text": "Explain linked list insertion",
+  "cat": "General",
+  "to": "Instructor Jahid",
+  "status": "open",
+  "at": "2026-11-12T00:00:00"
+ },
+ {
+  "id": "d-19",
+  "uid": "u-st20",
+  "name": "Rafi Hossain",
+  "text": "Need refund for duplicate payment",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-11-12T00:00:00"
+ },
+ {
+  "id": "d-20",
+  "uid": "u-st15",
+  "name": "Lamia Islam",
+  "text": "Cannot login on my phone",
+  "cat": "Technical",
+  "to": "Support Sadia",
+  "status": "open",
+  "at": "2026-10-07T00:00:00"
+ },
+ {
+  "id": "d-21",
+  "uid": "u-student",
+  "name": "Rafi Hossain",
+  "text": "Cannot login on my phone",
+  "cat": "Technical",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-10-19T00:00:00"
+ },
+ {
+  "id": "d-22",
+  "uid": "u-st10",
+  "name": "Rakib Hossain",
+  "text": "Need refund for duplicate payment",
+  "cat": "Billing",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-10-26T00:00:00"
+ },
+ {
+  "id": "d-23",
+  "uid": "u-st12",
+  "name": "Shuvo Khan",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-09-25T00:00:00"
+ },
+ {
+  "id": "d-24",
+  "uid": "u-st34",
+  "name": "Nayeem Akter",
+  "text": "Previous year question solution needed",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-11-10T00:00:00"
+ },
+ {
+  "id": "d-25",
+  "uid": "u-st5",
+  "name": "Nabila Islam",
+  "text": "Live class link is not opening",
+  "cat": "Academic",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-10-03T00:00:00"
+ },
+ {
+  "id": "d-26",
+  "uid": "u-st8",
+  "name": "Fahim Das",
+  "text": "How to print my certificate?",
+  "cat": "General",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-10-11T00:00:00"
+ },
+ {
+  "id": "d-27",
+  "uid": "u-st9",
+  "name": "Anika Ahmed",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "answered",
+  "at": "2026-10-01T00:00:00"
+ },
+ {
+  "id": "d-28",
+  "uid": "u-st25",
+  "name": "Nabila Islam",
+  "text": "Please explain elasticity with an example",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-10-03T00:00:00"
+ },
+ {
+  "id": "d-29",
+  "uid": "u-st25",
+  "name": "Nabila Islam",
+  "text": "Please explain elasticity with an example",
+  "cat": "General",
+  "to": "Instructor Mou",
+  "status": "open",
+  "at": "2026-10-26T00:00:00"
+ },
+ {
+  "id": "d-30",
+  "uid": "u-st21",
+  "name": "Tasnia Rahman",
+  "text": "Explain linked list insertion",
+  "cat": "General",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-10-19T00:00:00"
+ },
+ {
+  "id": "d-31",
+  "uid": "u-st22",
+  "name": "Imran Khan",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Instructor Rima",
+  "status": "answered",
+  "at": "2026-11-02T00:00:00"
+ },
+ {
+  "id": "d-32",
+  "uid": "u-st24",
+  "name": "Arif Akter",
+  "text": "Live class link is not opening",
+  "cat": "Academic",
+  "to": "Support Sadia",
+  "status": "open",
+  "at": "2026-09-15T00:00:00"
+ },
+ {
+  "id": "d-33",
+  "uid": "u-st26",
+  "name": "Sakib Sarker",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Instructor Mou",
+  "status": "open",
+  "at": "2026-10-18T00:00:00"
+ },
+ {
+  "id": "d-34",
+  "uid": "u-st4",
+  "name": "Arif Akter",
+  "text": "bKash payment deducted but course not unlocked",
+  "cat": "Billing",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-10-09T00:00:00"
+ },
+ {
+  "id": "d-35",
+  "uid": "u-st28",
+  "name": "Fahim Das",
+  "text": "Need refund for duplicate payment",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-11-06T00:00:00"
+ },
+ {
+  "id": "d-36",
+  "uid": "u-st2",
+  "name": "Imran Khan",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-11-05T00:00:00"
+ },
+ {
+  "id": "d-37",
+  "uid": "u-st4",
+  "name": "Arif Akter",
+  "text": "Live class link is not opening",
+  "cat": "Academic",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-10-06T00:00:00"
+ },
+ {
+  "id": "d-38",
+  "uid": "u-st31",
+  "name": "Tamanna Rahman",
+  "text": "Need refund for duplicate payment",
+  "cat": "Billing",
+  "to": "Instructor Jahid",
+  "status": "open",
+  "at": "2026-11-05T00:00:00"
+ },
+ {
+  "id": "d-39",
+  "uid": "u-st17",
+  "name": "Sadika Mia",
+  "text": "Need refund for duplicate payment",
+  "cat": "Billing",
+  "to": "Instructor Rima",
+  "status": "open",
+  "at": "2026-10-12T00:00:00"
+ },
+ {
+  "id": "d-40",
+  "uid": "u-st3",
+  "name": "Sumaiya Chowdhury",
+  "text": "How do I solve trial balance problems?",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "open",
+  "at": "2026-10-21T00:00:00"
+ },
+ {
+  "id": "d-41",
+  "uid": "u-st11",
+  "name": "Tamanna Rahman",
+  "text": "Previous year question solution needed",
+  "cat": "General",
+  "to": "Instructor Mou",
+  "status": "answered",
+  "at": "2026-11-06T00:00:00"
+ },
+ {
+  "id": "d-42",
+  "uid": "u-st29",
+  "name": "Anika Ahmed",
+  "text": "Why is my video buffering in lesson 2?",
+  "cat": "Academic",
+  "to": "Instructor Jahid",
+  "status": "answered",
+  "at": "2026-11-11T00:00:00"
+ },
+ {
+  "id": "d-43",
+  "uid": "u-st39",
+  "name": "Orin Ahmed",
+  "text": "Explain linked list insertion",
+  "cat": "General",
+  "to": "Instructor Rima",
+  "status": "answered",
+  "at": "2026-11-09T00:00:00"
+ },
+ {
+  "id": "d-44",
+  "uid": "u-st9",
+  "name": "Anika Ahmed",
+  "text": "Explain linked list insertion",
+  "cat": "General",
+  "to": "Support Sadia",
+  "status": "answered",
+  "at": "2026-09-25T00:00:00"
+ }
+]

@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{body{@apply bg-white text-navy antialiased overflow-x-hidden}*:focus-visible{@apply outline outline-2 outline-brand}}
+@layer components{
+.glass{@apply rounded-2xl border border-navy/15 bg-white p-4}
+.tilt{@apply cursor-pointer transition duration-200 hover:-translate-y-1 hover:border-brand}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-navy disabled:opacity-50}
+.btn-gold{@apply bg-gold text-navy hover:bg-gold/80}.btn-teal{@apply bg-teal hover:bg-teal/80}.btn-line{@apply border border-brand bg-white text-brand hover:bg-mist}
+.field{@apply w-full rounded-lg border border-navy/30 bg-white px-3 py-2 text-sm outline-none focus:border-brand}
+.tag{@apply inline-block rounded-full bg-gold px-2.5 py-0.5 text-xs text-navy}
+.panel{@apply rounded-3xl bg-[#EAF1FB] p-4 md:p-6}
+.page{animation:rise .4s cubic-bezier(.2,.8,.2,1)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}@keyframes drift{to{transform:translate3d(0,-18px,0) rotate(8deg)}}@keyframes pop{from{opacity:0;transform:scale(.96)}}
+.blob{animation:drift 7s ease-in-out infinite alternate}.pop{animation:pop .25s}
+@media print{.glass{break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

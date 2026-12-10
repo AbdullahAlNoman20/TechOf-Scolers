@@ -1,0 +1,2 @@
+import logo from '../../assets/TechOf_Logo.png'
+export default function Letterhead(){return <div className="mb-4 hidden items-center gap-3 border-b-4 border-navy pb-2 print:flex"><img src={logo} alt="TechOf" className="h-14"/><div><b>TechOf Solution</b><br/><span className="text-sm">TechOf Scholar LMS · Bangladesh</span><br/><span className="text-xs">Printed {new Date().toLocaleString()}</span></div></div>}

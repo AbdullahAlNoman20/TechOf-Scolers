@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{navy:'#0B3A7A',brand:'#1456A8',teal:'#1A8F94',gold:'#F2B233',mist:'#E8F0F8'},fontFamily:{sans:['"Segoe UI"','"Noto Sans Bengali"','system-ui','sans-serif']}}},plugins:[]}

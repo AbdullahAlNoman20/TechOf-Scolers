@@ -1,0 +1,11 @@
+{
+ "ai": {
+  "tutor": true,
+  "fast": true,
+  "forge": true,
+  "triage": true,
+  "recap": true,
+  "guard": true
+ },
+ "drip": true
+}

@@ -1,0 +1,64 @@
+{
+ "monthly": [
+  {
+   "m": "Dec",
+   "revenue": 88000,
+   "enrol": 148
+  },
+  {
+   "m": "Jan",
+   "revenue": 242000,
+   "enrol": 51
+  },
+  {
+   "m": "Feb",
+   "revenue": 241000,
+   "enrol": 120
+  },
+  {
+   "m": "Mar",
+   "revenue": 153000,
+   "enrol": 101
+  },
+  {
+   "m": "Apr",
+   "revenue": 105000,
+   "enrol": 56
+  },
+  {
+   "m": "May",
+   "revenue": 105000,
+   "enrol": 141
+  },
+  {
+   "m": "Jun",
+   "revenue": 245000,
+   "enrol": 66
+  },
+  {
+   "m": "Jul",
+   "revenue": 155000,
+   "enrol": 80
+  },
+  {
+   "m": "Aug",
+   "revenue": 166000,
+   "enrol": 94
+  },
+  {
+   "m": "Sep",
+   "revenue": 146000,
+   "enrol": 42
+  },
+  {
+   "m": "Oct",
+   "revenue": 169000,
+   "enrol": 72
+  },
+  {
+   "m": "Nov",
+   "revenue": 152000,
+   "enrol": 46
+  }
+ ]
+}

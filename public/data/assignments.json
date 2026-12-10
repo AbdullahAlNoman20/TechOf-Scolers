@@ -1,0 +1,194 @@
+[
+ {
+  "id": "as-1-0",
+  "cid": 1,
+  "title": "Accounting Problem set",
+  "due": "2026-11-12T21:30",
+  "max": 20,
+  "by": "Dr. Rahim Uddin"
+ },
+ {
+  "id": "as-1-1",
+  "cid": 1,
+  "title": "Accounting Case study",
+  "due": "2026-11-13T23:59",
+  "max": 25,
+  "by": "Dr. Rahim Uddin"
+ },
+ {
+  "id": "as-2-0",
+  "cid": 2,
+  "title": "Economics Case study",
+  "due": "2026-11-19T18:00",
+  "max": 10,
+  "by": "Nusrat Jahan"
+ },
+ {
+  "id": "as-2-1",
+  "cid": 2,
+  "title": "Economics Short essay",
+  "due": "2026-11-07T23:59",
+  "max": 10,
+  "by": "Nusrat Jahan"
+ },
+ {
+  "id": "as-3-0",
+  "cid": 3,
+  "title": "CSE Short essay",
+  "due": "2026-11-30T18:00",
+  "max": 20,
+  "by": "Tanvir Ahmed"
+ },
+ {
+  "id": "as-3-1",
+  "cid": 3,
+  "title": "CSE Practice test",
+  "due": "2026-11-01T18:00",
+  "max": 25,
+  "by": "Tanvir Ahmed"
+ },
+ {
+  "id": "as-4-0",
+  "cid": 4,
+  "title": "English Practice test",
+  "due": "2026-11-03T23:59",
+  "max": 20,
+  "by": "Sadia Islam"
+ },
+ {
+  "id": "as-4-1",
+  "cid": 4,
+  "title": "English Group report",
+  "due": "2026-11-09T18:00",
+  "max": 10,
+  "by": "Sadia Islam"
+ },
+ {
+  "id": "as-5-0",
+  "cid": 5,
+  "title": "Management Group report",
+  "due": "2026-11-27T21:30",
+  "max": 20,
+  "by": "Mahbub Alam"
+ },
+ {
+  "id": "as-5-1",
+  "cid": 5,
+  "title": "Management Chapter summary",
+  "due": "2026-11-16T21:30",
+  "max": 10,
+  "by": "Mahbub Alam"
+ },
+ {
+  "id": "as-6-0",
+  "cid": 6,
+  "title": "Marketing Chapter summary",
+  "due": "2026-11-25T18:00",
+  "max": 20,
+  "by": "Farhana Akter"
+ },
+ {
+  "id": "as-6-1",
+  "cid": 6,
+  "title": "Marketing Problem set",
+  "due": "2026-12-02T21:30",
+  "max": 20,
+  "by": "Farhana Akter"
+ },
+ {
+  "id": "as-7-0",
+  "cid": 7,
+  "title": "Finance Problem set",
+  "due": "2026-11-19T18:00",
+  "max": 25,
+  "by": "Dr. Rahim Uddin"
+ },
+ {
+  "id": "as-7-1",
+  "cid": 7,
+  "title": "Finance Case study",
+  "due": "2026-11-27T18:00",
+  "max": 20,
+  "by": "Dr. Rahim Uddin"
+ },
+ {
+  "id": "as-8-0",
+  "cid": 8,
+  "title": "Physics Case study",
+  "due": "2026-11-03T18:00",
+  "max": 10,
+  "by": "Nusrat Jahan"
+ },
+ {
+  "id": "as-8-1",
+  "cid": 8,
+  "title": "Physics Short essay",
+  "due": "2026-11-16T23:59",
+  "max": 25,
+  "by": "Nusrat Jahan"
+ },
+ {
+  "id": "as-9-0",
+  "cid": 9,
+  "title": "Mathematics Short essay",
+  "due": "2026-11-01T23:59",
+  "max": 25,
+  "by": "Tanvir Ahmed"
+ },
+ {
+  "id": "as-9-1",
+  "cid": 9,
+  "title": "Mathematics Practice test",
+  "due": "2026-11-16T21:30",
+  "max": 25,
+  "by": "Tanvir Ahmed"
+ },
+ {
+  "id": "as-10-0",
+  "cid": 10,
+  "title": "Sociology Practice test",
+  "due": "2026-11-21T18:00",
+  "max": 20,
+  "by": "Sadia Islam"
+ },
+ {
+  "id": "as-10-1",
+  "cid": 10,
+  "title": "Sociology Group report",
+  "due": "2026-10-31T18:00",
+  "max": 25,
+  "by": "Sadia Islam"
+ },
+ {
+  "id": "as-11-0",
+  "cid": 11,
+  "title": "Political Science Group report",
+  "due": "2026-11-07T18:00",
+  "max": 20,
+  "by": "Mahbub Alam"
+ },
+ {
+  "id": "as-11-1",
+  "cid": 11,
+  "title": "Political Science Chapter summary",
+  "due": "2026-11-28T18:00",
+  "max": 10,
+  "by": "Mahbub Alam"
+ },
+ {
+  "id": "as-12-0",
+  "cid": 12,
+  "title": "Bangla Chapter summary",
+  "due": "2026-10-31T18:00",
+  "max": 20,
+  "by": "Farhana Akter"
+ },
+ {
+  "id": "as-12-1",
+  "cid": 12,
+  "title": "Bangla Problem set",
+  "due": "2026-11-14T18:00",
+  "max": 10,
+  "by": "Farhana Akter"
+ }
+]

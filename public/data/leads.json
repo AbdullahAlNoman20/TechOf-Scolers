@@ -1,0 +1,162 @@
+[
+ {
+  "id": "l-0",
+  "name": "Imran Ali",
+  "phone": "01785069898",
+  "interest": "Economics",
+  "stage": "Won",
+  "at": "2026-10-29T00:00:00"
+ },
+ {
+  "id": "l-1",
+  "name": "Mim Ali",
+  "phone": "01755643877",
+  "interest": "CSE",
+  "stage": "Lost",
+  "at": "2026-11-14T00:00:00"
+ },
+ {
+  "id": "l-2",
+  "name": "Nabila Ali",
+  "phone": "01753742219",
+  "interest": "Economics",
+  "stage": "Won",
+  "at": "2026-10-27T00:00:00"
+ },
+ {
+  "id": "l-3",
+  "name": "Sakib Ali",
+  "phone": "01756692268",
+  "interest": "Economics",
+  "stage": "Trial",
+  "at": "2026-10-19T00:00:00"
+ },
+ {
+  "id": "l-4",
+  "name": "Imran Das",
+  "phone": "01770368995",
+  "interest": "Economics",
+  "stage": "Trial",
+  "at": "2026-10-12T00:00:00"
+ },
+ {
+  "id": "l-5",
+  "name": "Tasnia Das",
+  "phone": "01736662780",
+  "interest": "Economics",
+  "stage": "Won",
+  "at": "2026-10-27T00:00:00"
+ },
+ {
+  "id": "l-6",
+  "name": "Mim Khan",
+  "phone": "01765919584",
+  "interest": "CSE",
+  "stage": "Lost",
+  "at": "2026-10-08T00:00:00"
+ },
+ {
+  "id": "l-7",
+  "name": "Sakib Sarker",
+  "phone": "01750623155",
+  "interest": "Finance",
+  "stage": "Lost",
+  "at": "2026-10-05T00:00:00"
+ },
+ {
+  "id": "l-8",
+  "name": "Imran Khan",
+  "phone": "01736252834",
+  "interest": "CSE",
+  "stage": "Lost",
+  "at": "2026-10-17T00:00:00"
+ },
+ {
+  "id": "l-9",
+  "name": "Sakib Das",
+  "phone": "01739398804",
+  "interest": "CSE",
+  "stage": "New",
+  "at": "2026-10-15T00:00:00"
+ },
+ {
+  "id": "l-10",
+  "name": "Tasnia Das",
+  "phone": "01717266951",
+  "interest": "CSE",
+  "stage": "New",
+  "at": "2026-10-25T00:00:00"
+ },
+ {
+  "id": "l-11",
+  "name": "Tasnia Sarker",
+  "phone": "01735952353",
+  "interest": "Finance",
+  "stage": "New",
+  "at": "2026-10-19T00:00:00"
+ },
+ {
+  "id": "l-12",
+  "name": "Nabila Ali",
+  "phone": "01761042847",
+  "interest": "Finance",
+  "stage": "New",
+  "at": "2026-10-08T00:00:00"
+ },
+ {
+  "id": "l-13",
+  "name": "Tasnia Das",
+  "phone": "01760198896",
+  "interest": "Accounting",
+  "stage": "Trial",
+  "at": "2026-10-20T00:00:00"
+ },
+ {
+  "id": "l-14",
+  "name": "Imran Sarker",
+  "phone": "01725445029",
+  "interest": "Finance",
+  "stage": "Trial",
+  "at": "2026-11-12T00:00:00"
+ },
+ {
+  "id": "l-15",
+  "name": "Sakib Ali",
+  "phone": "01722726748",
+  "interest": "Economics",
+  "stage": "Lost",
+  "at": "2026-10-13T00:00:00"
+ },
+ {
+  "id": "l-16",
+  "name": "Imran Ali",
+  "phone": "01757193392",
+  "interest": "CSE",
+  "stage": "Won",
+  "at": "2026-10-19T00:00:00"
+ },
+ {
+  "id": "l-17",
+  "name": "Sakib Ali",
+  "phone": "01772743066",
+  "interest": "CSE",
+  "stage": "Contacted",
+  "at": "2026-10-07T00:00:00"
+ },
+ {
+  "id": "l-18",
+  "name": "Nabila Sarker",
+  "phone": "01736730451",
+  "interest": "CSE",
+  "stage": "Lost",
+  "at": "2026-11-09T00:00:00"
+ },
+ {
+  "id": "l-19",
+  "name": "Imran Khan",
+  "phone": "01761251552",
+  "interest": "Accounting",
+  "stage": "Trial",
+  "at": "2026-10-09T00:00:00"
+ }
+]
