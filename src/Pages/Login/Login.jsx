@@ -2,6 +2,7 @@ import {useEffect,useState} from 'react'
 import {Navigate,useNavigate} from 'react-router-dom'
 import {Eye,EyeOff,LogIn,FlaskConical} from 'lucide-react'
 import logo from '../../assets/TechOf_Logo.png'
+import Ph from '../../Components/Shared/Ph'
 import {useAuth} from '../../Components/hooks/useAuth'
 import {useToast} from '../../Components/hooks/useToast'
 import {dataStore} from '../../Components/services/dataStore'
@@ -11,7 +12,7 @@ export default function Login(){const {user,login}=useAuth(),{push}=useToast(),g
  useEffect(()=>{dataStore.load('users','users.json').then(u=>setDemo(u.filter(x=>x.demo)))},[])
  if(user)return <Navigate to={ROLE_HOME[user.role]} replace/>
  const submit=async e=>{e.preventDefault();if(!/^\S+@\S+\.\S+$/.test(f.email)||f.pw.length<6)return setErr('Enter a valid email and a password of 6+ characters.');setErr('');const r=await login(f.email,f.pw);if(!r.success)return push(r.message,'error');push(`Welcome back, ${r.user.name}`);go(ROLE_HOME[r.user.role])}
- return <div className="grid min-h-screen place-items-center p-4"><div className="grid w-full max-w-4xl gap-4 lg:grid-cols-2">
+ return <div className="grid min-h-screen place-items-center p-4"><div className="grid w-full max-w-4xl gap-4 lg:grid-cols-2"><Ph src="home/login.jpg" className="h-36 w-full rounded-2xl lg:col-span-2"/>
  <form onSubmit={submit} noValidate className="glass space-y-4 p-8"><div className="text-center"><img src={logo} alt="TechOf" className="mx-auto h-16"/><h1 className="mt-2 text-xl font-bold">TechOf Scholar</h1><p className="text-sm text-navy/70">Learn deeper. Prepare faster. Rise higher.</p></div>
  <input className="field" type="email" autoComplete="username" placeholder="Email" maxLength={254} value={f.email} onChange={e=>setF({...f,email:e.target.value})}/>
  <div className="relative"><input className="field pr-10" type={show?'text':'password'} autoComplete="current-password" placeholder="Password" maxLength={128} value={f.pw} onChange={e=>setF({...f,pw:e.target.value})}/><button type="button" className="absolute right-3 top-2.5" onClick={()=>setShow(!show)} aria-label="Toggle password">{show?<EyeOff size={18}/>:<Eye size={18}/>}</button></div>

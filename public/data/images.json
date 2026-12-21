@@ -1,0 +1,408 @@
+{
+ "courses/course-1.jpg": {
+  "id": "8wLZi9OhsWU",
+  "url": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YWNjb3VudGluZyUyMGxlZGdlciUyMGNhbGN1bGF0b3J8ZW58MXwwfHx8MTc5Nzg1NjUxMnww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a calculator sitting on top of a table next to a laptop",
+  "by": "Jakub Żerdzicki",
+  "link": "https://unsplash.com/@jakubzerdzicki?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-2.jpg": {
+  "id": "fiXLQXAhCfk",
+  "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZWNvbm9taWNzJTIwbWFya2V0JTIwZ3JhcGh8ZW58MXwwfHx8MTc5Nzg1NjUxNHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "stock market candlestick chart on dark screen",
+  "by": "Maxim Hopman",
+  "link": "https://unsplash.com/@nampoh?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-3.jpg": {
+  "id": "ieic5Tq8YMk",
+  "url": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cHJvZ3JhbW1pbmclMjBjb2RlJTIwbGFwdG9wfGVufDF8MHx8fDE3OTc4NTY1MTR8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a computer screen with a bunch of code on it",
+  "by": "Chris Ried",
+  "link": "https://unsplash.com/@cdr6934?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-4.jpg": {
+  "id": "LUGuCtvlk1Q",
+  "url": "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZW5nbGlzaCUyMGxpdGVyYXR1cmUlMjBib29rc3xlbnwxfDB8fHwxNzk3ODU2NTE1fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "pile of open paperback books",
+  "by": "Gülfer ERGİN",
+  "link": "https://unsplash.com/@gulfergin_01?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-5.jpg": {
+  "id": "KdeqA3aTnBY",
+  "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjB0ZWFtJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk3ODU2NTE2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "people sitting on chair in front of table while holding pens during daytime",
+  "by": "Dylan Gillis",
+  "link": "https://unsplash.com/@mainermedia?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-6.jpg": {
+  "id": "SB0WARG16HI",
+  "url": "https://images.unsplash.com/photo-1557838923-2985c318be48?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZGlnaXRhbCUyMG1hcmtldGluZyUyMHN0cmF0ZWd5fGVufDF8MHx8fDE3OTc4NTY1MTd8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "digital marketing artwork on brown wooden surface",
+  "by": "Diggity Marketing",
+  "link": "https://unsplash.com/@diggitymarketing?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-7.jpg": {
+  "id": "N__BnvQ_w18",
+  "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGludmVzdG1lbnQlMjBjaGFydHxlbnwxfDB8fHwxNzk3ODU2NTE4fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "screen showing bitcoin trading chart",
+  "by": "Nick Chong",
+  "link": "https://unsplash.com/@nick604?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-8.jpg": {
+  "id": "8JRFgK-CnrI",
+  "url": "https://images.unsplash.com/photo-1778867127717-8e55e8e9dea4?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cGh5c2ljcyUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5Nzg1NjUxOXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "A vintage laboratory with scientific equipment and tables",
+  "by": "Smithsonian",
+  "link": "https://unsplash.com/@smithsonian?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-9.jpg": {
+  "id": "BpCrX9nwyC0",
+  "url": "https://images.unsplash.com/photo-1758685733685-7e0f30c35a17?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8bWF0aGVtYXRpY3MlMjBibGFja2JvYXJkfGVufDF8MHx8fDE3OTc4NTY1MjB8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "Young boy writing complex formulas on a chalkboard",
+  "by": "Vitaly Gariev",
+  "link": "https://unsplash.com/@silverkblack?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-10.jpg": {
+  "id": "ZsALpTRPyh4",
+  "url": "https://images.unsplash.com/photo-1685449068033-684173da51a5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c29jaW9sb2d5JTIwcGVvcGxlJTIwY29tbXVuaXR5fGVufDF8MHx8fDE3OTc4NTY1MjF8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "A group of small paper cutout figures on a white surface with long shadows",
+  "by": "Rafael AS Martins",
+  "link": "https://unsplash.com/@rafael_as_martins?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-11.jpg": {
+  "id": "DReqTYC2PkA",
+  "url": "https://images.unsplash.com/photo-1760872645513-63b6846ce3c9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGdvdmVybm1lbnQlMjBidWlsZGluZ3xlbnwxfDB8fHwxNzk3ODU2NTIyfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "Grand building reflected in a calm pool of water",
+  "by": "Zoshua Colah",
+  "link": "https://unsplash.com/@zoshuacolah?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-1.jpg": {
+  "id": "iQPr1XkF5F0",
+  "url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMGV4YW0lMjBwcmVwYXJhdGlvbnxlbnwxfDB8fHwxNzk3ODU2NTIzfDA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "woman carrying white and green textbook",
+  "by": "javier trueba",
+  "link": "https://unsplash.com/@javotrueba?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-2.jpg": {
+  "id": "qFSQFSmfZkA",
+  "url": "https://images.unsplash.com/photo-1686771416282-3888ddaf249b?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8am9iJTIwaW50ZXJ2aWV3fGVufDF8MHx8fDE3OTc4NTY1MjR8MA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "a man and a woman shaking hands in front of a laptop",
+  "by": "Mina Rad",
+  "link": "https://unsplash.com/@miinrad?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-3.jpg": {
+  "id": "hBuwVLcYTnA",
+  "url": "https://images.unsplash.com/photo-1499914485622-a88fac536970?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8dGFraW5nJTIwbm90ZXMlMjBsYXB0b3B8ZW58MXwwfHx8MTc5Nzg1NjUyNXww&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "person using MacBook",
+  "by": "Christin Hume",
+  "link": "https://unsplash.com/@christinhumephoto?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-4.jpg": {
+  "id": "_0iV9LmPDn0",
+  "url": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMHN0dWR5fGVufDF8MHx8fDE3OTc4NTY1MjZ8MA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "a computer circuit board with a brain on it",
+  "by": "Steve A Johnson",
+  "link": "https://unsplash.com/@steve_j?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-5.jpg": {
+  "id": "npxXWgQ33ZQ",
+  "url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8b25saW5lJTIwZXhhbSUyMGNvbXB1dGVyfGVufDF8MHx8fDE3OTc4NTY1Mjd8MA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "person using MacBook Pro",
+  "by": "Glenn Carstens-Peters",
+  "link": "https://unsplash.com/@glenncarstenspeters?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "blog/blog-6.jpg": {
+  "id": "k60YOEjB75k",
+  "url": "https://images.unsplash.com/photo-1590579491624-f98f36d4c763?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8bmV3JTIwc3R1ZGVudCUyMGNhbXB1c3xlbnwxfDB8fHwxNzk3ODU2NTI4fDA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "gray concrete building under blue sky during daytime",
+  "by": "Jane Last",
+  "link": "https://unsplash.com/@janelastdcu?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/ai-series-1.jpg": {
+  "id": "eGGFZ5X2LnA",
+  "url": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZXxlbnwxfDB8fHwxNzk3ODU2NTI5fDA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "a computer chip with the letter a on top of it",
+  "by": "Igor Omilaev",
+  "link": "https://unsplash.com/@omilaev?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/ai-series-2.jpg": {
+  "id": "cvBBO4PzWPg",
+  "url": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8bWFjaGluZSUyMGxlYXJuaW5nJTIwY29kZXxlbnwxfDB8fHwxNzk3ODU2NTMwfDA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "Lines of colorful JavaScript code displayed on a dark screen",
+  "by": "Markus Spiske",
+  "link": "https://unsplash.com/@markusspiske?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/ai-series-3.jpg": {
+  "id": "2EJCSULRwC8",
+  "url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cm9ib3QlMjB0ZWNobm9sb2d5fGVufDF8MHx8fDE3OTc4NTY1MzF8MA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "white robot near brown wall",
+  "by": "Alex Knight",
+  "link": "https://unsplash.com/@agk42?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/ai-series-4.jpg": {
+  "id": "JKUTrJ4vK00",
+  "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZGF0YSUyMHZpc3VhbGl6YXRpb24lMjBzY3JlZW58ZW58MXwwfHx8MTc5Nzg1NjUzMnww&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "graphs of performance analytics on a laptop screen",
+  "by": "Luke Chesser",
+  "link": "https://unsplash.com/@lukechesser?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/career-1.jpg": {
+  "id": "LNnmSumlwO4",
+  "url": "https://images.unsplash.com/photo-1707902665498-a202981fb5ac?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YWNjb3VudGFudCUyMHdvcmtpbmd8ZW58MXwwfHx8MTc5Nzg1NjUzM3ww&ixlib=rb-4.1.0&w=480&h=300&fit=crop&auto=format&q=75",
+  "alt": "a person sitting at a desk with a calculator and a notebook",
+  "by": "Jakub Żerdzicki",
+  "link": "https://unsplash.com/@jakubzerdzicki?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/career-2.jpg": {
+  "id": "hpjSkU2UYSU",
+  "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8ZGF0YSUyMGFuYWx5c3QlMjBkYXNoYm9hcmR8ZW58MXwwfHx8MTc5Nzg1NjUzNHww&ixlib=rb-4.1.0&w=480&h=300&fit=crop&auto=format&q=75",
+  "alt": "laptop computer on glass-top table",
+  "by": "Carlos Muza",
+  "link": "https://unsplash.com/@kmuza?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/career-3.jpg": {
+  "id": "XrIfY_4cK1w",
+  "url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZWNvbm9taXN0JTIwZmluYW5jaWFsJTIwbmV3c3BhcGVyfGVufDF8MHx8fDE3OTc4NTY1MzV8MA&ixlib=rb-4.1.0&w=480&h=300&fit=crop&auto=format&q=75",
+  "alt": "financial newspaper with stock chart",
+  "by": "Markus Spiske",
+  "link": "https://unsplash.com/@markusspiske?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/testimonial-1.jpg": {
+  "id": "tBb9r_x5SHE",
+  "url": "https://images.unsplash.com/photo-1647598378229-a0ec16456b1d?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a black and white photo of a man with a scarf around his neck",
+  "by": "Garv Chaplot",
+  "link": "https://unsplash.com/@garv_4?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/testimonial-3.jpg": {
+  "id": "96hIuXp5Bcg",
+  "url": "https://images.unsplash.com/photo-1647598378432-1aa8fa34f37f?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a black and white photo of a man smiling",
+  "by": "Garv Chaplot",
+  "link": "https://unsplash.com/@garv_4?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "plus/plus-testimonial-1.jpg": {
+  "id": "UazoQTbhrjM",
+  "url": "https://images.unsplash.com/photo-1605857840732-188f2f08cb31?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man in black framed eyeglasses and black crew neck shirt",
+  "by": "Md Mahdi",
+  "link": "https://unsplash.com/@mahdi17?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "plus/plus-testimonial-3.jpg": {
+  "id": "Ob19pmoYWkI",
+  "url": "https://images.unsplash.com/photo-1542909168-6296a31d7689?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man wearing yellow crew-neck top near white wall",
+  "by": "Imansyah Muhamad Putera",
+  "link": "https://unsplash.com/@imansyahmp?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-teacher.jpg": {
+  "id": "-F3CZOe9a2M",
+  "url": "https://images.unsplash.com/photo-1577976085628-ea1297582be9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "greyscale photography of man",
+  "by": "Qasim Sadiq",
+  "link": "https://unsplash.com/@qasimsadiq?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-super.jpg": {
+  "id": "91vox7PYTTA",
+  "url": "https://images.unsplash.com/photo-1559420836-dbfae8f85e53?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Nnx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "grayscale photography of man's face",
+  "by": "Souro Souvik",
+  "link": "https://unsplash.com/@sourosouvik?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-admin.jpg": {
+  "id": "mEwdPveuwTA",
+  "url": "https://images.unsplash.com/photo-1605799356863-5831cc071d38?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8N3x8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man in black zip up jacket wearing black framed eyeglasses",
+  "by": "Md Mahdi",
+  "link": "https://unsplash.com/@mahdi17?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-t1.jpg": {
+  "id": "6h-XTWEjgc8",
+  "url": "https://images.unsplash.com/photo-1561820009-8bef03ebf8e5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OHx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man with pair of black framed eyeglasses",
+  "by": "Souro Souvik",
+  "link": "https://unsplash.com/@sourosouvik?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-t3.jpg": {
+  "id": "6R00V1LgbpI",
+  "url": "https://images.unsplash.com/photo-1600896903045-3d373014baa3?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man in white button up shirt wearing gray knit cap",
+  "by": "MD Duran",
+  "link": "https://unsplash.com/@mdesign85?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-s1.jpg": {
+  "id": "FVso7a_YFEc",
+  "url": "https://images.unsplash.com/photo-1654468668044-456a46def352?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MTB8fHNvdXRoJTIwYXNpYW4lMjBtYW4lMjBwb3J0cmFpdHxlbnwxfDJ8fHwxNzk3ODc1Nzc4fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a man wearing a hat standing in front of a building",
+  "by": "Midrar Ul Mulk",
+  "link": "https://unsplash.com/@midrarresim?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/testimonial-2.jpg": {
+  "id": "5lUBET_HypI",
+  "url": "https://images.unsplash.com/photo-1772037848780-f4c456155b90?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman in a green sari smiles outdoors",
+  "by": "Pranab Debnath",
+  "link": "https://unsplash.com/@pranabpictures?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/testimonial-4.jpg": {
+  "id": "eri_-5Ete7c",
+  "url": "https://images.unsplash.com/photo-1772074452081-4e4c27536820?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "Two women in traditional indian clothing embracing outdoors",
+  "by": "Pranab Debnath",
+  "link": "https://unsplash.com/@pranabpictures?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "plus/plus-testimonial-2.jpg": {
+  "id": "-2uwItf15Bg",
+  "url": "https://images.unsplash.com/photo-1732888878731-7e52999af144?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A black and white photo of a woman",
+  "by": "rakesh kumar",
+  "link": "https://unsplash.com/@solarmonkey123?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-support.jpg": {
+  "id": "ikbFZcZDjno",
+  "url": "https://images.unsplash.com/photo-1749017818421-aadb344f32d8?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman gazes into the distance amidst trees",
+  "by": "Janardan Mahto",
+  "link": "https://unsplash.com/@gladshots?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-t0.jpg": {
+  "id": "DdLL2OZsorM",
+  "url": "https://images.unsplash.com/photo-1626872580370-7a7abca681d9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "woman in blue v neck shirt",
+  "by": "Anjali Lokhande",
+  "link": "https://unsplash.com/@anj4li?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-t2.jpg": {
+  "id": "irzdpArDxvc",
+  "url": "https://images.unsplash.com/photo-1547496522-697de08bfa58?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Nnx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "woman wearing maroon and multicolored floral top",
+  "by": "Naveed Ahmed",
+  "link": "https://unsplash.com/@naveedahmedd?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-t4.jpg": {
+  "id": "u_JBECP7kKE",
+  "url": "https://images.unsplash.com/photo-1634108783851-f97f86257d21?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8N3x8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a black and white photo of a woman wearing a bandana",
+  "by": "AngTheDesigner",
+  "link": "https://unsplash.com/@angthedesigner?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-s0.jpg": {
+  "id": "ABkHG5_sENs",
+  "url": "https://images.unsplash.com/photo-1645106281520-35aa85ceafc9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OHx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a black and white photo of a woman",
+  "by": "Foto Bakirkoy",
+  "link": "https://unsplash.com/@fotobakirkoy?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-s2.jpg": {
+  "id": "YJr9EDEIsN8",
+  "url": "https://images.unsplash.com/photo-1736995473274-58e20982273e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman is looking up at the sky",
+  "by": "Alef Morais",
+  "link": "https://unsplash.com/@alef_visuals?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "instructors/u-a1.jpg": {
+  "id": "Oq1gLD2VW_0",
+  "url": "https://images.unsplash.com/photo-1723041885055-3e35ae8dd980?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MTB8fHNvdXRoJTIwYXNpYW4lMjB3b21hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3ODF8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman walking down a street next to a parking lot",
+  "by": "Suriya Narayanan",
+  "link": "https://unsplash.com/@blacklist_no_14_?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/career-4.jpg": {
+  "id": "zFSo6bnZJTw",
+  "url": "https://images.unsplash.com/photo-1509062522246-3755977927d7?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8dGVhY2hlciUyMGNsYXNzcm9vbXxlbnwxfDB8fHwxNzk3ODU2NTM1fDA&ixlib=rb-4.1.0&w=480&h=300&fit=crop&auto=format&q=75",
+  "alt": "students in classroom with teacher presenting",
+  "by": "Quilia",
+  "link": "https://unsplash.com/@heyquilia?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/hero-banner-1.png": {
+  "id": "n1m25jvupEU",
+  "url": "https://images.unsplash.com/photo-1543269664-02e941c052f7?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8dW5pdmVyc2l0eSUyMHN0dWRlbnQlMjBsYXB0b3AlMjBzbWlsaW5nfGVufDF8MHx8fDE3OTc4NzU3ODV8MA&ixlib=rb-4.1.0&w=600&h=500&fit=crop&auto=format&q=75",
+  "alt": "silver laptop on woman's lap",
+  "by": "Brooke Cagle",
+  "link": "https://unsplash.com/@brookecagle?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/hero-banner-2.png": {
+  "id": "HJmxky8Fvmo",
+  "url": "https://images.unsplash.com/photo-1588873281272-14886ba1f737?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8dGVhY2hlciUyMG9ubGluZSUyMGNsYXNzfGVufDF8MHx8fDE3OTc4NzU3ODZ8MA&ixlib=rb-4.1.0&w=600&h=500&fit=crop&auto=format&q=75",
+  "alt": "person in red and black plaid long sleeve shirt using black laptop computer",
+  "by": "Dylan Ferreira",
+  "link": "https://unsplash.com/@dylanferreira?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/banner-plus.png": {
+  "id": "Imz-pn2LMbg",
+  "url": "https://images.unsplash.com/photo-1759984782106-4b56d0aa05b8?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMGhlYWRwaG9uZXMlMjBvbmxpbmUlMjBsZWFybmluZ3xlbnwxfDB8fHwxNzk3ODc1Nzg3fDA&ixlib=rb-4.1.0&w=400&h=260&fit=crop&auto=format&q=75",
+  "alt": "Young woman wearing headphones studying at desk",
+  "by": "Julio Lopez",
+  "link": "https://unsplash.com/@juliolopez?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/banner-teams.png": {
+  "id": "QckxruozjRg",
+  "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8b2ZmaWNlJTIwdGVhbSUyMGxlYXJuaW5nfGVufDF8MHx8fDE3OTc4NzU3ODh8MA&ixlib=rb-4.1.0&w=400&h=260&fit=crop&auto=format&q=75",
+  "alt": "group of people using laptop computer",
+  "by": "Annie Spratt",
+  "link": "https://unsplash.com/@anniespratt?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/promo-career.png": {
+  "id": "kN_kViDchA0",
+  "url": "https://images.unsplash.com/photo-1560264280-88b68371db39?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8eW91bmclMjBwcm9mZXNzaW9uYWwlMjBvZmZpY2V8ZW58MXwwfHx8MTc5Nzg3NTc4OXww&ixlib=rb-4.1.0&w=200&h=140&fit=crop&auto=format&q=75",
+  "alt": "people working at desks in open office",
+  "by": "Arlington Research",
+  "link": "https://unsplash.com/@arlington_research?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/promo-business.png": {
+  "id": "gMsnXqILjp4",
+  "url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjBwcmVzZW50YXRpb258ZW58MXwwfHx8MTc5Nzg3NTc5MHww&ixlib=rb-4.1.0&w=200&h=140&fit=crop&auto=format&q=75",
+  "alt": "man standing in front of people sitting beside table with laptop computers",
+  "by": "Campaign Creators",
+  "link": "https://unsplash.com/@campaign_creators?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/promo-degree.png": {
+  "id": "iggWDxHTAUQ",
+  "url": "https://images.unsplash.com/photo-1590012314607-cda9d9b699ae?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8Z3JhZHVhdGlvbiUyMGNhcCUyMGNlcmVtb255fGVufDF8MHx8fDE3OTc4NzU3OTF8MA&ixlib=rb-4.1.0&w=200&h=140&fit=crop&auto=format&q=75",
+  "alt": "A large group of graduates in light blue gowns and caps at a ceremony",
+  "by": "Joshua Hoehne",
+  "link": "https://unsplash.com/@joshua_hoehne?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/for-business.png": {
+  "id": "1-aA2Fadydc",
+  "url": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8Y29ycG9yYXRlJTIwdHJhaW5pbmclMjB3b3Jrc2hvcHxlbnwxfDB8fHwxNzk3ODc1NzkyfDA&ixlib=rb-4.1.0&w=800&h=520&fit=crop&auto=format&q=75",
+  "alt": "a group of people in a room with a projector screen",
+  "by": "Quilia",
+  "link": "https://unsplash.com/@heyquilia?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/for-university.png": {
+  "id": "YRMWVcdyhmI",
+  "url": "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8dW5pdmVyc2l0eSUyMGxlY3R1cmUlMjBoYWxsfGVufDF8MHx8fDE3OTc4NzU3OTN8MA&ixlib=rb-4.1.0&w=800&h=520&fit=crop&auto=format&q=75",
+  "alt": "people sitting on chair in front of computer",
+  "by": "Dom Fou",
+  "link": "https://unsplash.com/@domlafou?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "home/for-government.png": {
+  "id": "bpgIRNgNahI",
+  "url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG9mZmljZSUyMHRyYWluaW5nfGVufDF8MHx8fDE3OTc4NzU3OTR8MA&ixlib=rb-4.1.0&w=800&h=520&fit=crop&auto=format&q=75",
+  "alt": "Grand sandstone building with columns and dome",
+  "by": "Zoshua Colah",
+  "link": "https://unsplash.com/@zoshuacolah?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "detail/detail-outcomes.jpg": {
+  "id": "4nKOEAQaTgA",
+  "url": "https://images.unsplash.com/photo-1581726707445-75cbe4efc586?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudHMlMjBzdHVkeWluZyUyMGNsYXNzcm9vbXxlbnwxfDB8fHwxNzk3ODc1Nzk1fDA&ixlib=rb-4.1.0&w=800&h=420&fit=crop&auto=format&q=75",
+  "alt": "boy in black hoodie sitting on chair",
+  "by": "Taylor Flowe",
+  "link": "https://unsplash.com/@taypaigey?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "plus/plus-hero.png": {
+  "id": "E9ANYNkN4Sc",
+  "url": "https://images.unsplash.com/photo-1503266980949-bd30d04d0b7a?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMHN1Y2Nlc3MlMjBjZWxlYnJhdGlvbnxlbnwxfDB8fHwxNzk3ODc1Nzk2fDA&ixlib=rb-4.1.0&w=800&h=420&fit=crop&auto=format&q=75",
+  "alt": "person throwing confetti",
+  "by": "Ambreen Hasan",
+  "link": "https://unsplash.com/@ambreenhasan?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "plus/plus-cta.png": {
+  "id": "RaYjMmmaSCA",
+  "url": "https://images.unsplash.com/photo-1558478551-1a378f63328e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8Zm9jdXNlZCUyMHN0dWR5JTIwZGVza3xlbnwxfDB8fHwxNzk3ODc1Nzk2fDA&ixlib=rb-4.1.0&w=800&h=420&fit=crop&auto=format&q=75",
+  "alt": "gray and black laptop computer on white table",
+  "by": "Alexa Williams",
+  "link": "https://unsplash.com/@glamorousplanning?utm_source=techof_scholar&utm_medium=referral"
+ }
+}
