@@ -1,36 +1,34 @@
 import {readFileSync,writeFileSync} from 'node:fs'
 const out={},miss=[]
 const read=f=>out[f]??=readFileSync(f,'utf8').replace(/\r\n/g,'\n')
-// sub(file, find, replace, marker that proves it is already applied)
 function sub(f,a,b,done){const s=read(f);if(done&&s.includes(done))return
  if(typeof a==='string'?!s.includes(a):!s.match(a))return miss.push(f+'  ->  '+a)
  out[f]=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}
-const H='src/Pages/Public/Home.jsx',C='src/Pages/Public/CourseDetail.jsx',L='src/Pages/Public/PublicLayout.jsx',LR='src/Pages/modules/learning/Learn.jsx',K='src/Pages/modules/courses/Courses.jsx',S='src/Pages/modules/studio/Studio.jsx',M='src/Components/Course/CourseModules.jsx',CH='src/Components/Course/CourseHero.jsx'
 const imp=(f,line)=>{const s=read(f);if(!s.includes(line))out[f]=line+'\n'+s}
-// banners
-sub(H,/ *<section className="grid gap-3 lg:grid-cols-2">.*\n.*\n/,' <HomeHero cms={cms}/>\n','<HomeHero')
-sub(H,/ *<section className="grid min-h-64.*\n/,' <AudienceHero k={k} a={a}/>\n','<AudienceHero')
-sub(H,/ *<div className="mt-12 grid gap-3 md:grid-cols-2">.*\n/,' <PromoBanners cms={cms}/>\n','<PromoBanners')
-sub(C,/ *<div className="mt-10 grid gap-3 md:grid-cols-2">.*\n/,' <PromoBanners cms={cms}/>\n','<PromoBanners')
-imp(H,"import HomeHero from '../../Components/Banner/HomeHero'");imp(H,"import AudienceHero from '../../Components/Banner/AudienceHero'")
-imp(H,"import PromoBanners from '../../Components/Banner/PromoBanners'");imp(C,"import PromoBanners from '../../Components/Banner/PromoBanners'")
-// photos
-sub(H,'a.feat.map(([I,h,d])=>','a.feat.map(([I,h,d],i)=>','a.feat.map(([I,h,d],i)')
-sub(H,'<span className="grid h-11 w-11',`<Ph src={['plus/plus-feature-2.png','detail/detail-outcomes.jpg','plus/plus-feature-1.png','plus/plus-feature-3.png'][i]} className="mb-3 aspect-video w-full rounded-xl"/><span className="grid h-11 w-11`,"'plus/plus-feature-2.png','detail")
-sub(C,/<span className="grid h-10 w-10[^>]*>\{x\.name\[0\]\}<\/span>/,'<Ph src={"home/testimonial-"+(cms.testimonials.indexOf(x)+1)+".jpg"} className="h-10 w-10 shrink-0 rounded-full"/>','indexOf(x)+1')
-sub('src/Components/Shared/Ph.jsx','loading="lazy" decoding="async"',`title={p?.by&&url.includes('unsplash')?'Photo: '+p.by+' / Unsplash':undefined} loading="lazy" decoding="async"`,"'Photo: '")
-// footer credit
-read(L);out[L]=out[L].replace(/\{credits\.length>0&&<details.*?<\/details>\}/,'').replace(/const credits=.*\n */,'').replace(/import \{useImages\}.*\n/,'')
-// YouTube + free courses
-sub(LR,/<video key=\{cur\.k\}.*?bg-black"\/>/,'<VideoPlayer key={cur.k} src={cur.v} title={cur.t} onDone={()=>done(cur.k)} className="aspect-video w-full max-w-3xl rounded-xl bg-black"/>','<VideoPlayer')
-sub(LR,'const open=i=>','const open=i=>c.price===0||','i=>c.price===0||')
-imp(LR,"import VideoPlayer from '../../../Components/Shared/VideoPlayer'")
-sub(M,'i===0?','(i===0||c.price===0)?','(i===0||c.price===0)?')
-sub(K,'i===0||own','i===0||own||sel.price===0','own||sel.price===0')
-sub(K,'onClick={()=>setBuy(true)}','onClick={()=>sel.price===0?pay():setBuy(true)}','sel.price===0?pay()')
-for(const f of [C,CH,K])out[f]=read(f).replace(/(?<!\?)bdt\((c|r|sel)\.price\)/g,"($1.price?bdt($1.price):'Free')")
-sub(S,' <div className="glass"><DataTable',' <VideoLinks rows={rows} setCs={setCs}/>\n <div className="glass"><DataTable','<VideoLinks')
-imp(S,"import VideoLinks from '../../../Components/Studio/VideoLinks'")
-const J='public/data/courses.json',cs=JSON.parse(read(J));cs.forEach(c=>{if(c.id===2||c.id===4)c.price=0});out[J]=JSON.stringify(cs,null,1)
+const H='src/Pages/Public/Home.jsx',C='src/Pages/Public/CourseDetail.jsx',L='src/Pages/Public/PublicLayout.jsx',PL='src/Pages/Public/Plus.jsx',R='src/Router.jsx',F='scripts/fetch-images.mjs'
+// dead UI -> real links
+sub(H,/ *<div className="mt-12 grid gap-3 md:grid-cols-3">.*\n/,' <PromoTiles/>\n','<PromoTiles/>')
+sub(H,/ *<Head more=\{t\('Explore all'\)\}>.*\n/," <Head more={t('Explore all')}>{t('Explore careers')}</Head><CareerTiles cms={cms}/>\n",'<CareerTiles')
+sub(H,/ *<Head id="blog">.*\n/," <Head id=\"blog\">{t('p.blogh')}</Head><BlogCards cms={cms}/>\n",'<BlogCards')
+sub(H,'{more&&<span className="text-sm font-semibold text-brand">{more}</span>}','{more&&<a href="#courses" className="text-sm font-semibold text-brand hover:underline">{more}</a>}','<a href="#courses" className="text-sm')
+imp(H,"import {PromoTiles,CareerTiles,BlogCards} from '../../Components/Banner/Tiles'")
+sub(L,/ *<footer className="border-t.*\n.*<\/footer><\/div>\}/,' <SiteFooter depts={depts} live={live}/></div>}','<SiteFooter')
+imp(L,"import SiteFooter from '../../Components/Shared/SiteFooter'")
+sub(PL,'export default function Plus()',"const CTA={'Individual Courses':'/#courses','Scholar Teams':'/?for=business'}\nexport default function Plus()",'const CTA=')
+sub(PL,"<Link to=\"/login\" className={`btn mt-4 w-full","<Link to={CTA[n]||'/login'} className={`btn mt-4 w-full",'CTA[n]')
+sub(C,'<p className="mt-2 text-sm text-brand">Learn more about TechOf for Business</p>','<Link to="/?for=business" className="mt-2 block text-sm text-brand hover:underline">Learn more about TechOf for Business</Link>','className="mt-2 block text-sm text-brand hover:underline">Learn')
+sub(C,'<p className="mt-2 text-sm text-brand">Visit the learner help center</p>','<Link to="/info/help" className="mt-2 block text-sm text-brand hover:underline">Visit the learner help center</Link>','/info/help')
+sub(C,'only={tc.id}/>','only={tc.id} onEnroll={enroll}/>','only={tc.id} onEnroll')
+sub(R,"{path:'/plus',element:<Plus/>}","{path:'/plus',element:<Plus/>},{path:'/info/:slug',element:<InfoPage/>}",'/info/:slug')
+imp(R,"import InfoPage from './Pages/Public/InfoPage'")
+// photos: relevant + formal faces, auto-refetch when query changes
+sub(F,'!map[k])','!map[k]||map[k].q!==q)','map[k].q!==q')
+sub(F,'map[k]={id:p.id,','map[k]={q,id:p.id,','map[k]={q,')
+sub(F,"face('south asian man portrait'","face('south asian businessman formal suit professional headshot'",'formal suit')
+sub(F,"face('south asian woman portrait'","face('south asian businesswoman formal blazer professional headshot'",'formal blazer')
+sub(F,"['accounting ledger calculator','economics market graph','programming code laptop','english literature books','business team meeting','digital marketing strategy','finance investment chart','physics laboratory','mathematics blackboard','sociology people community','parliament government building','bengali books library']","['accounting students calculator ledger','economics students market graph','computer science students programming','english language classroom students','management business team meeting','digital marketing team social media','finance stock market analysis','physics students laboratory experiment','mathematics students blackboard equations','sociology students group discussion','political science parliament debate students','bangla literature students reading books']",'accounting students')
+sub(F,"['student exam preparation','job interview','taking notes laptop','artificial intelligence study','online exam computer','new student campus']","['student studying exam night','job interview handshake','student taking notes video lecture','student using ai chatbot laptop','student online exam laptop','new university students campus']",'student studying exam night')
+sub(F,"['first day at office','career change planning','team leader meeting','hobby learning painting']","['young professional first day office smiling','woman career change laptop planning','manager leading team meeting','adult learning new skill online at home']",'young professional first day')
+sub(F,"['university student laptop smiling','teacher online class']","['bangladeshi university student smiling laptop','teacher teaching online class camera']",'bangladeshi university')
 if(miss.length){console.error('Not found, nothing changed:\n'+miss.join('\n'));process.exit(1)}
 for(const [f,s] of Object.entries(out)){writeFileSync(f,s);console.log('ok',f)}
