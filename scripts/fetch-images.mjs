@@ -6,15 +6,16 @@ const UTM='utm_source=techof_scholar&utm_medium=referral'
 const seq=(p,n,ext='jpg')=>Array.from({length:n},(_,i)=>`${p}-${i+1}.${ext}`)
 const each=(keys,qs,w,h)=>keys.map((k,i)=>({q:qs[i],keys:[k],w,h}))
 const face=(q,keys)=>({q,keys,w:600,h:750,face:true}),ins=(...a)=>a.map(i=>`instructors/${i}.jpg`)
+const COURSES=JSON.parse(await readFile(new URL('../public/data/courses.json',import.meta.url),'utf8'))
 const JOBS=[
- face('south asian male professor formal suit tie studio portrait',[...ins('u-teacher','u-super','u-admin','u-t1','u-t3')]),
- face('south asian female professor formal blazer studio portrait',[...ins('u-support','u-t0','u-t2','u-t4','u-a1')]),
+ face('south asian male professor formal suit tie studio portrait',[...ins('u-teacher','u-super','u-admin','u-t1','u-t3','u-t5','u-t7')]),
+ face('south asian female professor formal blazer studio portrait',[...ins('u-support','u-t0','u-t2','u-t4','u-a1','u-t6','u-t8')]),
  face('south asian male university student portrait smiling',['home/testimonial-1.jpg','home/testimonial-3.jpg','plus/plus-testimonial-1.jpg','plus/plus-testimonial-3.jpg',...ins('u-s1')]),
  face('south asian female university student portrait smiling',['home/testimonial-2.jpg','home/testimonial-4.jpg','plus/plus-testimonial-2.jpg',...ins('u-s0','u-s2')]),
- ...each(seq('courses/course',12),['accounting students calculator ledger','economics students market graph','computer science students programming','english language classroom students','management business team meeting','digital marketing team social media','finance stock market analysis','physics students laboratory experiment','mathematics students blackboard equations','sociology students group discussion','political science parliament debate students','bangla literature students reading books'],640,360),
+...each(COURSES.map(c=>`courses/course-${c.id}.jpg`),COURSES.map(c=>c.img||c.title),640,360),
  ...each(seq('blog/blog',6),['student studying exam night','job interview handshake','student taking notes video lecture','student using ai chatbot laptop','student online exam laptop','new university students campus'],480,260),
  ...each(seq('home/ai-series',4),['artificial intelligence','machine learning code','robot technology','data visualization screen'],480,260),
- ...each(seq('home/career',4),['accountant working','data analyst dashboard','economist financial newspaper','teacher classroom'],480,300),
+ ...each(seq('home/career',4),['forward deployed engineer working with client laptop','machine learning engineer data screens','software engineer coding laptop','sales professional presenting to client'],480,300),
  ...each(seq('home/hero-banner',2,'png'),['bangladeshi university student smiling laptop','teacher teaching online class camera'],600,500),
  ...each(['home/banner-plus.png','home/banner-teams.png'],['student headphones online learning','office team learning'],400,260),
  ...each(['home/promo-career.png','home/promo-business.png','home/promo-degree.png'],['young professional office','business presentation','graduation cap ceremony'],200,140),

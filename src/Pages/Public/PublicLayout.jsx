@@ -11,7 +11,7 @@ import {useAuth} from '../../Components/hooks/useAuth'
 import {ROLE_HOME} from '../../Components/constants/roles'
 const TABS=[['','For Individuals'],['business','For Businesses'],['university','For Universities'],['government','For Governments']]
 export default function PublicLayout(){const {t,lang,setLang}=useLang(),{user}=useAuth(),[cs]=useData('courses','courses.json'),[q,setQ]=useState(''),[ex,setEx]=useState(false),exRef=useOutside(()=>setEx(false)),go=useNavigate(),[sp]=useSearchParams(),aud=TABS.some(([k])=>k&&k===sp.get('for'))?sp.get('for'):''
- const live=(cs||[]).filter(c=>c.status==='live'),depts=[...new Set(live.map(c=>c.dept))]
+ const live=(cs||[]).filter(c=>c.status==='live'),depts=[...new Set(live.map(c=>(c.cat||c.dept)))]
  const col=(h,items)=><div><b className="text-sm">{h}</b>{items.map(x=><p key={x} className="mt-2 text-sm text-navy/80 hover:text-brand">{x}</p>)}</div>
  return <div className="min-h-screen bg-white">
  <div className="bg-navy text-xs text-white"><div className="mx-auto flex max-w-7xl gap-5 overflow-x-auto px-4 py-2 whitespace-nowrap">{TABS.map(([k,l])=><Link key={l} to={k?`/?for=${k}`:'/'} aria-current={aud===k?'page':undefined} className={`border-b-2 pb-0.5 transition ${aud===k?'border-white font-bold':'border-transparent text-white/75 hover:text-white'}`}>{t(l)}</Link>)}</div></div>

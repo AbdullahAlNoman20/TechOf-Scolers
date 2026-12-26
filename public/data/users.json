@@ -13,8 +13,8 @@
    "en": "Founder and Super Admin"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -31,8 +31,8 @@
    "en": "Admin, Operations"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -45,12 +45,12 @@
   "color": "#1A8F94",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Finance",
-   "en": "Course Teacher, Finance"
+   "en": "Course Teacher, Finance, Accounting & Entrepreneurship",
+   "bn": "কোর্স শিক্ষক, ফাইন্যান্স, অ্যাকাউন্টিং ও উদ্যোক্তা উন্নয়ন"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -67,8 +67,8 @@
    "en": "Support Instructor"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -85,8 +85,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -99,12 +99,12 @@
   "color": "#0B3A7A",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Physics",
-   "en": "Course Teacher, Physics"
+   "en": "Course Teacher, Engineering Physics, Electrical & Economics",
+   "bn": "কোর্স শিক্ষক, ইঞ্জিনিয়ারিং ফিজিক্স, ইলেকট্রিক্যাল ও অর্থনীতি"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -117,12 +117,12 @@
   "color": "#1456A8",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Mathematics",
-   "en": "Course Teacher, Mathematics"
+   "en": "Course Teacher, Computer Science & Mathematics",
+   "bn": "কোর্স শিক্ষক, কম্পিউটার সায়েন্স ও গণিত"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -135,12 +135,12 @@
   "color": "#1A8F94",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Sociology",
-   "en": "Course Teacher, Sociology"
+   "en": "Course Teacher, English, IELTS & Sociology",
+   "bn": "কোর্স শিক্ষক, ইংরেজি, আইইএলটিএস ও সমাজবিজ্ঞান"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -153,12 +153,12 @@
   "color": "#F2B233",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Political Science",
-   "en": "Course Teacher, Political Science"
+   "en": "Course Teacher, Management, Project Management & Governance",
+   "bn": "কোর্স শিক্ষক, ম্যানেজমেন্ট, প্রজেক্ট ম্যানেজমেন্ট ও গভর্নেন্স"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -171,12 +171,12 @@
   "color": "#7BA7D9",
   "perms": [],
   "title": {
-   "bn": "কোর্স শিক্ষক, Bangla",
-   "en": "Course Teacher, Bangla"
+   "en": "Course Teacher, Marketing, Digital Marketing & Bangla",
+   "bn": "কোর্স শিক্ষক, মার্কেটিং, ডিজিটাল মার্কেটিং ও বাংলা"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -193,8 +193,8 @@
    "en": "Support Instructor"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -211,8 +211,8 @@
    "en": "Support Instructor"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -229,8 +229,8 @@
    "en": "Support Instructor"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -247,8 +247,8 @@
    "en": "Admin, Operations"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -265,8 +265,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -283,8 +283,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -301,8 +301,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -319,8 +319,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -337,8 +337,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -355,8 +355,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -373,8 +373,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -391,8 +391,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -409,8 +409,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -427,8 +427,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -445,8 +445,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -463,8 +463,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -481,8 +481,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -499,8 +499,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -517,8 +517,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -535,8 +535,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -553,8 +553,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -571,8 +571,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -589,8 +589,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -607,8 +607,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -625,8 +625,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -643,8 +643,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -661,8 +661,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -679,8 +679,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -697,8 +697,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -715,8 +715,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -733,8 +733,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -751,8 +751,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -769,8 +769,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -787,8 +787,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -805,8 +805,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -823,8 +823,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -841,8 +841,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -859,8 +859,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -877,8 +877,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -895,8 +895,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -913,8 +913,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -931,8 +931,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -949,8 +949,8 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  },
  {
@@ -967,8 +967,80 @@
    "en": "Student"
   },
   "bio": {
-   "bn": "বছরের পর বছর অনার্স শিক্ষার্থীদের পাশে থেকে সহজ ভাষায় পড়ান।",
-   "en": "Teaches honours students in simple language with years of classroom experience."
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
+  }
+ },
+ {
+  "id": "u-t5",
+  "name": "Arif Rahman",
+  "email": "u-t5@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#0F766E",
+  "perms": [],
+  "title": {
+   "en": "Course Teacher, AI & Machine Learning",
+   "bn": "কোর্স শিক্ষক, এআই ও মেশিন লার্নিং"
+  },
+  "bio": {
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
+  }
+ },
+ {
+  "id": "u-t6",
+  "name": "Maliha Sultana",
+  "email": "u-t6@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#B45309",
+  "perms": [],
+  "title": {
+   "en": "Course Teacher, Sales, Communication & Personal Development",
+   "bn": "কোর্স শিক্ষক, সেলস, যোগাযোগ ও ব্যক্তিগত দক্ষতা উন্নয়ন"
+  },
+  "bio": {
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
+  }
+ },
+ {
+  "id": "u-t7",
+  "name": "Imran Hasan",
+  "email": "u-t7@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#1456A8",
+  "perms": [],
+  "title": {
+   "en": "Course Teacher, Software & Forward Deployed Engineering",
+   "bn": "কোর্স শিক্ষক, সফটওয়্যার ও ফরোয়ার্ড ডিপ্লয়েড ইঞ্জিনিয়ারিং"
+  },
+  "bio": {
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
+  }
+ },
+ {
+  "id": "u-t8",
+  "name": "Rubina Khatun",
+  "email": "u-t8@scholar.test",
+  "role": "teacher",
+  "status": "active",
+  "demo": false,
+  "color": "#7C3AED",
+  "perms": [],
+  "title": {
+   "en": "Course Teacher, School Curriculum, Class 1 to 12",
+   "bn": "কোর্স শিক্ষক, স্কুল কারিকুলাম, ক্লাস ওয়ান থেকে টুয়েলভ"
+  },
+  "bio": {
+   "en": "Teaches in simple language with years of classroom and industry experience.",
+   "bn": "বছরের পর বছর ক্লাসরুম ও ইন্ডাস্ট্রির অভিজ্ঞতা নিয়ে সহজ ভাষায় পড়ান।"
   }
  }
 ]

@@ -1,7 +1,7 @@
 import {Link,useParams} from 'react-router-dom'
 import {useLang} from '../../Components/context/LangContext'
 const P={
- about:[{en:'About TechOf Scholar',bn:'টেকঅফ স্কলার সম্পর্কে'},{en:'TechOf Scholar helps honours students learn in simple Bangla with recorded classes, live sessions, exams and AI study help, all in one place.',bn:'টেকঅফ স্কলার অনার্স শিক্ষার্থীদের সহজ বাংলায় রেকর্ডেড ক্লাস, লাইভ সেশন, পরীক্ষা ও এআই স্টাডি সাপোর্ট দেয়, সবকিছু এক জায়গায়।'}],
+ about:[{en:'About TechOf Scholar',bn:'টেকঅফ স্কলার সম্পর্কে'},{en:'TechOf Scholar is a learning platform for every stage: Class 1 to 12, university and NU Honours subjects, AI and software skills, personal development, business and governance, with recorded classes, live sessions, exams and AI study help.',bn:'টেকঅফ স্কলার প্রতিটি ধাপের শেখার প্ল্যাটফর্ম: ক্লাস ওয়ান থেকে টুয়েলভ, বিশ্ববিদ্যালয় ও এনইউ অনার্স বিষয়, এআই ও সফটওয়্যার দক্ষতা, ব্যক্তিগত উন্নয়ন, ব্যবসা ও গভর্নেন্স, রেকর্ডেড ক্লাস, লাইভ সেশন, পরীক্ষা ও এআই স্টাডি সাপোর্টসহ।'}],
  leadership:[{en:'Leadership',bn:'নেতৃত্ব'},{en:'Our team combines experienced teachers with product and technology people. Leadership profiles will be published here.',bn:'আমাদের টিমে অভিজ্ঞ শিক্ষক ও প্রযুক্তি বিশেষজ্ঞ আছেন। নেতৃত্বের প্রোফাইল এখানে প্রকাশ করা হবে।'}],
  careers:[{en:'Careers',bn:'ক্যারিয়ার'},{en:'We are always looking for teachers, designers and engineers. Send your CV through the contact page.',bn:'আমরা সবসময় শিক্ষক, ডিজাইনার ও ইঞ্জিনিয়ার খুঁজছি। যোগাযোগ পেজ থেকে সিভি পাঠান।'}],
  press:[{en:'Press',bn:'প্রেস'},{en:'For media enquiries and brand assets, please reach out through the contact page.',bn:'মিডিয়া ও ব্র্যান্ড অ্যাসেটের জন্য যোগাযোগ পেজের মাধ্যমে জানান।'}],

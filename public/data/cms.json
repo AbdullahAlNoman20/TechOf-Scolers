@@ -1,12 +1,12 @@
 {
  "hero": {
   "title": {
-   "bn": "অনার্স পড়ুন সহজে, প্রস্তুতি নিন দ্রুত",
-   "en": "Learn honours subjects easily and prepare faster"
+   "en": "Learn for every stage, from Class 1 to career",
+   "bn": "ক্লাস ওয়ান থেকে ক্যারিয়ার, প্রতিটি ধাপের শেখা এক জায়গায়"
   },
   "sub": {
-   "bn": "প্রতিদিনের ভিডিও ক্লাস, লাইভ সেশন, প্রশ্ন-উত্তর ও এআই কোচ, সব এক জায়গায়।",
-   "en": "Daily video classes, live sessions, doubt support and an AI coach in one place."
+   "en": "School, university, professional skills and business learning with video classes, live sessions, doubt support and an AI coach.",
+   "bn": "স্কুল, বিশ্ববিদ্যালয়, পেশাগত দক্ষতা ও ব্যবসা শেখা: ভিডিও ক্লাস, লাইভ সেশন, ডাউট সাপোর্ট ও এআই কোচ।"
   }
  },
  "offer": {
@@ -133,7 +133,7 @@
  "testimonials": [
   {
    "name": "Rafi Hossain",
-   "dept": "Accounting",
+   "dept": "Finance",
    "text": {
     "bn": "ডাউট ডেস্কে প্রশ্ন করার দুই ঘণ্টার মধ্যে উত্তর পেয়েছি। পরীক্ষার আগে খুব কাজে লেগেছে।",
     "en": "I got my doubt answered within two hours. It helped a lot before exams."
@@ -142,7 +142,7 @@
   },
   {
    "name": "Tasnia Rahman",
-   "dept": "Economics",
+   "dept": "NU Honours",
    "text": {
     "bn": "ফাস্ট-ট্র্যাক প্ল্যান মেনে ১০ দিনে পুরো সিলেবাস শেষ করেছি।",
     "en": "I finished the full syllabus in 10 days with the Fast-Track plan."
@@ -151,7 +151,7 @@
   },
   {
    "name": "Imran Khan",
-   "dept": "CSE",
+   "dept": "Software Engineering",
    "text": {
     "bn": "ক্লাস শেষ না করলে পরেরটা খোলে না, তাই নিয়মিত পড়া হয়।",
     "en": "The next class stays locked until I finish, so I study regularly."
@@ -160,7 +160,7 @@
   },
   {
    "name": "Sumaiya Akter",
-   "dept": "English",
+   "dept": "BBA",
    "text": {
     "bn": "লাইভ ক্লাস ও রেকর্ডিং দুটোই পাই, মিস করলেও সমস্যা নেই।",
     "en": "I get live classes and recordings, so missing one is no problem."
@@ -218,8 +218,8 @@
    "id": 1,
    "tag": "Career",
    "title": {
-    "bn": "অনার্সের পর চাকরির প্রস্তুতি",
-    "en": "Job preparation after honours"
+    "en": "Job preparation after graduation",
+    "bn": "গ্র্যাজুয়েশনের পর চাকরির প্রস্তুতি"
    },
    "read": 8
   },
@@ -267,8 +267,8 @@
     "en": "Who is this platform for?"
    },
    "a": {
-    "bn": "বাংলাদেশের অনার্স স্তরের সব বিভাগের শিক্ষার্থীদের জন্য।",
-    "en": "For honours-level students of every department in Bangladesh."
+    "en": "For learners of every stage: Class 1 to 12 students, university and NU Honours students, working professionals, businesses and governments.",
+    "bn": "সব স্তরের শিক্ষার্থীর জন্য: ক্লাস ওয়ান থেকে টুয়েলভ, বিশ্ববিদ্যালয় ও এনইউ অনার্স, পেশাজীবী, ব্যবসা ও সরকারি প্রতিষ্ঠান।"
    }
   },
   {

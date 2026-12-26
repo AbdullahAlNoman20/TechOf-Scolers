@@ -1,7 +1,1898 @@
 [
  {
+  "id": 13,
+  "title": "Forward Deployed Engineer: Complete Career Program",
+  "cat": "Forward Deployed Engineering",
+  "dept": "Forward Deployed Engineering",
+  "tid": "u-t7",
+  "price": 4500,
+  "rating": 4.9,
+  "students": 1840,
+  "level": "Career program",
+  "img": "engineer working with client laptop whiteboard",
+  "skills": [
+   "Customer Discovery",
+   "API Integration",
+   "Data Pipelines",
+   "LLM Deployment",
+   "Production Debugging",
+   "Stakeholder Communication"
+  ],
+  "about": "A hands-on career program for Forward Deployed Engineers: engineers who work with customers, integrate products into real systems and turn unclear requirements into working solutions. Includes a capstone customer deployment.",
+  "featured": true,
+  "by": "Imran Hasan",
+  "status": "live",
+  "modules": [
+   {
+    "t": "What is a Forward Deployed Engineer",
+    "lessons": [
+     {
+      "t": "The FDE Role",
+      "d": 44,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Customer Discovery",
+      "d": 51,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Scoping and Success Metrics",
+      "d": 57,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Integration and Data",
+    "lessons": [
+     {
+      "t": "REST APIs and Webhooks",
+      "d": 55,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Data Pipelines",
+      "d": 62,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Authentication and Security",
+      "d": 31,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Deploying AI in the Field",
+    "lessons": [
+     {
+      "t": "LLM Application Deployment",
+      "d": 66,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Evaluation and Monitoring",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Production Debugging",
+      "d": 42,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Delivery and Communication",
+    "lessons": [
+     {
+      "t": "Stakeholder Communication",
+      "d": 40,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Handover and Documentation",
+      "d": 46,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Capstone Customer Deployment",
+      "d": 53,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand The FDE Role: how FDEs differ from software, solutions and support engineers",
+   "Understand Customer Discovery: interviewing stakeholders and turning needs into requirements",
+   "Understand Scoping and Success Metrics: defining a small first version with measurable outcomes",
+   "Understand REST APIs and Webhooks: connecting customer systems with secure, reliable APIs",
+   "Understand Data Pipelines: moving and cleaning customer data with SQL and Python",
+   "Understand Authentication and Security: handling keys, roles and sensitive data safely",
+   "Understand LLM Application Deployment: shipping retrieval and agent workflows into customer environments",
+   "Understand Evaluation and Monitoring: testing outputs, tracking errors and measuring quality",
+   "Understand Production Debugging: finding root causes under time pressure at the customer site",
+   "Understand Stakeholder Communication: explaining technical trade-offs to non-technical teams",
+   "Understand Handover and Documentation: writing runbooks and training the customer team",
+   "Understand Capstone Customer Deployment: build and present an end-to-end deployment for a mock client"
+  ],
+  "hours": 9.7
+ },
+ {
+  "id": 14,
+  "title": "Artificial Intelligence & Machine Learning Foundations",
+  "cat": "AI & Machine Learning",
+  "dept": "AI/ML",
+  "tid": "u-t5",
+  "price": 3500,
+  "rating": 4.8,
+  "students": 1320,
+  "level": "Beginner to intermediate",
+  "img": "machine learning engineer data screens",
+  "skills": [
+   "Python",
+   "Data Preparation",
+   "Regression",
+   "Classification",
+   "Model Evaluation",
+   "scikit-learn"
+  ],
+  "about": "Learn how machines learn from data: core algorithms, model evaluation and a complete Python workflow, finishing with a small prediction project.",
+  "by": "Arif Rahman",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Machine Learning Basics",
+    "lessons": [
+     {
+      "t": "What is Machine Learning",
+      "d": 43,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Data Preparation",
+      "d": 48,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Train Validate and Test",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Core Algorithms",
+    "lessons": [
+     {
+      "t": "Linear and Logistic Regression",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Decision Trees and Random Forests",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Clustering and Dimensionality Reduction",
+      "d": 34,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Build and Evaluate",
+    "lessons": [
+     {
+      "t": "Model Evaluation Metrics",
+      "d": 32,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Python ML Workflow",
+      "d": 37,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mini Project Prediction App",
+      "d": 42,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand What is Machine Learning: supervised, unsupervised and reinforcement learning explained",
+   "Understand Data Preparation: cleaning data, handling missing values and scaling features",
+   "Understand Train Validate and Test: splitting data and avoiding overfitting",
+   "Understand Linear and Logistic Regression: predicting numbers and classes with simple models",
+   "Understand Decision Trees and Random Forests: tree-based models for tabular data",
+   "Understand Clustering and Dimensionality Reduction: finding structure with k-means and PCA",
+   "Understand Model Evaluation Metrics: accuracy, precision, recall, F1 and ROC curves",
+   "Understand Python ML Workflow: scikit-learn pipelines from data to prediction",
+   "Understand Mini Project Prediction App: build and present a small ML project"
+  ],
+  "hours": 5.3
+ },
+ {
+  "id": 15,
+  "title": "Deep Learning & Generative AI Applications",
+  "cat": "AI & Machine Learning",
+  "dept": "Deep Learning",
+  "tid": "u-t5",
+  "price": 4000,
+  "rating": 4.7,
+  "students": 980,
+  "level": "Intermediate",
+  "img": "artificial intelligence neural network visualization",
+  "skills": [
+   "Neural Networks",
+   "Transformers",
+   "Prompt Engineering",
+   "RAG",
+   "Chatbots",
+   "Responsible AI"
+  ],
+  "about": "From neural networks to transformers and retrieval-augmented generation, build practical generative AI applications and learn to deploy them responsibly.",
+  "by": "Arif Rahman",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Neural Networks",
+    "lessons": [
+     {
+      "t": "Neurons and Backpropagation",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Training Deep Models",
+      "d": 32,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "CNNs for Images",
+      "d": 37,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Language Models",
+    "lessons": [
+     {
+      "t": "Transformers Explained",
+      "d": 35,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Prompt Engineering",
+      "d": 40,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Retrieval Augmented Generation",
+      "d": 45,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "AI Applications",
+    "lessons": [
+     {
+      "t": "Build a Chatbot",
+      "d": 43,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Responsible AI",
+      "d": 48,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Capstone AI Product",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Neurons and Backpropagation: how networks learn from errors",
+   "Understand Training Deep Models: optimizers, batch size and regularization",
+   "Understand CNNs for Images: classifying images with convolutional networks",
+   "Understand Transformers Explained: attention and why transformers work",
+   "Understand Prompt Engineering: writing clear prompts and using examples",
+   "Understand Retrieval Augmented Generation: grounding answers in your own documents",
+   "Understand Build a Chatbot: design a chat assistant with memory and tools",
+   "Understand Responsible AI: bias, privacy and safe deployment",
+   "Understand Capstone AI Product: plan and demo a generative AI application"
+  ],
+  "hours": 5.6
+ },
+ {
+  "id": 16,
+  "title": "Become a Software Engineer: Full-Stack Web Development",
+  "cat": "Software Engineering",
+  "dept": "Software Engineering",
+  "tid": "u-t7",
+  "price": 3800,
+  "rating": 4.8,
+  "students": 1510,
+  "level": "Beginner to job-ready",
+  "img": "software engineer coding laptop",
+  "skills": [
+   "HTML and CSS",
+   "JavaScript",
+   "React",
+   "Node.js",
+   "SQL",
+   "Git"
+  ],
+  "about": "A complete path to your first software engineering job: web foundations, React, Node.js, databases, testing, deployment and interview preparation.",
+  "by": "Imran Hasan",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Web Foundations",
+    "lessons": [
+     {
+      "t": "HTML and CSS",
+      "d": 38,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "JavaScript Essentials",
+      "d": 43,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Git and GitHub",
+      "d": 48,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Frontend and Backend",
+    "lessons": [
+     {
+      "t": "React Basics",
+      "d": 46,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Node.js and REST APIs",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Databases and SQL",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Professional Practice",
+    "lessons": [
+     {
+      "t": "Testing and Debugging",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Deployment and CI/CD",
+      "d": 32,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Portfolio and Interview Prep",
+      "d": 37,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand HTML and CSS: structure and style responsive pages",
+   "Understand JavaScript Essentials: variables, functions and the DOM",
+   "Understand Git and GitHub: version control for team work",
+   "Understand React Basics: components, state and props",
+   "Understand Node.js and REST APIs: building servers and endpoints",
+   "Understand Databases and SQL: storing and querying application data",
+   "Understand Testing and Debugging: unit tests and finding bugs fast",
+   "Understand Deployment and CI/CD: shipping apps to the cloud automatically",
+   "Understand Portfolio and Interview Prep: projects, resume and coding interviews"
+  ],
+  "hours": 5.4
+ },
+ {
+  "id": 17,
+  "title": "Python Programming for Beginners",
+  "cat": "Software Engineering",
+  "dept": "Python",
+  "tid": "u-t1",
+  "price": 0,
+  "rating": 4.6,
+  "students": 2860,
+  "level": "Beginner",
+  "img": "python programming student laptop",
+  "skills": [
+   "Python",
+   "Variables",
+   "Loops",
+   "Functions",
+   "Problem Solving"
+  ],
+  "about": "Start programming from zero. Learn Python step by step and finish with your first small project. Completely free.",
+  "by": "Tanvir Ahmed",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Getting Started",
+    "lessons": [
+     {
+      "t": "Variables and Data Types",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Conditions and Loops",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Functions and Data",
+    "lessons": [
+     {
+      "t": "Functions",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Files and Dictionaries",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "First Projects",
+    "lessons": [
+     {
+      "t": "Problem Solving with Python",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Mini Project Expense Tracker",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Variables and Data Types: numbers, strings and lists",
+   "Understand Conditions and Loops: making decisions and repeating tasks",
+   "Understand Functions: reusable blocks of code",
+   "Understand Files and Dictionaries: reading files and storing key-value data",
+   "Understand Problem Solving with Python: breaking problems into small steps",
+   "Understand Mini Project Expense Tracker: build a simple command-line app"
+  ],
+  "hours": 2.1
+ },
+ {
+  "id": 18,
+  "title": "Become a Good Seller: Sales Skills Mastery",
+  "cat": "Sales & Marketing",
+  "dept": "Sales",
+  "tid": "u-t6",
+  "price": 2000,
+  "rating": 4.7,
+  "students": 1120,
+  "level": "Beginner",
+  "img": "sales professional presenting to client",
+  "skills": [
+   "Customer Discovery",
+   "Negotiation",
+   "Objection Handling",
+   "Closing",
+   "Follow-up"
+  ],
+  "about": "Learn the practical skills of a good seller: understanding customers, asking better questions, presenting value, handling objections and closing with trust.",
+  "by": "Maliha Sultana",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Sales Mindset",
+    "lessons": [
+     {
+      "t": "Understanding Customers",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Building Trust",
+      "d": 31,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Selling Skills",
+    "lessons": [
+     {
+      "t": "Asking Better Questions",
+      "d": 34,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Presenting Value",
+      "d": 38,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Handling Objections",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Closing and Growth",
+    "lessons": [
+     {
+      "t": "Negotiation and Closing",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Follow-up and Retention",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Understanding Customers: needs, pain points and buying motives",
+   "Understand Building Trust: honest communication and first impressions",
+   "Understand Asking Better Questions: discovery questions that uncover real needs",
+   "Understand Presenting Value: explaining benefits instead of features",
+   "Understand Handling Objections: responding calmly to price and trust concerns",
+   "Understand Negotiation and Closing: reaching fair agreements and asking for the sale",
+   "Understand Follow-up and Retention: turning one sale into repeat business"
+  ],
+  "hours": 3.2
+ },
+ {
+  "id": 20,
+  "title": "Communication & Public Speaking",
+  "cat": "Personal Development",
+  "dept": "Communication",
+  "tid": "u-t6",
+  "price": 0,
+  "rating": 4.6,
+  "students": 2140,
+  "level": "All levels",
+  "img": "public speaking confident speaker stage",
+  "skills": [
+   "Speaking",
+   "Body Language",
+   "Storytelling",
+   "Listening"
+  ],
+  "about": "Speak clearly and confidently in class, interviews and meetings. Completely free.",
+  "by": "Maliha Sultana",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Confident Communication",
+    "lessons": [
+     {
+      "t": "Clear Speaking",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Body Language",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Speaking in Public",
+    "lessons": [
+     {
+      "t": "Overcoming Stage Fear",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Storytelling for Presentations",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Everyday Skills",
+    "lessons": [
+     {
+      "t": "Active Listening",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Professional Email and Interviews",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Clear Speaking: structure, pace and tone",
+   "Understand Body Language: posture, eye contact and gestures",
+   "Understand Overcoming Stage Fear: calming nerves before you speak",
+   "Understand Storytelling for Presentations: using stories to make ideas memorable",
+   "Understand Active Listening: understanding before replying",
+   "Understand Professional Email and Interviews: writing and speaking for work"
+  ],
+  "hours": 2.2
+ },
+ {
+  "id": 19,
+  "title": "Digital Marketing & Social Media Growth",
+  "cat": "Sales & Marketing",
+  "dept": "Digital Marketing",
+  "tid": "u-t4",
+  "price": 2500,
+  "rating": 4.5,
+  "students": 870,
+  "level": "Beginner",
+  "img": "social media marketing team planning",
+  "skills": [
+   "Branding",
+   "Content Strategy",
+   "Facebook Ads",
+   "SEO",
+   "Analytics"
+  ],
+  "about": "Plan, publish and measure marketing campaigns on social media and search, and learn how to offer these skills as a freelancer.",
+  "by": "Farhana Akter",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Marketing Foundations",
+    "lessons": [
+     {
+      "t": "Audience and Branding",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Content Strategy",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Channels",
+    "lessons": [
+     {
+      "t": "Facebook and Instagram Ads",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "SEO Basics",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Measure and Grow",
+    "lessons": [
+     {
+      "t": "Analytics and Reporting",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Freelancing and Client Work",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Audience and Branding: defining who you serve and how you sound",
+   "Understand Content Strategy: planning posts that people want to read",
+   "Understand Facebook and Instagram Ads: budgeting and targeting paid campaigns",
+   "Understand SEO Basics: getting found on Google",
+   "Understand Analytics and Reporting: reading results and improving campaigns",
+   "Understand Freelancing and Client Work: packaging your marketing skills as a service"
+  ],
+  "hours": 2
+ },
+ {
+  "id": 21,
+  "title": "Time Management & Productivity",
+  "cat": "Personal Development",
+  "dept": "Productivity",
+  "tid": "u-t6",
+  "price": 1200,
+  "rating": 4.5,
+  "students": 960,
+  "level": "All levels",
+  "img": "student planning schedule notebook desk",
+  "skills": [
+   "Planning",
+   "Focus",
+   "Habits",
+   "Self Discipline"
+  ],
+  "about": "Take control of your time with simple planning, focus and habit systems that work for students and professionals.",
+  "by": "Maliha Sultana",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Plan Your Time",
+    "lessons": [
+     {
+      "t": "Goals and Priorities",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Weekly Planning",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Focus",
+    "lessons": [
+     {
+      "t": "Deep Work and Focus",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Beating Procrastination",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Build Habits",
+    "lessons": [
+     {
+      "t": "Habit Building",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Review and Improve",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Goals and Priorities: choosing what matters most",
+   "Understand Weekly Planning: turning goals into a realistic schedule",
+   "Understand Deep Work and Focus: avoiding distractions while studying or working",
+   "Understand Beating Procrastination: starting tasks and finishing them",
+   "Understand Habit Building: small routines that last",
+   "Understand Review and Improve: tracking progress every week"
+  ],
+  "hours": 2.3
+ },
+ {
+  "id": 22,
+  "title": "Critical Thinking & Problem Solving",
+  "cat": "Personal Development",
+  "dept": "Critical Thinking",
+  "tid": "u-t3",
+  "price": 1500,
+  "rating": 4.5,
+  "students": 730,
+  "level": "All levels",
+  "img": "team problem solving whiteboard discussion",
+  "skills": [
+   "Logic",
+   "Decision Making",
+   "Root Cause Analysis",
+   "Creativity"
+  ],
+  "about": "Learn to question assumptions, analyse problems and make better decisions in study, work and life.",
+  "by": "Mahbub Alam",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Think Clearly",
+    "lessons": [
+     {
+      "t": "Facts Opinions and Bias",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Asking the Right Questions",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Solve Problems",
+    "lessons": [
+     {
+      "t": "Root Cause Analysis",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Decision Making Frameworks",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Apply",
+    "lessons": [
+     {
+      "t": "Case Studies",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Creative Thinking",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Facts Opinions and Bias: spotting weak arguments and common biases",
+   "Understand Asking the Right Questions: framing a problem before solving it",
+   "Understand Root Cause Analysis: finding why problems happen",
+   "Understand Decision Making Frameworks: comparing options with simple tools",
+   "Understand Case Studies: practicing on real-world problems",
+   "Understand Creative Thinking: generating and testing new ideas"
+  ],
+  "hours": 2.2
+ },
+ {
+  "id": 23,
+  "title": "Project Management Fundamentals",
+  "cat": "Business & Governance",
+  "dept": "Project Management",
+  "tid": "u-t3",
+  "price": 3000,
+  "rating": 4.6,
+  "students": 640,
+  "level": "Intermediate",
+  "img": "project manager team planning board",
+  "skills": [
+   "Scope",
+   "Scheduling",
+   "Risk Management",
+   "Agile",
+   "Leadership"
+  ],
+  "about": "Plan, run and close projects with proven tools: scope, schedules, budgets, risks, Agile and team leadership.",
+  "by": "Mahbub Alam",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Project Basics",
+    "lessons": [
+     {
+      "t": "Project Life Cycle",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Scope and Stakeholders",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Plan and Track",
+    "lessons": [
+     {
+      "t": "Schedules and Gantt Charts",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Budget and Risk Management",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Agile and Scrum",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Lead the Team",
+    "lessons": [
+     {
+      "t": "Team Leadership",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Reporting and Closure",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Project Life Cycle: initiating, planning, executing and closing",
+   "Understand Scope and Stakeholders: defining deliverables and who is involved",
+   "Understand Schedules and Gantt Charts: planning tasks and deadlines",
+   "Understand Budget and Risk Management: costing work and preparing for problems",
+   "Understand Agile and Scrum: working in sprints with fast feedback",
+   "Understand Team Leadership: motivating people and resolving conflict",
+   "Understand Reporting and Closure: communicating progress and finishing well"
+  ],
+  "hours": 2.6
+ },
+ {
+  "id": 24,
+  "title": "Public Policy & Good Governance",
+  "cat": "Business & Governance",
+  "dept": "Public Administration",
+  "tid": "u-t3",
+  "price": 2500,
+  "rating": 4.4,
+  "students": 410,
+  "level": "Intermediate",
+  "img": "government office public service meeting",
+  "skills": [
+   "Policy Analysis",
+   "Public Finance",
+   "E-Governance",
+   "Ethics"
+  ],
+  "about": "Understand how public policy is made and how good governance works, with a focus on transparency, accountability and digital public services.",
+  "by": "Mahbub Alam",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Foundations of Governance",
+    "lessons": [
+     {
+      "t": "Principles of Good Governance",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Institutions and the Rule of Law",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Policy Making",
+    "lessons": [
+     {
+      "t": "Policy Cycle",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Public Finance Basics",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Governance in Practice",
+    "lessons": [
+     {
+      "t": "E-Governance and Digital Services",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Anti-Corruption and Ethics",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Principles of Good Governance: transparency, accountability and participation",
+   "Understand Institutions and the Rule of Law: how states and public bodies function",
+   "Understand Policy Cycle: from agenda setting to evaluation",
+   "Understand Public Finance Basics: budgets, taxes and public spending",
+   "Understand E-Governance and Digital Services: technology for citizen services",
+   "Understand Anti-Corruption and Ethics: integrity in public service"
+  ],
+  "hours": 2.1
+ },
+ {
+  "id": 25,
+  "title": "Entrepreneurship & Startup Basics",
+  "cat": "Business & Governance",
+  "dept": "Entrepreneurship",
+  "tid": "u-teacher",
+  "price": 2800,
+  "rating": 4.5,
+  "students": 780,
+  "level": "Beginner",
+  "img": "startup founders brainstorming office",
+  "skills": [
+   "Idea Validation",
+   "Business Model",
+   "Pricing",
+   "Funding"
+  ],
+  "about": "Turn an idea into a business: validate with customers, design a business model, price, fund and grow your first team.",
+  "by": "Dr. Rahim Uddin",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Idea to Business",
+    "lessons": [
+     {
+      "t": "Finding Problems Worth Solving",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Business Model Canvas",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Launch",
+    "lessons": [
+     {
+      "t": "Pricing and Basic Finance",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Marketing Your Startup",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Grow",
+    "lessons": [
+     {
+      "t": "Funding Options",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Building a Team",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Finding Problems Worth Solving: validating ideas with real customers",
+   "Understand Business Model Canvas: describing how your business creates value",
+   "Understand Pricing and Basic Finance: setting prices and tracking cash",
+   "Understand Marketing Your Startup: reaching first customers",
+   "Understand Funding Options: bootstrapping, loans and investors",
+   "Understand Building a Team: hiring and leading early employees"
+  ],
+  "hours": 2.3
+ },
+ {
+  "id": 26,
+  "title": "Investment & Financial Markets",
+  "cat": "Finance",
+  "dept": "Investment",
+  "tid": "u-teacher",
+  "price": 3200,
+  "rating": 4.6,
+  "students": 690,
+  "level": "Intermediate",
+  "img": "investor analyzing stock charts screens",
+  "skills": [
+   "Risk and Return",
+   "Financial Statements",
+   "Valuation",
+   "Portfolio"
+  ],
+  "about": "Understand markets, read financial statements, value assets and build a diversified personal investment plan.",
+  "by": "Dr. Rahim Uddin",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Markets",
+    "lessons": [
+     {
+      "t": "How Financial Markets Work",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Risk and Return",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Analysis",
+    "lessons": [
+     {
+      "t": "Reading Financial Statements",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Valuation Basics",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Portfolio",
+    "lessons": [
+     {
+      "t": "Portfolio Diversification",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Personal Investment Plan",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand How Financial Markets Work: stocks, bonds and funds explained",
+   "Understand Risk and Return: balancing safety and growth",
+   "Understand Reading Financial Statements: income statement, balance sheet and cash flow",
+   "Understand Valuation Basics: estimating what an asset is worth",
+   "Understand Portfolio Diversification: spreading risk wisely",
+   "Understand Personal Investment Plan: setting goals and building a plan"
+  ],
+  "hours": 2.1
+ },
+ {
+  "id": 27,
+  "title": "Basic Electrical Circuits (EEE)",
+  "cat": "Engineering",
+  "dept": "Electrical Engineering",
+  "tid": "u-t0",
+  "price": 2600,
+  "rating": 4.5,
+  "students": 560,
+  "level": "University",
+  "img": "electrical engineering circuit board lab",
+  "skills": [
+   "Ohm Law",
+   "Kirchhoff Laws",
+   "Nodal Analysis",
+   "AC Circuits"
+  ],
+  "about": "The essential first course in electrical engineering: circuit laws, analysis methods and AC basics with solved examples.",
+  "by": "Nusrat Jahan",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Circuit Fundamentals",
+    "lessons": [
+     {
+      "t": "Voltage Current and Resistance",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Kirchhoff Laws",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Analysis Methods",
+    "lessons": [
+     {
+      "t": "Nodal and Mesh Analysis",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Thevenin and Norton Theorems",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "AC Basics",
+    "lessons": [
+     {
+      "t": "Capacitors and Inductors",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "AC Circuits and Phasors",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Voltage Current and Resistance: the basic quantities and Ohm law",
+   "Understand Kirchhoff Laws: analysing series and parallel circuits",
+   "Understand Nodal and Mesh Analysis: solving circuits systematically",
+   "Understand Thevenin and Norton Theorems: simplifying complex networks",
+   "Understand Capacitors and Inductors: energy storage in circuits",
+   "Understand AC Circuits and Phasors: sinusoidal signals and impedance"
+  ],
+  "hours": 2.3
+ },
+ {
+  "id": 28,
+  "title": "Engineering Mechanics (Statics)",
+  "cat": "Engineering",
+  "dept": "Mechanics",
+  "tid": "u-t0",
+  "price": 2400,
+  "rating": 4.4,
+  "students": 480,
+  "level": "University",
+  "img": "civil engineering structure bridge students",
+  "skills": [
+   "Force Vectors",
+   "Equilibrium",
+   "Trusses",
+   "Friction"
+  ],
+  "about": "Forces, equilibrium, trusses and friction for civil and mechanical engineering students, with free body diagram practice.",
+  "by": "Nusrat Jahan",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Forces",
+    "lessons": [
+     {
+      "t": "Force Vectors",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Equilibrium of Particles",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Rigid Bodies",
+    "lessons": [
+     {
+      "t": "Moments and Couples",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Support Reactions",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Structures",
+    "lessons": [
+     {
+      "t": "Trusses",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Friction",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Force Vectors: resolving and adding forces",
+   "Understand Equilibrium of Particles: balancing forces in 2D and 3D",
+   "Understand Moments and Couples: turning effect of forces",
+   "Understand Support Reactions: free body diagrams and reactions",
+   "Understand Trusses: method of joints and sections",
+   "Understand Friction: static and kinetic friction problems"
+  ],
+  "hours": 2.1
+ },
+ {
+  "id": 29,
+  "title": "Database Systems & SQL",
+  "cat": "Computer Science",
+  "dept": "Database",
+  "tid": "u-t1",
+  "price": 2800,
+  "rating": 4.6,
+  "students": 920,
+  "level": "University",
+  "img": "database server data center",
+  "skills": [
+   "SQL",
+   "ER Diagrams",
+   "Normalization",
+   "Transactions"
+  ],
+  "about": "Design and query relational databases with SQL, from ER diagrams and normalization to transactions and indexing.",
+  "by": "Tanvir Ahmed",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Relational Basics",
+    "lessons": [
+     {
+      "t": "Relational Model",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "SQL Queries",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Design",
+    "lessons": [
+     {
+      "t": "ER Diagrams",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Normalization",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Beyond Basics",
+    "lessons": [
+     {
+      "t": "Transactions and Indexing",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "NoSQL Overview",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Relational Model: tables, keys and relationships",
+   "Understand SQL Queries: SELECT, WHERE, JOIN and GROUP BY",
+   "Understand ER Diagrams: modelling data before building",
+   "Understand Normalization: removing redundancy from tables",
+   "Understand Transactions and Indexing: keeping data correct and fast",
+   "Understand NoSQL Overview: when to use document and key-value stores"
+  ],
+  "hours": 2.2
+ },
+ {
+  "id": 30,
+  "title": "Class 1-5 Foundation: Mathematics & English",
+  "cat": "School (Class 1-12)",
+  "dept": "School Foundation",
+  "tid": "u-t8",
+  "price": 800,
+  "rating": 4.7,
+  "students": 1650,
+  "level": "Class 1-5",
+  "img": "primary school children learning classroom",
+  "skills": [
+   "Numbers",
+   "Phonics",
+   "Reading",
+   "Shapes"
+  ],
+  "about": "Gentle, activity-based lessons that build strong maths and English foundations for primary school learners.",
+  "by": "Rubina Khatun",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Mathematics Basics",
+    "lessons": [
+     {
+      "t": "Numbers and Counting",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Addition and Subtraction",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "English Basics",
+    "lessons": [
+     {
+      "t": "Alphabet and Phonics",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Simple Sentences",
+      "d": 28,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Practice",
+    "lessons": [
+     {
+      "t": "Shapes and Patterns",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Reading Stories",
+      "d": 16,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Numbers and Counting: reading, writing and comparing numbers",
+   "Understand Addition and Subtraction: solving simple problems step by step",
+   "Understand Alphabet and Phonics: sounds and letters",
+   "Understand Simple Sentences: reading and writing short sentences",
+   "Understand Shapes and Patterns: spotting shapes in daily life",
+   "Understand Reading Stories: building vocabulary through short stories"
+  ],
+  "hours": 2.4
+ },
+ {
+  "id": 31,
+  "title": "Class 6-8 Science & Mathematics",
+  "cat": "School (Class 1-12)",
+  "dept": "Junior School",
+  "tid": "u-t8",
+  "price": 1000,
+  "rating": 4.6,
+  "students": 1210,
+  "level": "Class 6-8",
+  "img": "middle school students science experiment",
+  "skills": [
+   "Fractions",
+   "Algebra",
+   "Matter",
+   "Scientific Method"
+  ],
+  "about": "Clear explanations and practice for junior school science and mathematics, aligned with the school curriculum.",
+  "by": "Rubina Khatun",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Mathematics",
+    "lessons": [
+     {
+      "t": "Fractions and Decimals",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Algebra Introduction",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Science",
+    "lessons": [
+     {
+      "t": "Matter and Materials",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Living World",
+      "d": 18,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Skills",
+    "lessons": [
+     {
+      "t": "Scientific Method",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Problem Solving Practice",
+      "d": 23,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Fractions and Decimals: working with parts of a whole",
+   "Understand Algebra Introduction: using letters for unknown numbers",
+   "Understand Matter and Materials: solids, liquids and gases",
+   "Understand Living World: cells, plants and animals",
+   "Understand Scientific Method: asking questions and testing ideas",
+   "Understand Problem Solving Practice: applying maths to real situations"
+  ],
+  "hours": 2.2
+ },
+ {
+  "id": 32,
+  "title": "SSC (Class 9-10) Mathematics & Science",
+  "cat": "School (Class 1-12)",
+  "dept": "SSC",
+  "tid": "u-t8",
+  "price": 1500,
+  "rating": 4.7,
+  "students": 1480,
+  "level": "Class 9-10",
+  "img": "secondary school students studying exam",
+  "skills": [
+   "General Mathematics",
+   "Physics",
+   "Chemistry",
+   "Exam Technique"
+  ],
+  "about": "SSC preparation with concept lessons, creative question practice and MCQ strategy for mathematics and science.",
+  "by": "Rubina Khatun",
+  "status": "live",
+  "modules": [
+   {
+    "t": "General Mathematics",
+    "lessons": [
+     {
+      "t": "Algebraic Expressions",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Geometry and Mensuration",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Physics and Chemistry",
+    "lessons": [
+     {
+      "t": "Motion and Force",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Chemical Reactions",
+      "d": 25,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Exam Preparation",
+    "lessons": [
+     {
+      "t": "Creative Question Practice",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "MCQ Strategy",
+      "d": 30,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Algebraic Expressions: factorisation and simplification",
+   "Understand Geometry and Mensuration: angles, triangles and areas",
+   "Understand Motion and Force: Newton laws for SSC",
+   "Understand Chemical Reactions: equations, acids and bases",
+   "Understand Creative Question Practice: writing complete answers",
+   "Understand MCQ Strategy: time management for MCQ papers"
+  ],
+  "hours": 2.4
+ },
+ {
+  "id": 33,
+  "title": "HSC (Class 11-12) Higher Mathematics",
+  "cat": "School (Class 1-12)",
+  "dept": "HSC",
+  "tid": "u-t8",
+  "price": 1800,
+  "rating": 4.6,
+  "students": 1130,
+  "level": "Class 11-12",
+  "img": "college students mathematics calculus classroom",
+  "skills": [
+   "Calculus",
+   "Matrices",
+   "Vectors",
+   "Integration"
+  ],
+  "about": "HSC higher mathematics from limits and differentiation to matrices, vectors and integration, with model test practice.",
+  "by": "Rubina Khatun",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Calculus",
+    "lessons": [
+     {
+      "t": "Limits and Continuity",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Differentiation",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Algebra and Vectors",
+    "lessons": [
+     {
+      "t": "Matrices and Determinants",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Vectors",
+      "d": 15,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Exam Preparation",
+    "lessons": [
+     {
+      "t": "Integration",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Model Test Practice",
+      "d": 20,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Limits and Continuity: the idea of a limit",
+   "Understand Differentiation: rules and applications",
+   "Understand Matrices and Determinants: operations and solving equations",
+   "Understand Vectors: vector algebra in 2D and 3D",
+   "Understand Integration: techniques and areas under curves",
+   "Understand Model Test Practice: timed practice on past patterns"
+  ],
+  "hours": 2.2
+ },
+ {
+  "id": 34,
+  "title": "Cambridge IGCSE Mathematics",
+  "cat": "School (Class 1-12)",
+  "dept": "IGCSE",
+  "tid": "u-t8",
+  "price": 2200,
+  "rating": 4.6,
+  "students": 540,
+  "level": "IGCSE",
+  "img": "international school student mathematics exam",
+  "skills": [
+   "Algebra",
+   "Trigonometry",
+   "Statistics",
+   "Past Papers"
+  ],
+  "about": "International curriculum mathematics for IGCSE learners: algebra, geometry, statistics and exam technique.",
+  "by": "Rubina Khatun",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Number and Algebra",
+    "lessons": [
+     {
+      "t": "Number and Ratio",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Algebra and Graphs",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Geometry and Statistics",
+    "lessons": [
+     {
+      "t": "Trigonometry and Geometry",
+      "d": 19,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Probability and Statistics",
+      "d": 22,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Exam Skills",
+    "lessons": [
+     {
+      "t": "Paper 2 and 4 Techniques",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Past Paper Practice",
+      "d": 27,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Number and Ratio: percentages, ratio and proportion",
+   "Understand Algebra and Graphs: equations and graph sketching",
+   "Understand Trigonometry and Geometry: sine, cosine and circle theorems",
+   "Understand Probability and Statistics: handling data and chance",
+   "Understand Paper 2 and 4 Techniques: structured working and marks",
+   "Understand Past Paper Practice: applying methods under timed conditions"
+  ],
+  "hours": 2.1
+ },
+ {
+  "id": 35,
+  "title": "IELTS & Spoken English",
+  "cat": "Language & Exams",
+  "dept": "IELTS",
+  "tid": "u-t2",
+  "price": 2000,
+  "rating": 4.6,
+  "students": 1380,
+  "level": "Intermediate",
+  "img": "ielts english language class students",
+  "skills": [
+   "Speaking",
+   "Listening",
+   "Reading Strategies",
+   "Academic Writing"
+  ],
+  "about": "Build fluent spoken English and prepare for all four IELTS modules with strategies, samples and a full mock test.",
+  "by": "Sadia Islam",
+  "status": "live",
+  "modules": [
+   {
+    "t": "Speaking and Listening",
+    "lessons": [
+     {
+      "t": "Everyday Spoken English",
+      "d": 21,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "IELTS Speaking Parts 1 to 3",
+      "d": 24,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Reading and Writing",
+    "lessons": [
+     {
+      "t": "IELTS Reading Strategies",
+      "d": 26,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "IELTS Writing Tasks 1 and 2",
+      "d": 29,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   },
+   {
+    "t": "Test Day",
+    "lessons": [
+     {
+      "t": "Listening Practice",
+      "d": 14,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     },
+     {
+      "t": "Full Mock Test",
+      "d": 17,
+      "v": "https://www.w3schools.com/html/mov_bbb.mp4"
+     }
+    ]
+   }
+  ],
+  "learn": [
+   "Understand Everyday Spoken English: fluency for daily conversations",
+   "Understand IELTS Speaking Parts 1 to 3: structure and sample answers",
+   "Understand IELTS Reading Strategies: skimming, scanning and question types",
+   "Understand IELTS Writing Tasks 1 and 2: reports and essays with clear structure",
+   "Understand Listening Practice: note-taking and accuracy",
+   "Understand Full Mock Test: a timed IELTS-style practice test"
+  ],
+  "hours": 2.2
+ },
+ {
   "id": 1,
-  "title": "Accounting Honours Complete Course",
+  "title": "Financial Accounting Complete Course",
   "dept": "Accounting",
   "by": "Dr. Rahim Uddin",
   "tid": "u-teacher",
@@ -73,12 +1964,14 @@
   ],
   "students": 1266,
   "hours": 2.7,
-  "level": "Honours",
-  "about": "A complete honours-level Accounting course with daily video classes, live doubt sessions, quizzes and assignments, taught by Dr. Rahim Uddin."
+  "level": "University",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Financial Accounting Complete Course, taught by Dr. Rahim Uddin.",
+  "cat": "Finance",
+  "img": "accounting students calculator ledger"
  },
  {
   "id": 2,
-  "title": "Economics Honours Complete Course",
+  "title": "Principles of Economics (NU Honours)",
   "dept": "Economics",
   "by": "Nusrat Jahan",
   "tid": "u-t0",
@@ -150,12 +2043,14 @@
   ],
   "students": 1688,
   "hours": 2.5,
-  "level": "Honours",
-  "about": "A complete honours-level Economics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Nusrat Jahan."
+  "level": "National University Honours",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Principles of Economics (NU Honours), taught by Nusrat Jahan.",
+  "cat": "NU Honours",
+  "img": "economics students market graph"
  },
  {
   "id": 3,
-  "title": "CSE Honours Complete Course",
+  "title": "Data Structures & Algorithms",
   "dept": "CSE",
   "by": "Tanvir Ahmed",
   "tid": "u-t1",
@@ -227,12 +2122,14 @@
   ],
   "students": 2391,
   "hours": 2.7,
-  "level": "Honours",
-  "about": "A complete honours-level CSE course with daily video classes, live doubt sessions, quizzes and assignments, taught by Tanvir Ahmed."
+  "level": "University",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Data Structures & Algorithms, taught by Tanvir Ahmed.",
+  "cat": "Computer Science",
+  "img": "computer science students programming"
  },
  {
   "id": 4,
-  "title": "English Honours Complete Course",
+  "title": "English Literature (NU Honours)",
   "dept": "English",
   "by": "Sadia Islam",
   "tid": "u-t2",
@@ -304,12 +2201,14 @@
   ],
   "students": 338,
   "hours": 2.7,
-  "level": "Honours",
-  "about": "A complete honours-level English course with daily video classes, live doubt sessions, quizzes and assignments, taught by Sadia Islam."
+  "level": "National University Honours",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for English Literature (NU Honours), taught by Sadia Islam.",
+  "cat": "NU Honours",
+  "img": "english language classroom students"
  },
  {
   "id": 5,
-  "title": "Management Honours Complete Course",
+  "title": "Principles of Management (BBA)",
   "dept": "Management",
   "by": "Mahbub Alam",
   "tid": "u-t3",
@@ -381,12 +2280,14 @@
   ],
   "students": 2127,
   "hours": 2.7,
-  "level": "Honours",
-  "about": "A complete honours-level Management course with daily video classes, live doubt sessions, quizzes and assignments, taught by Mahbub Alam."
+  "level": "BBA",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Principles of Management (BBA), taught by Mahbub Alam.",
+  "cat": "BBA",
+  "img": "management business team meeting"
  },
  {
   "id": 6,
-  "title": "Marketing Honours Complete Course",
+  "title": "Marketing Management (BBA)",
   "dept": "Marketing",
   "by": "Farhana Akter",
   "tid": "u-t4",
@@ -458,12 +2359,14 @@
   ],
   "students": 1240,
   "hours": 2.5,
-  "level": "Honours",
-  "about": "A complete honours-level Marketing course with daily video classes, live doubt sessions, quizzes and assignments, taught by Farhana Akter."
+  "level": "BBA",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Marketing Management (BBA), taught by Farhana Akter.",
+  "cat": "BBA",
+  "img": "digital marketing team social media"
  },
  {
   "id": 7,
-  "title": "Finance Honours Complete Course",
+  "title": "Corporate Finance Essentials",
   "dept": "Finance",
   "by": "Dr. Rahim Uddin",
   "tid": "u-teacher",
@@ -535,12 +2438,14 @@
   ],
   "students": 432,
   "hours": 2.8,
-  "level": "Honours",
-  "about": "A complete honours-level Finance course with daily video classes, live doubt sessions, quizzes and assignments, taught by Dr. Rahim Uddin."
+  "level": "University",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Corporate Finance Essentials, taught by Dr. Rahim Uddin.",
+  "cat": "Finance",
+  "img": "finance stock market analysis"
  },
  {
   "id": 8,
-  "title": "Physics Honours Complete Course",
+  "title": "Engineering Physics",
   "dept": "Physics",
   "by": "Nusrat Jahan",
   "tid": "u-t0",
@@ -612,12 +2517,14 @@
   ],
   "students": 862,
   "hours": 3,
-  "level": "Honours",
-  "about": "A complete honours-level Physics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Nusrat Jahan."
+  "level": "University",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Engineering Physics, taught by Nusrat Jahan.",
+  "cat": "Engineering",
+  "img": "physics students laboratory experiment"
  },
  {
   "id": 9,
-  "title": "Mathematics Honours Complete Course",
+  "title": "Engineering Mathematics",
   "dept": "Mathematics",
   "by": "Tanvir Ahmed",
   "tid": "u-t1",
@@ -689,12 +2596,14 @@
   ],
   "students": 683,
   "hours": 2.6,
-  "level": "Honours",
-  "about": "A complete honours-level Mathematics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Tanvir Ahmed."
+  "level": "University",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Engineering Mathematics, taught by Tanvir Ahmed.",
+  "cat": "Engineering",
+  "img": "mathematics students blackboard equations"
  },
  {
   "id": 10,
-  "title": "Sociology Honours Complete Course",
+  "title": "Sociology (NU Honours)",
   "dept": "Sociology",
   "by": "Sadia Islam",
   "tid": "u-t2",
@@ -766,12 +2675,14 @@
   ],
   "students": 1742,
   "hours": 2.8,
-  "level": "Honours",
-  "about": "A complete honours-level Sociology course with daily video classes, live doubt sessions, quizzes and assignments, taught by Sadia Islam."
+  "level": "National University Honours",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Sociology (NU Honours), taught by Sadia Islam.",
+  "cat": "NU Honours",
+  "img": "sociology students group discussion"
  },
  {
   "id": 11,
-  "title": "Political Science Honours Complete Course",
+  "title": "Political Science (NU Honours)",
   "dept": "Political Science",
   "by": "Mahbub Alam",
   "tid": "u-t3",
@@ -843,12 +2754,14 @@
   ],
   "students": 2141,
   "hours": 2.6,
-  "level": "Honours",
-  "about": "A complete honours-level Political Science course with daily video classes, live doubt sessions, quizzes and assignments, taught by Mahbub Alam."
+  "level": "National University Honours",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Political Science (NU Honours), taught by Mahbub Alam.",
+  "cat": "NU Honours",
+  "img": "political science parliament debate students"
  },
  {
   "id": 12,
-  "title": "Bangla Honours Complete Course",
+  "title": "Bangla Language & Literature (NU Honours)",
   "dept": "Bangla",
   "by": "Farhana Akter",
   "tid": "u-t4",
@@ -920,7 +2833,9 @@
   ],
   "students": 1229,
   "hours": 2.7,
-  "level": "Honours",
-  "about": "A complete honours-level Bangla course with daily video classes, live doubt sessions, quizzes and assignments, taught by Farhana Akter."
+  "level": "National University Honours",
+  "about": "Video classes, live doubt sessions, quizzes and assignments for Bangla Language & Literature (NU Honours), taught by Farhana Akter.",
+  "cat": "NU Honours",
+  "img": "bangla literature students reading books"
  }
 ]
