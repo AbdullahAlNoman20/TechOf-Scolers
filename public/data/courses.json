@@ -82,7 +82,7 @@
   "dept": "Economics",
   "by": "Nusrat Jahan",
   "tid": "u-t0",
-  "price": 1500,
+  "price": 0,
   "rating": 4.5,
   "status": "live",
   "modules": [
@@ -236,7 +236,7 @@
   "dept": "English",
   "by": "Sadia Islam",
   "tid": "u-t2",
-  "price": 1500,
+  "price": 0,
   "rating": 4.6,
   "status": "live",
   "modules": [
@@ -611,7 +611,7 @@
    "Exam Preparation"
   ],
   "students": 862,
-  "hours": 3.0,
+  "hours": 3,
   "level": "Honours",
   "about": "A complete honours-level Physics course with daily video classes, live doubt sessions, quizzes and assignments, taught by Nusrat Jahan."
  },

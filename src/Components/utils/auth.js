@@ -1,0 +1,3 @@
+const CH='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789@#$%'
+export const genPassword=(n=12)=>Array.from(crypto.getRandomValues(new Uint32Array(n)),v=>CH[v%CH.length]).join('')
+export async function hashPw(email,pw){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`${email.trim().toLowerCase()}:${pw}:scholar`));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}

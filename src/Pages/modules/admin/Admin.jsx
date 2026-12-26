@@ -1,3 +1,4 @@
+import OrdersPanel from '../../../Components/Admin/OrdersPanel'
 import {useState} from 'react'
 import {Check,Undo2,RefreshCw} from 'lucide-react'
 import {useAuth} from '../../../Components/hooks/useAuth'
@@ -19,6 +20,7 @@ export default function Admin(){const {user}=useAuth();const {push}=useToast(),[
  const name=id=>us.find(u=>u.id===id)?.name||id,title=id=>cs.find(c=>c.id===id)?.title||id
  const T={
   Approvals:<DataTable rows={cs.filter(c=>c.status==='review')} empty="No courses waiting for review." cols={[{k:'title',label:'Course'},{k:'by',label:'Teacher'},{k:'price',label:'Price',render:r=>bdt(r.price)},{k:'a',label:'',render:r=><button className="btn btn-teal py-1" onClick={()=>approve(r)}><Check size={14}/>Approve and publish</button>}]}/>,
+  Orders:<OrdersPanel/>,
   Payments:<DataTable rows={pay} cols={[{k:'at',label:'Date',render:r=>fmt(r.at)},{k:'uid',label:'Student',render:r=>name(r.uid)},{k:'cid',label:'Course',render:r=>title(r.cid)},{k:'method',label:'Method'},{k:'amt',label:'Amount',render:r=>bdt(r.amt)},{k:'a',label:'',render:r=><button className="btn btn-gold py-1" onClick={()=>refund(r)}><Undo2 size={14}/>Refund</button>}]}/>,
   Users:<DataTable rows={us} cols={[{k:'name',label:'Name'},{k:'email',label:'Email'},{k:'role',label:'Role',render:r=>ROLE_LABELS[r.role]},{k:'status',label:'Status',render:r=><button className="tag" onClick={()=>setUs(x=>x.map(y=>y.id===r.id?{...y,status:y.status==='active'?'suspended':'active'}:y))}>{r.status}</button>}]}/>,
   Courses:<DataTable rows={cs} cols={[{k:'title',label:'Title',render:r=><input className="field py-1" value={r.title} onChange={e=>setCs(x=>x.map(y=>y.id===r.id?{...y,title:e.target.value}:y))}/>},{k:'price',label:'Price',render:r=><input className="field w-24 py-1" type="number" min="0" value={r.price} onChange={e=>setCs(x=>x.map(y=>y.id===r.id?{...y,price:+e.target.value}:y))}/>},{k:'status',label:'Status',render:r=><select className="field py-1" value={r.status} onChange={e=>setCs(x=>x.map(y=>y.id===r.id?{...y,status:e.target.value}:y))}>{['live','review','draft','archived'].map(s=><option key={s}>{s}</option>)}</select>}]}/>,

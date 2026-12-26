@@ -1,87 +1,99 @@
 {
  "courses/course-1.jpg": {
-  "id": "8wLZi9OhsWU",
-  "url": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YWNjb3VudGluZyUyMGxlZGdlciUyMGNhbGN1bGF0b3J8ZW58MXwwfHx8MTc5Nzg1NjUxMnww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "a calculator sitting on top of a table next to a laptop",
+  "q": "accounting students calculator ledger",
+  "id": "heiYgqp0Tsk",
+  "url": "https://images.unsplash.com/photo-1707157284454-553ef0a4ed0d?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YWNjb3VudGluZyUyMHN0dWRlbnRzJTIwY2FsY3VsYXRvciUyMGxlZGdlcnxlbnwxfDB8fHwxNzk4Mjg1OTA4fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "office desk with smartphone and financial charts",
   "by": "Jakub Żerdzicki",
   "link": "https://unsplash.com/@jakubzerdzicki?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-2.jpg": {
-  "id": "fiXLQXAhCfk",
-  "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZWNvbm9taWNzJTIwbWFya2V0JTIwZ3JhcGh8ZW58MXwwfHx8MTc5Nzg1NjUxNHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "stock market candlestick chart on dark screen",
-  "by": "Maxim Hopman",
-  "link": "https://unsplash.com/@nampoh?utm_source=techof_scholar&utm_medium=referral"
+  "q": "economics students market graph",
+  "id": "IrRbSND5EUc",
+  "url": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8ZWNvbm9taWNzJTIwc3R1ZGVudHMlMjBtYXJrZXQlMjBncmFwaHxlbnwxfDB8fHwxNzk4Mjg1OTA5fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "stock market chart displayed on laptop screen",
+  "by": "Markus Winkler",
+  "link": "https://unsplash.com/@markuswinkler?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-3.jpg": {
-  "id": "ieic5Tq8YMk",
-  "url": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cHJvZ3JhbW1pbmclMjBjb2RlJTIwbGFwdG9wfGVufDF8MHx8fDE3OTc4NTY1MTR8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "a computer screen with a bunch of code on it",
-  "by": "Chris Ried",
-  "link": "https://unsplash.com/@cdr6934?utm_source=techof_scholar&utm_medium=referral"
+  "q": "computer science students programming",
+  "id": "Im_cQ6hQo10",
+  "url": "https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBzY2llbmNlJTIwc3R1ZGVudHMlMjBwcm9ncmFtbWluZ3xlbnwxfDB8fHwxNzk4Mjg1OTEwfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "Two people working on computer code at monitors in a bright office workspace",
+  "by": "Compagnons",
+  "link": "https://unsplash.com/@sigmund?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-4.jpg": {
-  "id": "LUGuCtvlk1Q",
-  "url": "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZW5nbGlzaCUyMGxpdGVyYXR1cmUlMjBib29rc3xlbnwxfDB8fHwxNzk3ODU2NTE1fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "pile of open paperback books",
-  "by": "Gülfer ERGİN",
-  "link": "https://unsplash.com/@gulfergin_01?utm_source=techof_scholar&utm_medium=referral"
+  "q": "english language classroom students",
+  "id": "N_aihp118p8",
+  "url": "https://images.unsplash.com/photo-1577896851231-70ef18881754?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8ZW5nbGlzaCUyMGxhbmd1YWdlJTIwY2xhc3Nyb29tJTIwc3R1ZGVudHN8ZW58MXwwfHx8MTc5ODI4NTkxMXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "woman standing in front of children",
+  "by": "National Cancer Institute",
+  "link": "https://unsplash.com/@nci?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-5.jpg": {
-  "id": "KdeqA3aTnBY",
-  "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjB0ZWFtJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk3ODU2NTE2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "people sitting on chair in front of table while holding pens during daytime",
-  "by": "Dylan Gillis",
-  "link": "https://unsplash.com/@mainermedia?utm_source=techof_scholar&utm_medium=referral"
+  "q": "management business team meeting",
+  "id": "ZT5v0puBjZI",
+  "url": "https://images.unsplash.com/photo-1622675363311-3e1904dc1885?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8bWFuYWdlbWVudCUyMGJ1c2luZXNzJTIwdGVhbSUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5ODI4NTkxMnww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "four people all on laptops, two men and two women, listen to person talking in a board meeting ",
+  "by": "Mapbox",
+  "link": "https://unsplash.com/@mapbox?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-6.jpg": {
-  "id": "SB0WARG16HI",
-  "url": "https://images.unsplash.com/photo-1557838923-2985c318be48?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZGlnaXRhbCUyMG1hcmtldGluZyUyMHN0cmF0ZWd5fGVufDF8MHx8fDE3OTc4NTY1MTd8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "digital marketing artwork on brown wooden surface",
-  "by": "Diggity Marketing",
-  "link": "https://unsplash.com/@diggitymarketing?utm_source=techof_scholar&utm_medium=referral"
+  "q": "digital marketing team social media",
+  "id": "HBkpnDVc_Ic",
+  "url": "https://images.unsplash.com/photo-1683721003111-070bcc053d8b?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZGlnaXRhbCUyMG1hcmtldGluZyUyMHRlYW0lMjBzb2NpYWwlMjBtZWRpYXxlbnwxfDB8fHwxNzk4Mjg1OTEzfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a group of different social media logos",
+  "by": "Mariia Berezovsky",
+  "link": "https://unsplash.com/@mariiaberezovsky?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-7.jpg": {
-  "id": "N__BnvQ_w18",
-  "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGludmVzdG1lbnQlMjBjaGFydHxlbnwxfDB8fHwxNzk3ODU2NTE4fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "screen showing bitcoin trading chart",
-  "by": "Nick Chong",
-  "link": "https://unsplash.com/@nick604?utm_source=techof_scholar&utm_medium=referral"
+  "q": "finance stock market analysis",
+  "id": "K5mPtONmpHM",
+  "url": "https://images.unsplash.com/photo-1645226880663-81561dcab0ae?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8ZmluYW5jZSUyMHN0b2NrJTIwbWFya2V0JTIwYW5hbHlzaXN8ZW58MXwwfHx8MTc5ODI4NTkxNHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a person holding a cell phone in front of a stock chart",
+  "by": "Adam Śmigielski",
+  "link": "https://unsplash.com/@smigielski?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-8.jpg": {
-  "id": "8JRFgK-CnrI",
-  "url": "https://images.unsplash.com/photo-1778867127717-8e55e8e9dea4?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cGh5c2ljcyUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5Nzg1NjUxOXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "A vintage laboratory with scientific equipment and tables",
-  "by": "Smithsonian",
-  "link": "https://unsplash.com/@smithsonian?utm_source=techof_scholar&utm_medium=referral"
+  "q": "physics students laboratory experiment",
+  "id": "W949DE3ia0g",
+  "url": "https://images.unsplash.com/photo-1784989966317-3007bbb2ce1c?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cGh5c2ljcyUyMHN0dWRlbnRzJTIwbGFib3JhdG9yeSUyMGV4cGVyaW1lbnR8ZW58MXwwfHx8MTc5ODI4NTkxNHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "An empty science classroom with desks and a green blackboard",
+  "by": "Brecht Corbeel",
+  "link": "https://unsplash.com/@brechtcorbeel?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-9.jpg": {
-  "id": "BpCrX9nwyC0",
-  "url": "https://images.unsplash.com/photo-1758685733685-7e0f30c35a17?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8bWF0aGVtYXRpY3MlMjBibGFja2JvYXJkfGVufDF8MHx8fDE3OTc4NTY1MjB8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "Young boy writing complex formulas on a chalkboard",
-  "by": "Vitaly Gariev",
-  "link": "https://unsplash.com/@silverkblack?utm_source=techof_scholar&utm_medium=referral"
+  "q": "mathematics students blackboard equations",
+  "id": "OPpCbAAKWv8",
+  "url": "https://images.unsplash.com/photo-1635372722656-389f87a941b7?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8bWF0aGVtYXRpY3MlMjBzdHVkZW50cyUyMGJsYWNrYm9hcmQlMjBlcXVhdGlvbnN8ZW58MXwwfHx8MTc5ODI4NTkxNXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a blackboard with a lot of writing on it",
+  "by": "Thomas T",
+  "link": "https://unsplash.com/@pyssling240?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-10.jpg": {
-  "id": "ZsALpTRPyh4",
-  "url": "https://images.unsplash.com/photo-1685449068033-684173da51a5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c29jaW9sb2d5JTIwcGVvcGxlJTIwY29tbXVuaXR5fGVufDF8MHx8fDE3OTc4NTY1MjF8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "A group of small paper cutout figures on a white surface with long shadows",
-  "by": "Rafael AS Martins",
-  "link": "https://unsplash.com/@rafael_as_martins?utm_source=techof_scholar&utm_medium=referral"
+  "q": "sociology students group discussion",
+  "id": "-uHVRvDr7pg",
+  "url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c29jaW9sb2d5JTIwc3R1ZGVudHMlMjBncm91cCUyMGRpc2N1c3Npb258ZW58MXwwfHx8MTc5ODI4NTkxNnww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "A group of friends at a coffee shop",
+  "by": "Brooke Cagle",
+  "link": "https://unsplash.com/@brookecagle?utm_source=techof_scholar&utm_medium=referral"
  },
  "courses/course-11.jpg": {
-  "id": "DReqTYC2PkA",
-  "url": "https://images.unsplash.com/photo-1760872645513-63b6846ce3c9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGdvdmVybm1lbnQlMjBidWlsZGluZ3xlbnwxfDB8fHwxNzk3ODU2NTIyfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
-  "alt": "Grand building reflected in a calm pool of water",
-  "by": "Zoshua Colah",
-  "link": "https://unsplash.com/@zoshuacolah?utm_source=techof_scholar&utm_medium=referral"
+  "q": "political science parliament debate students",
+  "id": "wqLGlhjr6Og",
+  "url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8cG9saXRpY2FsJTIwc2NpZW5jZSUyMHBhcmxpYW1lbnQlMjBkZWJhdGUlMjBzdHVkZW50c3xlbnwxfDB8fHwxNzk4Mjg1OTE3fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "A large semicircular legislative chamber with rows of red seats and wooden desks",
+  "by": "Marco Oriolesi",
+  "link": "https://unsplash.com/@marcooriolesi?utm_source=techof_scholar&utm_medium=referral"
  },
  "blog/blog-1.jpg": {
-  "id": "iQPr1XkF5F0",
-  "url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMGV4YW0lMjBwcmVwYXJhdGlvbnxlbnwxfDB8fHwxNzk3ODU2NTIzfDA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
-  "alt": "woman carrying white and green textbook",
-  "by": "javier trueba",
-  "link": "https://unsplash.com/@javotrueba?utm_source=techof_scholar&utm_medium=referral"
+  "q": "student studying exam night",
+  "id": "TtAHLsnbz3o",
+  "url": "https://images.unsplash.com/photo-1690788210614-9052cffd8a14?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMHN0dWR5aW5nJTIwZXhhbSUyMG5pZ2h0fGVufDF8MHx8fDE3OTgyODU5MTl8MA&ixlib=rb-4.1.0&w=480&h=260&fit=crop&auto=format&q=75",
+  "alt": "a person sitting in front of a laptop computer",
+  "by": "Карина Низаметдинова",
+  "link": "https://unsplash.com/@nizametdinova?utm_source=techof_scholar&utm_medium=referral"
  },
  "blog/blog-2.jpg": {
   "id": "qFSQFSmfZkA",
@@ -168,144 +180,164 @@
   "link": "https://unsplash.com/@markusspiske?utm_source=techof_scholar&utm_medium=referral"
  },
  "home/testimonial-1.jpg": {
-  "id": "tBb9r_x5SHE",
-  "url": "https://images.unsplash.com/photo-1647598378229-a0ec16456b1d?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "a black and white photo of a man with a scarf around his neck",
-  "by": "Garv Chaplot",
-  "link": "https://unsplash.com/@garv_4?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male university student portrait smiling",
+  "id": "ARBQCe2GrjQ",
+  "url": "https://images.unsplash.com/photo-1625241152315-4a698f74ceb7?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMG1hbGUlMjB1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDJ8fHwxNzk4Mjg1OTA0fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man in red crew neck shirt",
+  "by": "Nicolas Horn",
+  "link": "https://unsplash.com/@sysengineer?utm_source=techof_scholar&utm_medium=referral"
  },
  "home/testimonial-3.jpg": {
-  "id": "96hIuXp5Bcg",
-  "url": "https://images.unsplash.com/photo-1647598378432-1aa8fa34f37f?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "a black and white photo of a man smiling",
-  "by": "Garv Chaplot",
-  "link": "https://unsplash.com/@garv_4?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male university student portrait smiling",
+  "id": "y_jxlDTVK10",
+  "url": "https://images.unsplash.com/photo-1674456736570-3c6df9791b76?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMG1hbGUlMjB1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDJ8fHwxNzk4Mjg1OTA0fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a young man standing in a park with trees in the background",
+  "by": "Phong Phạm",
+  "link": "https://unsplash.com/@pp202?utm_source=techof_scholar&utm_medium=referral"
  },
  "plus/plus-testimonial-1.jpg": {
-  "id": "UazoQTbhrjM",
-  "url": "https://images.unsplash.com/photo-1605857840732-188f2f08cb31?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "man in black framed eyeglasses and black crew neck shirt",
+  "q": "south asian male university student portrait smiling",
+  "id": "YyxoZEP6gCw",
+  "url": "https://images.unsplash.com/photo-1777827839146-d634aee2c991?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMG1hbGUlMjB1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDJ8fHwxNzk4Mjg1OTA0fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "Young man with glasses in front of a modern house",
   "by": "Md Mahdi",
   "link": "https://unsplash.com/@mahdi17?utm_source=techof_scholar&utm_medium=referral"
  },
  "plus/plus-testimonial-3.jpg": {
-  "id": "Ob19pmoYWkI",
-  "url": "https://images.unsplash.com/photo-1542909168-6296a31d7689?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "man wearing yellow crew-neck top near white wall",
-  "by": "Imansyah Muhamad Putera",
-  "link": "https://unsplash.com/@imansyahmp?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male university student portrait smiling",
+  "id": "yr0SrxcR_gM",
+  "url": "https://images.unsplash.com/photo-1757705259258-21bb11cb2b0e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMG1hbGUlMjB1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDJ8fHwxNzk4Mjg1OTA0fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "Young man in a floral shirt smiles outdoors",
+  "by": "Benito sanity",
+  "link": "https://unsplash.com/@benitosito?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-teacher.jpg": {
-  "id": "-F3CZOe9a2M",
-  "url": "https://images.unsplash.com/photo-1577976085628-ea1297582be9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "greyscale photography of man",
-  "by": "Qasim Sadiq",
-  "link": "https://unsplash.com/@qasimsadiq?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male professor formal suit tie studio portrait",
+  "id": "iFBwCKkF7Ns",
+  "url": "https://images.unsplash.com/photo-1655048424687-29c152741a90?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMG1hbGUlMjBwcm9mZXNzb3IlMjBmb3JtYWwlMjBzdWl0JTIwdGllJTIwc3R1ZGlvJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5ODI4NTkwMHww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a man in a suit",
+  "by": "Erick Matahine",
+  "link": "https://unsplash.com/@erick_matahine?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-super.jpg": {
-  "id": "91vox7PYTTA",
-  "url": "https://images.unsplash.com/photo-1559420836-dbfae8f85e53?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Nnx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "grayscale photography of man's face",
-  "by": "Souro Souvik",
-  "link": "https://unsplash.com/@sourosouvik?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male professor formal suit tie studio portrait",
+  "id": "uMYCyYNP4q8",
+  "url": "https://images.unsplash.com/photo-1517588632672-9758d6acba04?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMG1hbGUlMjBwcm9mZXNzb3IlMjBmb3JtYWwlMjBzdWl0JTIwdGllJTIwc3R1ZGlvJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5ODI4NTkwMHww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man wearing black denim jacket with black background",
+  "by": "Ivan Perez",
+  "link": "https://unsplash.com/@blazphotography?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-admin.jpg": {
-  "id": "mEwdPveuwTA",
-  "url": "https://images.unsplash.com/photo-1605799356863-5831cc071d38?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8N3x8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "man in black zip up jacket wearing black framed eyeglasses",
-  "by": "Md Mahdi",
-  "link": "https://unsplash.com/@mahdi17?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male professor formal suit tie studio portrait",
+  "id": "FsWi0sBoi8c",
+  "url": "https://images.unsplash.com/photo-1548964095-b9a292144866?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMG1hbGUlMjBwcm9mZXNzb3IlMjBmb3JtYWwlMjBzdWl0JTIwdGllJTIwc3R1ZGlvJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5ODI4NTkwMHww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man wearing suit jacket and crossing arms",
+  "by": "Aslan Kumarov",
+  "link": "https://unsplash.com/@kumarov?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-t1.jpg": {
-  "id": "6h-XTWEjgc8",
-  "url": "https://images.unsplash.com/photo-1561820009-8bef03ebf8e5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OHx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "man with pair of black framed eyeglasses",
-  "by": "Souro Souvik",
-  "link": "https://unsplash.com/@sourosouvik?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male professor formal suit tie studio portrait",
+  "id": "CBjfoEWm5Q0",
+  "url": "https://images.unsplash.com/photo-1645106281521-86da01d1031d?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMG1hbGUlMjBwcm9mZXNzb3IlMjBmb3JtYWwlMjBzdWl0JTIwdGllJTIwc3R1ZGlvJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5ODI4NTkwMHww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a man in a suit and red tie",
+  "by": "Foto Bakirkoy",
+  "link": "https://unsplash.com/@fotobakirkoy?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-t3.jpg": {
-  "id": "6R00V1LgbpI",
-  "url": "https://images.unsplash.com/photo-1600896903045-3d373014baa3?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OXx8c291dGglMjBhc2lhbiUyMG1hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3Nzh8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "man in white button up shirt wearing gray knit cap",
-  "by": "MD Duran",
-  "link": "https://unsplash.com/@mdesign85?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male professor formal suit tie studio portrait",
+  "id": "Qf8TObqSjqQ",
+  "url": "https://images.unsplash.com/photo-1560665748-d8cbd8563e4e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMG1hbGUlMjBwcm9mZXNzb3IlMjBmb3JtYWwlMjBzdWl0JTIwdGllJTIwc3R1ZGlvJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5ODI4NTkwMHww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "man wearing black coat",
+  "by": "Aarif Sheikh",
+  "link": "https://unsplash.com/@aarif_15?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-s1.jpg": {
-  "id": "FVso7a_YFEc",
-  "url": "https://images.unsplash.com/photo-1654468668044-456a46def352?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MTB8fHNvdXRoJTIwYXNpYW4lMjBtYW4lMjBwb3J0cmFpdHxlbnwxfDJ8fHwxNzk3ODc1Nzc4fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "a man wearing a hat standing in front of a building",
-  "by": "Midrar Ul Mulk",
-  "link": "https://unsplash.com/@midrarresim?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian male university student portrait smiling",
+  "id": "pZOZtZ0gjqA",
+  "url": "https://images.unsplash.com/photo-1696661019390-8056efb2c55b?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMG1hbGUlMjB1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwxfDJ8fHwxNzk4Mjg1OTA0fDA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a man wearing a hat and holding a cell phone",
+  "by": "Seyed Ali Mousavi Noor - سید علی موسوی نور",
+  "link": "https://unsplash.com/@seyed_ali_mousavi_noor?utm_source=techof_scholar&utm_medium=referral"
  },
  "home/testimonial-2.jpg": {
-  "id": "5lUBET_HypI",
-  "url": "https://images.unsplash.com/photo-1772037848780-f4c456155b90?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "A woman in a green sari smiles outdoors",
-  "by": "Pranab Debnath",
-  "link": "https://unsplash.com/@pranabpictures?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female university student portrait smiling",
+  "id": "HcdLHuYiUoI",
+  "url": "https://images.unsplash.com/photo-1745196934348-52d80e0da259?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHVuaXZlcnNpdHklMjBzdHVkZW50JTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8Mnx8fDE3OTgyODU5MDZ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A smiling woman poses near an architecture building",
+  "by": "Leiada Krözjhen",
+  "link": "https://unsplash.com/@leiadakrozjhen?utm_source=techof_scholar&utm_medium=referral"
  },
  "home/testimonial-4.jpg": {
-  "id": "eri_-5Ete7c",
-  "url": "https://images.unsplash.com/photo-1772074452081-4e4c27536820?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "Two women in traditional indian clothing embracing outdoors",
-  "by": "Pranab Debnath",
-  "link": "https://unsplash.com/@pranabpictures?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female university student portrait smiling",
+  "id": "h3N0ei1N46E",
+  "url": "https://images.unsplash.com/photo-1708677131974-24a8fa5e6ed5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHVuaXZlcnNpdHklMjBzdHVkZW50JTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8Mnx8fDE3OTgyODU5MDZ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a woman sitting at a table holding up a book",
+  "by": "Quan Jing",
+  "link": "https://unsplash.com/@greedwolf97?utm_source=techof_scholar&utm_medium=referral"
  },
  "plus/plus-testimonial-2.jpg": {
-  "id": "-2uwItf15Bg",
-  "url": "https://images.unsplash.com/photo-1732888878731-7e52999af144?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "A black and white photo of a woman",
+  "q": "south asian female university student portrait smiling",
+  "id": "BrZiUMe5AkE",
+  "url": "https://images.unsplash.com/photo-1732888419806-9403823b5c34?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHVuaXZlcnNpdHklMjBzdHVkZW50JTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8Mnx8fDE3OTgyODU5MDZ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman in a white shirt is smiling",
   "by": "rakesh kumar",
   "link": "https://unsplash.com/@solarmonkey123?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-support.jpg": {
-  "id": "ikbFZcZDjno",
-  "url": "https://images.unsplash.com/photo-1749017818421-aadb344f32d8?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "A woman gazes into the distance amidst trees",
-  "by": "Janardan Mahto",
-  "link": "https://unsplash.com/@gladshots?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female professor formal blazer studio portrait",
+  "id": "OLe4vLM_wo4",
+  "url": "https://images.unsplash.com/photo-1765044145286-2320351f2f03?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHByb2Zlc3NvciUyMGZvcm1hbCUyMGJsYXplciUyMHN0dWRpbyUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTgyODU5MDJ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "Woman in red blazer and gladiator sandals walks forward",
+  "by": "Reza Roshan",
+  "link": "https://unsplash.com/@rezamr2?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-t0.jpg": {
-  "id": "DdLL2OZsorM",
-  "url": "https://images.unsplash.com/photo-1626872580370-7a7abca681d9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "woman in blue v neck shirt",
-  "by": "Anjali Lokhande",
-  "link": "https://unsplash.com/@anj4li?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female professor formal blazer studio portrait",
+  "id": "t5kp0fiJY4k",
+  "url": "https://images.unsplash.com/photo-1690086043219-b25b023cddc0?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Mnx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHByb2Zlc3NvciUyMGZvcm1hbCUyMGJsYXplciUyMHN0dWRpbyUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTgyODU5MDJ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a woman wearing sunglasses and a beige coat",
+  "by": "ali alizadeh",
+  "link": "https://unsplash.com/@alizpic?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-t2.jpg": {
-  "id": "irzdpArDxvc",
-  "url": "https://images.unsplash.com/photo-1547496522-697de08bfa58?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8Nnx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "woman wearing maroon and multicolored floral top",
-  "by": "Naveed Ahmed",
-  "link": "https://unsplash.com/@naveedahmedd?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female professor formal blazer studio portrait",
+  "id": "DA-1ph3OE7A",
+  "url": "https://images.unsplash.com/photo-1681500920181-0aff411f8cab?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8M3x8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHByb2Zlc3NvciUyMGZvcm1hbCUyMGJsYXplciUyMHN0dWRpbyUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTgyODU5MDJ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "a woman in a suit and tie with red lipstick",
+  "by": "Daniel Stiel",
+  "link": "https://unsplash.com/@danielstiel?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-t4.jpg": {
-  "id": "u_JBECP7kKE",
-  "url": "https://images.unsplash.com/photo-1634108783851-f97f86257d21?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8N3x8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "a black and white photo of a woman wearing a bandana",
-  "by": "AngTheDesigner",
-  "link": "https://unsplash.com/@angthedesigner?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female professor formal blazer studio portrait",
+  "id": "hL6RzXu2YUA",
+  "url": "https://images.unsplash.com/photo-1561012585-b865b575f5b9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHByb2Zlc3NvciUyMGZvcm1hbCUyMGJsYXplciUyMHN0dWRpbyUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTgyODU5MDJ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "woman wearing black dress leaning on wall",
+  "by": "Yamaitrop Vioreenlack",
+  "link": "https://unsplash.com/@yamaitropvrl?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-s0.jpg": {
-  "id": "ABkHG5_sENs",
-  "url": "https://images.unsplash.com/photo-1645106281520-35aa85ceafc9?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OHx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "a black and white photo of a woman",
-  "by": "Foto Bakirkoy",
-  "link": "https://unsplash.com/@fotobakirkoy?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female university student portrait smiling",
+  "id": "zX700UTltlg",
+  "url": "https://images.unsplash.com/photo-1757077538768-220e9591e060?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NHx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHVuaXZlcnNpdHklMjBzdHVkZW50JTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8Mnx8fDE3OTgyODU5MDZ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A smiling woman in a denim jacket outdoors",
+  "by": "Albert Vinas",
+  "link": "https://unsplash.com/@treb_vinas24?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-s2.jpg": {
-  "id": "YJr9EDEIsN8",
-  "url": "https://images.unsplash.com/photo-1736995473274-58e20982273e?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8OXx8c291dGglMjBhc2lhbiUyMHdvbWFuJTIwcG9ydHJhaXR8ZW58MXwyfHx8MTc5Nzg3NTc4MXww&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "A woman is looking up at the sky",
-  "by": "Alef Morais",
-  "link": "https://unsplash.com/@alef_visuals?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female university student portrait smiling",
+  "id": "sjR3yCyripg",
+  "url": "https://images.unsplash.com/photo-1760035027717-6325f722cb72?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHVuaXZlcnNpdHklMjBzdHVkZW50JTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDF8Mnx8fDE3OTgyODU5MDZ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "Woman sitting on a stone wall outdoors",
+  "by": "Timeless Clix",
+  "link": "https://unsplash.com/@timelessclix_?utm_source=techof_scholar&utm_medium=referral"
  },
  "instructors/u-a1.jpg": {
-  "id": "Oq1gLD2VW_0",
-  "url": "https://images.unsplash.com/photo-1723041885055-3e35ae8dd980?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MTB8fHNvdXRoJTIwYXNpYW4lMjB3b21hbiUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTc4NzU3ODF8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
-  "alt": "A woman walking down a street next to a parking lot",
-  "by": "Suriya Narayanan",
-  "link": "https://unsplash.com/@blacklist_no_14_?utm_source=techof_scholar&utm_medium=referral"
+  "q": "south asian female professor formal blazer studio portrait",
+  "id": "Sjpk4-rZTR0",
+  "url": "https://images.unsplash.com/photo-1726860766357-404384acb9f5?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8NXx8c291dGglMjBhc2lhbiUyMGZlbWFsZSUyMHByb2Zlc3NvciUyMGZvcm1hbCUyMGJsYXplciUyMHN0dWRpbyUyMHBvcnRyYWl0fGVufDF8Mnx8fDE3OTgyODU5MDJ8MA&ixlib=rb-4.1.0&w=600&h=750&fit=crop&crop=faces&auto=format&q=75",
+  "alt": "A woman sitting in a blue chair next to a table",
+  "by": "Leiada Krözjhen",
+  "link": "https://unsplash.com/@leiadakrozjhen?utm_source=techof_scholar&utm_medium=referral"
  },
  "home/career-4.jpg": {
   "id": "zFSo6bnZJTw",
@@ -460,5 +492,13 @@
   "alt": "four people watching on white MacBook on top of glass-top table",
   "by": "Mimi Thian",
   "link": "https://unsplash.com/@mimithian?utm_source=techof_scholar&utm_medium=referral"
+ },
+ "courses/course-12.jpg": {
+  "q": "bangla literature students reading books",
+  "id": "Jrt-b-5RcaQ",
+  "url": "https://images.unsplash.com/photo-1645538139505-f83102f19f6a?ixid=M3wxMTcwMDE0fDB8MXxzZWFyY2h8MXx8YmFuZ2xhJTIwbGl0ZXJhdHVyZSUyMHN0dWRlbnRzJTIwcmVhZGluZyUyMGJvb2tzfGVufDF8MHx8fDE3OTgyODU5MTh8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&auto=format&q=75",
+  "alt": "a young boy wearing a face mask and reading a book",
+  "by": "SUSHMITA NAG",
+  "link": "https://unsplash.com/@susnag?utm_source=techof_scholar&utm_medium=referral"
  }
 }

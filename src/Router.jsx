@@ -1,3 +1,5 @@
+import BlogPost from './Pages/Public/BlogPost'
+import InfoPage from './Pages/Public/InfoPage'
 import {createBrowserRouter,Navigate} from 'react-router-dom'
 import Root from './Root'
 import Login from './Pages/Login/Login'
@@ -10,4 +12,4 @@ import DashboardLayout from './Components/layout/DashboardLayout'
 import {ROLES} from './Components/constants/roles'
 import {routesFor} from './Pages/modules/routes'
 const roleRoute=r=>({path:`/app/${r}`,element:<RoleRoute role={r}><DashboardLayout/></RoleRoute>,children:routesFor(r)})
-export default createBrowserRouter([{element:<Root/>,children:[{element:<PublicLayout/>,children:[{path:'/',element:<Home/>},{path:'/course/:id',element:<CourseDetail/>},{path:'/plus',element:<Plus/>}]},{path:'/login',element:<Login/>},...Object.values(ROLES).map(roleRoute),{path:'*',element:<Navigate to="/login" replace/>}]}])
+export default createBrowserRouter([{element:<Root/>,children:[{element:<PublicLayout/>,children:[{path:'/',element:<Home/>},{path:'/course/:id',element:<CourseDetail/>},{path:'/plus',element:<Plus/>},{path:'/info/:slug',element:<InfoPage/>},{path:'/blog/:id',element:<BlogPost/>}]},{path:'/login',element:<Login/>},...Object.values(ROLES).map(roleRoute),{path:'*',element:<Navigate to="/login" replace/>}]}])
